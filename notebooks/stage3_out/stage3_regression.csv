@@ -1,0 +1,8 @@
+metric,label,value,lo,hi,baseline,result,source
+clip_false_alarm,ALL,0.041,0.017,0.08,<= 0.1,pass,product target (2026-12-10): P(>=1 false flag on a clip's correct slots)
+AUC,separate_madd,0.97,0.915,1.0,>= 0.934,pass (CI spans baseline),notebook: tempo ratio
+AUC,madd_aared_len,0.986,0.973,0.998,>= 0.904,pass,notebook: dll4
+forced_F1,noon_moshaddadah_len,0.941,,,>= 0.92,pass,"notebook: F1, correct class"
+forced_F1,noon_mokhfah_len,0.919,,,>= 0.775,pass,"notebook: F1, correct class"
+AUC,qalqalah,0.992,0.979,0.998,>= 0.972,pass,notebook: fused CV classifier
+caught,qalqalah,0.551,0.41,0.707,> 0.266,pass,"notebook: fused, at FR 1%"

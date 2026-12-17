@@ -1,0 +1,112 @@
+== summary ==
+rows                                                                                                                  1431
+speakers                                                                                                               159
+speaker_column                                                                                                     speaker
+speaker_ids                                                                                                        readers
+children                                                                                                                 9
+tier2_scale_final                                                                                                    2.018
+tier2_fitted_on                                                                                                        112
+tier2_scale_folds                                                                                              2.013-2.025
+child_rho_final                                                                                                     0.7082
+child_tier_final                                 k=1 of n=9 child speakers, P(a new child's wrong reading passed) <= 0.100
+child_tier_in_cv        0.000 of rows (needs >= 9 children in a training fold at beta 0.10; not cross-validatable on qdat)
+child_rho_folds                                                                                              0.4704-0.9337
+clip_false_alarm                                                                         0.041 [0.017, 0.080] of 159 clips
+fitted_families                                                                   ghunna_identity,ghunna_sifa,madd,qalqala
+split                                                                           none (all readers, held-out ones included)
+duration_target                                                                 {'madd_aared': 'expected', '*': 'allowed'}
+recitation_profile                                                                                         hafs_shatibiyya
+alpha                                                                                                                 0.01
+beta                                                                                                                   0.1
+clip_fa_if_independent                                                                                               0.057
+
+== out-of-fold verdicts (mean over seeds; [Wilson 95%] on real n; AUC [speaker bootstrap]) ==
+               label  band  speakers  n_ok  n_err                   FR                   FA               caught             coverage                  AUC  uncertain  not_judged  suppressed  macro_F1_decided  forced_F1  ESS_FR
+                 ALL   all       159  1121    310 0.006 [0.003, 0.013] 0.074 [0.050, 0.109] 0.587 [0.532, 0.641] 0.767 [0.743, 0.789] 0.970 [0.960, 0.979]      0.197       0.075       0.034             0.953      0.957  1112.1
+                 ALL adult       150  1060    290 0.007 [0.003, 0.014] 0.079 [0.053, 0.116] 0.628 [0.571, 0.681] 0.810 [0.787, 0.831] 0.974 [0.964, 0.984]      0.152       0.073       0.035             0.953      0.959  1050.4
+                 ALL child         9    61     20 0.000 [0.000, 0.059] 0.000 [0.000, 0.161] 0.000 [0.000, 0.161] 0.027 [0.008, 0.095] 0.903 [0.733, 0.969]      0.959       0.099       0.012             1.000      0.924    61.0
+      allam_alif_len   all       159   140     19 0.004 [0.000, 0.027] 0.053 [0.009, 0.246] 0.526 [0.317, 0.727] 0.767 [0.692, 0.828] 0.954 [0.891, 0.991]      0.205       0.082       0.025             0.962      0.969   140.0
+      allam_alif_len adult       150   132     18 0.004 [0.000, 0.028] 0.056 [0.010, 0.258] 0.556 [0.337, 0.754] 0.808 [0.738, 0.868] 0.956 [0.901, 0.995]      0.163       0.080       0.027             0.962      0.972   132.0
+      allam_alif_len child         9     8      1 0.000 [0.000, 0.324] 0.000 [0.000, 0.793] 0.000 [0.000, 0.793] 0.062 [0.000, 0.324]     1.000 [nan, nan]      0.938       0.111       0.000             1.000      0.923     8.0
+        laa_alif_len   all       159   132     27 0.008 [0.001, 0.042] 0.111 [0.039, 0.281] 0.611 [0.407, 0.755] 0.803 [0.731, 0.859] 0.962 [0.937, 0.990]      0.190       0.075       0.006             0.936      0.960   132.0
+        laa_alif_len adult       150   125     25 0.008 [0.001, 0.044] 0.120 [0.042, 0.300] 0.660 [0.445, 0.798] 0.849 [0.780, 0.899] 0.970 [0.939, 0.996]      0.144       0.073       0.007             0.936      0.966   125.0
+        laa_alif_len child         9     7      2 0.000 [0.000, 0.354] 0.000 [0.000, 0.658] 0.000 [0.000, 0.658] 0.000 [0.000, 0.324]     0.857 [nan, nan]      1.000       0.111       0.000               NaN      0.857     7.0
+      madd_aared_len   all       159    92     67 0.011 [0.002, 0.059] 0.075 [0.032, 0.163] 0.657 [0.537, 0.759] 0.732 [0.650, 0.795] 0.986 [0.973, 0.998]      0.079       0.119       0.167             0.941      0.950    92.0
+      madd_aared_len adult       150    87     63 0.011 [0.002, 0.062] 0.079 [0.034, 0.173] 0.698 [0.576, 0.798] 0.777 [0.694, 0.836] 0.992 [0.979, 0.999]      0.030       0.120       0.170             0.941      0.957    87.0
+      madd_aared_len child         9     5      4 0.000 [0.000, 0.434] 0.000 [0.000, 0.490] 0.000 [0.000, 0.490] 0.000 [0.000, 0.324]     0.900 [nan, nan]      0.875       0.111       0.111               NaN      0.855     5.0
+    noon_mokhfah_len   all       159   118     41 0.004 [0.000, 0.032] 0.098 [0.039, 0.225] 0.402 [0.257, 0.543] 0.564 [0.486, 0.639] 0.927 [0.883, 0.979]      0.423       0.019       0.013             0.924      0.919   118.0
+    noon_mokhfah_len adult       150   111     39 0.005 [0.000, 0.033] 0.103 [0.041, 0.236] 0.423 [0.271, 0.566] 0.599 [0.518, 0.674] 0.923 [0.884, 0.971]      0.388       0.020       0.013             0.924      0.919   111.0
+    noon_mokhfah_len child         9     7      2 0.000 [0.000, 0.354] 0.000 [0.000, 0.658] 0.000 [0.000, 0.658] 0.000 [0.000, 0.299]     1.000 [nan, nan]      1.000       0.000       0.000               NaN      0.933     7.0
+noon_moshaddadah_len   all       159   131     28 0.000 [0.000, 0.028] 0.071 [0.020, 0.226] 0.411 [0.265, 0.609] 0.803 [0.730, 0.855] 0.978 [0.959, 0.992]      0.190       0.025       0.006             0.957      0.941   131.0
+noon_moshaddadah_len adult       150   124     26 0.000 [0.000, 0.030] 0.077 [0.021, 0.241] 0.442 [0.288, 0.645] 0.853 [0.782, 0.898] 0.979 [0.959, 0.994]      0.140       0.027       0.007             0.957      0.942   124.0
+noon_moshaddadah_len child         9     7      2 0.000 [0.000, 0.354] 0.000 [0.000, 0.658] 0.000 [0.000, 0.658] 0.000 [0.000, 0.299]     1.000 [nan, nan]      1.000       0.000       0.000               NaN      0.928     7.0
+       qalo_alif_len   all       159   134     25 0.007 [0.001, 0.041] 0.040 [0.007, 0.195] 0.480 [0.300, 0.665] 0.736 [0.663, 0.804] 0.966 [0.930, 0.986]      0.243       0.082       0.019             0.956      0.959   134.0
+       qalo_alif_len adult       150   127     23 0.008 [0.001, 0.043] 0.043 [0.008, 0.210] 0.522 [0.330, 0.708] 0.768 [0.691, 0.831] 0.960 [0.916, 0.983]      0.210       0.080       0.020             0.956      0.957   127.0
+       qalo_alif_len child         9     7      2 0.000 [0.000, 0.354] 0.000 [0.000, 0.658] 0.000 [0.000, 0.658] 0.188 [0.071, 0.591]     1.000 [nan, nan]      0.812       0.111       0.000             1.000      1.000     7.0
+        qalo_waw_len   all       159   137     22 0.007 [0.001, 0.040] 0.091 [0.025, 0.278] 0.682 [0.473, 0.836] 0.783 [0.709, 0.843] 0.967 [0.924, 0.995]      0.196       0.101       0.019             0.947      0.972   137.0
+        qalo_waw_len adult       150   129     21 0.008 [0.001, 0.043] 0.095 [0.027, 0.289] 0.714 [0.500, 0.862] 0.824 [0.751, 0.878] 0.971 [0.929, 0.998]      0.154       0.093       0.020             0.947      0.975   129.0
+        qalo_waw_len child         9     8      1 0.000 [0.000, 0.324] 0.000 [0.000, 0.793] 0.000 [0.000, 0.793] 0.000 [0.000, 0.354]                           1.000       0.222       0.000               NaN      0.923     8.0
+            qalqalah   all       159   120     39 0.000 [0.000, 0.031] 0.077 [0.027, 0.203] 0.551 [0.410, 0.707] 0.803 [0.731, 0.859] 0.992 [0.979, 0.998]      0.150       0.075       0.044             0.960      0.964   120.0
+            qalqalah adult       150   114     36 0.000 [0.000, 0.033] 0.083 [0.029, 0.218] 0.597 [0.449, 0.752] 0.849 [0.780, 0.899] 0.991 [0.975, 0.998]      0.101       0.073       0.047             0.960      0.962   114.0
+            qalqalah child         9     6      3 0.000 [0.000, 0.390] 0.000 [0.000, 0.562] 0.000 [0.000, 0.562] 0.000 [0.000, 0.324]     1.000 [nan, nan]      1.000       0.111       0.000               NaN      1.000     6.0
+       separate_madd   all       159   117     42 0.017 [0.005, 0.060] 0.048 [0.013, 0.158] 0.833 [0.694, 0.917] 0.920 [0.860, 0.952] 0.970 [0.915, 1.000]      0.073       0.094       0.006             0.963      0.981   117.0
+       separate_madd adult       150   111     39 0.018 [0.005, 0.063] 0.051 [0.014, 0.169] 0.897 [0.764, 0.959] 0.974 [0.927, 0.989] 0.977 [0.927, 1.000]      0.018       0.093       0.007             0.963      0.985   111.0
+       separate_madd child         9     6      3 0.000 [0.000, 0.390] 0.000 [0.000, 0.562] 0.000 [0.000, 0.562] 0.000 [0.000, 0.324]     0.667 [nan, nan]      1.000       0.111       0.000               NaN      0.909     6.0
+
+== regression vs notebook ==
+          metric                label  value    lo    hi baseline                   result                                                                   source
+clip_false_alarm                  ALL  0.041 0.017 0.080   <= 0.1                     pass product target (2026-12-10): P(>=1 false flag on a clip's correct slots)
+             AUC        separate_madd  0.970 0.915 1.000 >= 0.934 pass (CI spans baseline)                                                    notebook: tempo ratio
+             AUC       madd_aared_len  0.986 0.973 0.998 >= 0.904                     pass                                                           notebook: dll4
+       forced_F1 noon_moshaddadah_len  0.941   NaN   NaN  >= 0.92                     pass                                              notebook: F1, correct class
+       forced_F1     noon_mokhfah_len  0.919   NaN   NaN >= 0.775                     pass                                              notebook: F1, correct class
+             AUC             qalqalah  0.992 0.979 0.998 >= 0.972                     pass                                            notebook: fused CV classifier
+          caught             qalqalah  0.551 0.410 0.707  > 0.266                     pass                                                notebook: fused, at FR 1%
+
+== reject thresholds (pool used, FR bound it gives) ==
+               label  band     level_reject  alpha_eff_median  no_reject_threshold         level_accept
+      allam_alif_len adult        rule/tier            0.0095                  0.0            rule/tier
+      allam_alif_len child rule (too small)               NaN                  1.0 family (accept only)
+        laa_alif_len adult        rule/tier            0.0095                  0.0            rule/tier
+        laa_alif_len child rule (too small)               NaN                  1.0 family (accept only)
+      madd_aared_len adult       rule (max)            0.0159                  0.0            rule/tier
+      madd_aared_len child rule (too small)               NaN                  1.0 family (accept only)
+    noon_mokhfah_len adult       rule (max)            0.0115                  0.0            rule/tier
+    noon_mokhfah_len child rule (too small)               NaN                  1.0     rule (too small)
+noon_moshaddadah_len adult       rule (max)            0.0102                  0.0            rule/tier
+noon_moshaddadah_len child rule (too small)               NaN                  1.0     rule (too small)
+       qalo_alif_len adult        rule/tier            0.0095                  0.0            rule/tier
+       qalo_alif_len child rule (too small)               NaN                  1.0 family (accept only)
+        qalo_waw_len adult        rule/tier            0.0095                  0.0            rule/tier
+        qalo_waw_len child rule (too small)               NaN                  1.0 family (accept only)
+            qalqalah adult       rule (max)            0.0118                  0.0            rule/tier
+            qalqalah child rule (too small)               NaN                  1.0     rule (too small)
+       separate_madd adult       rule (max)            0.0159                  0.0            rule/tier
+       separate_madd child rule (too small)               NaN                  1.0 family (accept only)
+
+== Stage 2 -> 3 consistency (same truth; flag = OOF AUC more than 0.03 below best raw feature) ==
+               label   n  n_err    best_raw_feature  raw_auc  oof_auc   drop  flag  fold_auc_mean  fold_auc_sd  fold_auc_min score_ok_q50_q99 score_err_q10_q50            auc_by_error_value                                                      labels_by_rule
+      allam_alif_len 146     19       logit_dll_out    0.929    0.954 -0.025 False          0.949        0.073         0.750      0.014/0.458       0.231/0.960   {1: 0.959, 3: 0.85, 4: 1.0}                               madd_tabii:{1: 6, 2: 127, 3: 4, 4: 9}
+        laa_alif_len 147     25       logit_dll_out    0.928    0.962 -0.034 False          0.971        0.022         0.932      0.013/0.473       0.116/0.910 {1: 0.92, 3: 0.966, 4: 0.998}                              madd_tabii:{1: 7, 2: 122, 3: 8, 4: 10}
+      madd_aared_len 140     58        logit_jp_out    0.999    0.986  0.012 False          0.987        0.023         0.929      0.030/0.914       0.808/0.994          {2: 0.981, 6: 0.994}                                    madd_aared:{2: 27, 4: 82, 6: 31}
+    noon_mokhfah_len 156     40         ghunna_frac    0.854    0.927 -0.073 False          0.937        0.047         0.841      0.062/0.548       0.213/0.692            {0: 1.0, 1: 0.901}                                        ikhfa:{0: 14, 1: 26, 2: 116}
+noon_moshaddadah_len 155     27       logit_dll_out    0.931    0.978 -0.047 False          0.984        0.012         0.967      0.012/0.684       0.325/0.746                    {0: 0.978}                                    noon_moshaddadah:{0: 27, 1: 128}
+       qalo_alif_len 146     23       logit_dll_out    0.957    0.966 -0.008 False          0.955        0.044         0.852      0.011/0.416       0.133/0.832   {1: 0.97, 3: 0.953, 4: 1.0}                              madd_tabii:{1: 4, 2: 123, 3: 15, 4: 4}
+        qalo_waw_len 143     19       logit_dll_out    0.931    0.967 -0.037 False          0.965        0.043         0.859      0.015/0.520       0.095/0.820          {1: 0.974, 3: 0.953}                              madd_tabii:{1: 6, 2: 124, 3: 11, 4: 2}
+            qalqalah 147     37 release_periodic_ms    0.920    0.992 -0.072 False          0.993        0.010         0.971      0.011/0.690       0.351/0.927                    {0: 0.991}                                       qalqala_kubra:{0: 37, 1: 110}
+       separate_madd 144     40         dist_voiced    0.976    0.970  0.006 False          0.962        0.066         0.792      0.004/0.285       0.690/0.995           {2: 0.999, 6: 0.83} madd_monfasel:{2: 32, 4: 67, 5: 15, 6: 7}; madd_tabii:{2: 22, 4: 1}
+
+== per-slot alpha vs clip false alarm and errors caught ==
+ alpha  clip_false_alarm  cfa_lo  cfa_hi  FR_adult  caught_adult  coverage_adult  qalqalah_caught
+0.0050             0.009   0.003   0.045    0.0014         0.245           0.731            0.000
+0.0075             0.016   0.003   0.045    0.0024         0.372           0.748            0.551
+0.0100             0.041   0.017   0.080    0.0066         0.628           0.810            0.551
+0.0200             0.072   0.044   0.127    0.0123         0.641           0.818            0.551
+
+FR = P(reject | correct), FA = P(accept | wrong), caught = P(reject | wrong), coverage = decided / judgeable. Children: thresholds from adult pools at the shift-robust level; an infinite threshold means no child verdict on that side (uncertain instead). '(max)' = the rule's own pool was too small for alpha, so rejects need a score above every calibration score: FR <= alpha_eff = 1/(n+1). clip_fa_if_independent = 1 - prod(1 - FR_label): with ~9 judged slots per clip, per-slot FR of 1% already gives ~9% clips with a false flag, so a clip-level target of 4.4% needs per-slot alpha ~0.5%.
+
+== product modes (FR fixed; beta = max P(pass | wrong)) ==
+    mode     FR     FA  uncertain  caught  coverage
+  strict 0.0062 0.0290     0.3289  0.5871    0.6344
+standard 0.0062 0.0742     0.1968  0.5871    0.7666
+  gentle 0.0062 0.1355     0.1020  0.5871    0.8614

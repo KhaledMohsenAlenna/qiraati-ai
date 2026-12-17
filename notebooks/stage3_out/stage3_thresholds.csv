@@ -1,0 +1,19 @@
+label,band,level_reject,alpha_eff_median,no_reject_threshold,level_accept
+allam_alif_len,adult,rule/tier,0.0095,0.0,rule/tier
+allam_alif_len,child,rule (too small),,1.0,family (accept only)
+laa_alif_len,adult,rule/tier,0.0095,0.0,rule/tier
+laa_alif_len,child,rule (too small),,1.0,family (accept only)
+madd_aared_len,adult,rule (max),0.0159,0.0,rule/tier
+madd_aared_len,child,rule (too small),,1.0,family (accept only)
+noon_mokhfah_len,adult,rule (max),0.0115,0.0,rule/tier
+noon_mokhfah_len,child,rule (too small),,1.0,rule (too small)
+noon_moshaddadah_len,adult,rule (max),0.0102,0.0,rule/tier
+noon_moshaddadah_len,child,rule (too small),,1.0,rule (too small)
+qalo_alif_len,adult,rule/tier,0.0095,0.0,rule/tier
+qalo_alif_len,child,rule (too small),,1.0,family (accept only)
+qalo_waw_len,adult,rule/tier,0.0095,0.0,rule/tier
+qalo_waw_len,child,rule (too small),,1.0,family (accept only)
+qalqalah,adult,rule (max),0.0118,0.0,rule/tier
+qalqalah,child,rule (too small),,1.0,rule (too small)
+separate_madd,adult,rule (max),0.0159,0.0,rule/tier
+separate_madd,child,rule (too small),,1.0,family (accept only)

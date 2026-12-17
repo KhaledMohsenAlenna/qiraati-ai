@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tajweed-eval"
+version = "1.0.0"
+description = "Qiraati (قراءاتي): multi-riwayah Quran recitation assessment"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas"]
+
+[project.scripts]
+qiraati = "qiraati.cli:main"
+
+[project.optional-dependencies]
+phonetic = ["quran-transcript>=0.7"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["tajweed_eval*", "qiraati*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tajweed_eval/eval"]

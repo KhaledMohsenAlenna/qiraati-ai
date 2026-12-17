@@ -1,0 +1,178 @@
+=== 1. STAGE 3 OVERALL (ALL / all) ===
+{
+  "speakers": 159,
+  "n_ok": 1121,
+  "n_err": 310,
+  "FR": 0.006244,
+  "FA": 0.074194,
+  "caught": 0.587097,
+  "coverage": 0.766616,
+  "uncertain": 0.196752,
+  "not_judged": 0.074773,
+  "AUC": 0.9703,
+  "macro_F1_decided": 0.952874,
+  "forced_F1": 0.957383
+}
+
+=== 2. STAGE 3 BY RULE (band=all) ===
+               label  n_ok  n_err     FR     FA  caught  coverage  uncertain  not_judged    AUC  macro_F1_decided  forced_F1
+      allam_alif_len   140     19 0.0036 0.0526  0.5263    0.7671     0.2055      0.0818 0.9542            0.9617     0.9692
+        laa_alif_len   132     27 0.0076 0.1111  0.6111    0.8027     0.1905      0.0755 0.9618            0.9359     0.9603
+      madd_aared_len    92     67 0.0109 0.0746  0.6567    0.7321     0.0786      0.1195 0.9863            0.9411     0.9500
+    noon_mokhfah_len   118     41 0.0042 0.0976  0.4024    0.5641     0.4231      0.0189 0.9272            0.9238     0.9195
+noon_moshaddadah_len   131     28 0.0000 0.0714  0.4107    0.8032     0.1903      0.0252 0.9780            0.9569     0.9414
+       qalo_alif_len   134     25 0.0075 0.0400  0.4800    0.7363     0.2432      0.0818 0.9655            0.9562     0.9587
+        qalo_waw_len   137     22 0.0073 0.0909  0.6818    0.7832     0.1958      0.1006 0.9673            0.9465     0.9723
+            qalqalah   120     39 0.0000 0.0769  0.5513    0.8027     0.1497      0.0755 0.9916            0.9602     0.9640
+       separate_madd   117     42 0.0171 0.0476  0.8333    0.9201     0.0729      0.0943 0.9703            0.9626     0.9811
+
+=== 3. ORDERED USER ASSESSMENT ===
+{
+  "viterbi_duration_ratio": [
+    1.8000000000000003,
+    2.0,
+    6.2,
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    NaN
+  ],
+  "viterbi_duration_s": [
+    0.360526256443299,
+    0.4005847293814433,
+    1.2418126610824742,
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    NaN
+  ],
+  "ghunna_fraction": [
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    NaN
+  ],
+  "canonical_probability": [
+    NaN,
+    NaN,
+    NaN,
+    0.9992268809787574,
+    0.9996462377003237,
+    0.9940489225329768,
+    0.9999487020058961,
+    0.9996745171739234
+  ],
+  "verdict_distribution": {
+    "accept": {
+      "count": 8,
+      "pct": 50.0
+    },
+    "reject": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "uncertain": {
+      "count": 5,
+      "pct": 31.25
+    },
+    "not_judged": {
+      "count": 3,
+      "pct": 18.75
+    }
+  },
+  "stage_execution_latency": {
+    "stages_1_2_ms": 0.0,
+    "stage_3_ms": 0.0
+  },
+  "not_computed_currently": {
+    "per": null,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "false_rejection": null,
+    "false_acceptance": null,
+    "coverage": null
+  }
+}
+
+=== 4. USER CLIP SLOTS ===
+[
+  {
+    "word": "إِلَّا",
+    "rule": "tashdeed",
+    "verdict": "uncertain",
+    "ratio_vit": 1.8,
+    "dur_vit_s": 0.3605,
+    "p_canonical": null,
+    "reason": "not calibrated for this rule"
+  },
+  {
+    "word": "عَلَّمْتَنَآ",
+    "rule": "tashdeed",
+    "verdict": "not_judged",
+    "ratio_vit": 2.0,
+    "dur_vit_s": 0.4006,
+    "p_canonical": null,
+    "reason": "lahn_jali"
+  },
+  {
+    "word": "عَلَّمْتَنَآ",
+    "rule": "madd_monfasel",
+    "verdict": "not_judged",
+    "ratio_vit": 6.2,
+    "dur_vit_s": 1.2418,
+    "p_canonical": null,
+    "reason": "lahn_jali"
+  },
+  {
+    "word": "عَلَّمْتَنَآ",
+    "rule": "izhar_shafawi",
+    "verdict": "not_judged",
+    "ratio_vit": null,
+    "dur_vit_s": null,
+    "p_canonical": 0.99923,
+    "reason": "lahn_jali"
+  },
+  {
+    "word": "ٱلْعَلِيمُ",
+    "rule": "hamzat_wasl",
+    "verdict": "uncertain",
+    "ratio_vit": null,
+    "dur_vit_s": null,
+    "p_canonical": 0.99965,
+    "reason": "not calibrated for this rule"
+  },
+  {
+    "word": "ٱلْعَلِيمُ",
+    "rule": "lam_qamariya",
+    "verdict": "uncertain",
+    "ratio_vit": null,
+    "dur_vit_s": null,
+    "p_canonical": 0.99405,
+    "reason": "not calibrated for this rule"
+  },
+  {
+    "word": "ٱلْحَكِيمُ",
+    "rule": "hamzat_wasl",
+    "verdict": "uncertain",
+    "ratio_vit": null,
+    "dur_vit_s": null,
+    "p_canonical": 0.99995,
+    "reason": "not calibrated for this rule"
+  },
+  {
+    "word": "ٱلْحَكِيمُ",
+    "rule": "lam_qamariya",
+    "verdict": "uncertain",
+    "ratio_vit": null,
+    "dur_vit_s": null,
+    "p_canonical": 0.99967,
+    "reason": "not calibrated for this rule"
+  }
+]

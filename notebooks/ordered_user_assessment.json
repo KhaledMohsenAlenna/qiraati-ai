@@ -1,0 +1,73 @@
+{
+  "viterbi_duration_ratio": [
+    1.8000000000000003,
+    2.0,
+    6.2,
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    NaN
+  ],
+  "viterbi_duration_s": [
+    0.360526256443299,
+    0.4005847293814433,
+    1.2418126610824742,
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    NaN
+  ],
+  "ghunna_fraction": [
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    NaN,
+    NaN
+  ],
+  "canonical_probability": [
+    NaN,
+    NaN,
+    NaN,
+    0.9992268809787574,
+    0.9996462377003237,
+    0.9940489225329768,
+    0.9999487020058961,
+    0.9996745171739234
+  ],
+  "verdict_distribution": {
+    "accept": {
+      "count": 8,
+      "pct": 50.0
+    },
+    "reject": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "uncertain": {
+      "count": 5,
+      "pct": 31.25
+    },
+    "not_judged": {
+      "count": 3,
+      "pct": 18.75
+    }
+  },
+  "stage_execution_latency": {
+    "stages_1_2_ms": 0.0,
+    "stage_3_ms": 0.0
+  },
+  "not_computed_currently": {
+    "per": null,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "false_rejection": null,
+    "false_acceptance": null,
+    "coverage": null
+  }
+}

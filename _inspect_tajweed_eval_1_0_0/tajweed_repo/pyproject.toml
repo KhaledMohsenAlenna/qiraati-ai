@@ -1,0 +1,12 @@
+[project]
+name = "tajweed-eval"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas"]
+
+[project.optional-dependencies]
+phonetic = ["quran-transcript>=0.7"]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tajweed_eval/eval"]

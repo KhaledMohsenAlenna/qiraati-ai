@@ -1,0 +1,123 @@
+{
+  "sura": 2,
+  "aya": 32,
+  "base_unit_s": 0.200292,
+  "prosody_slots": [
+    {
+      "word": "لَا",
+      "rule": "madd_tabii",
+      "mode": "duration",
+      "target_harakat": 2,
+      "target_dur_s": 0.400584,
+      "verdict": "accept"
+    },
+    {
+      "word": "لَنَآ",
+      "rule": "madd_monfasel",
+      "mode": "duration",
+      "target_harakat": 4,
+      "target_dur_s": 0.801168,
+      "verdict": "accept"
+    },
+    {
+      "word": "إِلَّا",
+      "rule": "tashdeed",
+      "mode": "articulation",
+      "p_canonical": null,
+      "verdict": "uncertain"
+    },
+    {
+      "word": "إِلَّا",
+      "rule": "madd_tabii",
+      "mode": "duration",
+      "target_harakat": 2,
+      "target_dur_s": 0.400584,
+      "verdict": "accept"
+    },
+    {
+      "word": "مَا",
+      "rule": "madd_tabii",
+      "mode": "duration",
+      "target_harakat": 2,
+      "target_dur_s": 0.400584,
+      "verdict": "accept"
+    },
+    {
+      "word": "إِنَّكَ",
+      "rule": "noon_moshaddadah",
+      "mode": "sifa",
+      "ghunna": true,
+      "ghunna_frac": 0.6864527463912964,
+      "verdict": "accept"
+    },
+    {
+      "word": "أَنتَ",
+      "rule": "ikhfa",
+      "mode": "sifa",
+      "ghunna": true,
+      "ghunna_frac": 0.6446588039398193,
+      "verdict": "accept"
+    },
+    {
+      "word": "ٱلْعَلِيمُ",
+      "rule": "madd_tabii",
+      "mode": "duration",
+      "target_harakat": 2,
+      "target_dur_s": 0.400584,
+      "verdict": "accept"
+    },
+    {
+      "word": "ٱلْحَكِيمُ",
+      "rule": "madd_aared",
+      "mode": "duration",
+      "target_harakat": 4,
+      "target_dur_s": 0.801168,
+      "verdict": "accept"
+    },
+    {
+      "word": "ٱلْعَلِيمُ",
+      "rule": "hamzat_wasl",
+      "mode": "articulation",
+      "p_canonical": 0.9996462377003237,
+      "verdict": "uncertain"
+    },
+    {
+      "word": "ٱلْعَلِيمُ",
+      "rule": "lam_qamariya",
+      "mode": "articulation",
+      "p_canonical": 0.9940489225329768,
+      "verdict": "uncertain"
+    },
+    {
+      "word": "ٱلْحَكِيمُ",
+      "rule": "hamzat_wasl",
+      "mode": "articulation",
+      "p_canonical": 0.9999487020058961,
+      "verdict": "uncertain"
+    },
+    {
+      "word": "ٱلْحَكِيمُ",
+      "rule": "lam_qamariya",
+      "mode": "articulation",
+      "p_canonical": 0.9996745171739234,
+      "verdict": "uncertain"
+    }
+  ],
+  "skipped_lahn_jali": [
+    {
+      "word": "عَلَّمْتَنَآ",
+      "rule": "tashdeed",
+      "reason": "lahn_jali"
+    },
+    {
+      "word": "عَلَّمْتَنَآ",
+      "rule": "madd_monfasel",
+      "reason": "lahn_jali"
+    },
+    {
+      "word": "عَلَّمْتَنَآ",
+      "rule": "izhar_shafawi",
+      "reason": "lahn_jali"
+    }
+  ]
+}

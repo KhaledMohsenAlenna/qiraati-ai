@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.wav
+*.mp3
+*.flac
+stage2_cache/
+_inspect_*/
+artifacts/
+.claude/
+CLAUDE.md
+.DS_Store
+Thumbs.db
