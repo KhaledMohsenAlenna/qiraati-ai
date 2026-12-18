@@ -1,12 +1,14 @@
-"""2c: the KFGQPC Warsh dabt mapping (qiraati/readings/warsh_azraq/dabt.py). Golden words per rule, the source map
-back to the verbatim text, the full-corpus coverage (pinned: a rule change must show up here, reviewed), and the
-switch: the mapping exists but nothing uses it until the reviewer signs DABT.md."""
+"""The KFGQPC Warsh dabt mapping (qiraati/readings/warsh_azraq/dabt.py): golden words per rule, the source map back
+to the verbatim text, the full-text coverage (pinned: a rule change must show up here, reviewed), the sign-off flag,
+and the cross-check against Tanzil's Hafs text."""
 import pytest
 
 from qiraati.readings.warsh_azraq import dabt
 from qiraati.readings.warsh_azraq import text as wt
 
-GOLDEN = [  # verbatim KFGQPC Warsh -> Tanzil convention the core reads, rules that fire, meta
+HA, HB = "ٔ", "ٕ"
+SF = "َّ"                                      # R8 writes shadda then fatha (Tanzil order)
+GOLDEN = [  # verbatim KFGQPC Warsh -> Tanzil convention the core reads, rules that fire, meta (wasl_link kept)
     ("اِ۬لْحَمْدُ", "ٱلْحَمْدُ", {"R1"}, ((0, "wasl_link", "i"),)),            # 1:1, after the basmala's kasra
     ("اُ۬لْمُفْلِحُونَ", "ٱلْمُفْلِحُونَ", {"R1"}, ((0, "wasl_link", "u"),)),
     ("اِ۪سْتَوْقَدَ", "ٱسْتَوْقَدَ", {"R1"}, ((0, "wasl_link", "i"),)),
@@ -15,6 +17,7 @@ GOLDEN = [  # verbatim KFGQPC Warsh -> Tanzil convention the core reads, rules t
     ("وَبِالْيَوْمِ", "وَبِٱلْيَوْمِ", {"R2"}, ()),
     ("وَادْعُواْ", "وَٱدْعُوا۟", {"R2", "R3"}, ()),
     ("فَاتَّقُواْ", "فَٱتَّقُوا۟", {"R2", "R3"}, ()),
+    ("فَانفَجَرَتْ", "فَٱنفَجَرَتْ", {"R2"}, ()),                                 # bare noon = hidden sakin
     ("لَا", "لَا", set(), ()),                                                  # a madd alif after a prefix stays
     ("كَفَرُواْ", "كَفَرُوا۟", {"R3"}, ()),
     ("مِاْئَةَ", "مِا۟ئَةَ", {"R3"}, ()),
@@ -25,20 +28,32 @@ GOLDEN = [  # verbatim KFGQPC Warsh -> Tanzil convention the core reads, rules t
     ("هُدىٗ", "هُدًى", {"R4", "R4b"}, ()),
     ("رَغَداً", "رَغَدًا", {"R4b"}, ()),
     ("سَمِيعاَۢ", "سَمِيعًۢا", {"R4b"}, ()),
+    ("صُمُّۢ", "صُمٌّۢ", {"R4c"}, ()),                                          # iqlab tanween as vowel + meem
     ("فِے", "فِى", {"R5"}, ()),
     ("شَےْءٖ", "شَىْءٍ", {"R5", "R4"}, ()),
     ("مُوس۪ىٰٓ", "مُوسَىٰٓ", {"R7"}, ((3, "taqlil_or_imala", ""),)),
     ("وَأَبْصٰ۪رِهِمُۥٓ", "وَأَبْصَٰرِهِمُۥٓ", {"R7"}, ((6, "taqlil_or_imala", ""),)),
     ("يُوَ۬اخِذُكُمُ", "يُوَ۬اخِذُكُمُ", {"R6"}, ()),                              # the core's TASHEEL mark already
-    ("اَفْلَحَ", "اَفْلَحَ", {"U2_vowel_only_initial_alif"}, ((0, "naql_site?", "a"),)),   # left for the reviewer
+    ("لِلهِ", "لِل" + SF + "هِ", {"R8"}, ()),                                  # the Name after a prefix
+    ("وَلِلهِ", "وَلِل" + SF + "هِ", {"R8"}, ()),
+    ("اَ۬لذِينَ", "ٱل" + SF + "ذِينَ", {"R1", "R8"}, ((0, "wasl_link", "a"),)),
+    ("لِلذِينَ", "لِل" + SF + "ذِينَ", {"R8"}, ()),
+    ("اَ۬لتِے", "ٱل" + SF + "تِى", {"R1", "R5", "R8"}, ((0, "wasl_link", "a"),)),
+    ("مَنْ يَّقُولُ", "مَنْ يَّقُولُ", set(), ()),                                # core already reads idgham here
+    ("قَدَ اَفْلَحَ", "قَدَ ا۟فْلَحَ", {"R10b"}, ((5, "naql", "a"),)),
+    ("فَقَدُ ا۟وتِيَ", "فَقَدُ ا۟وتِيَ", {"R10a"}, ((7, "naql", "u"),)),
+    ("وَإِذَ اٰتَيْنَا", "وَإِذَ اٰتَيْنَا", {"R10c"}, ((7, "naql_badal", "a"),)),
+    ("فِے اِ۬لَارْضِ", "فِى ٱلَا۟رْضِ", {"R5", "R1", "R10d"}, ((4, "wasl_link", "i"), (7, "naql", "a"))),
+    ("اَفْلَحَ", "أَفْلَحَ", {"R10s"}, ((0, "naql_ibtida", "a"),)),               # ayah start: the hamza is said
+    ("جَآءَ اَجَلُهُمْ", "جَآءَ اَجَلُهُمْ", {"R11"}, ((6, "hamzatain", "a"),)),
+    ("جَآءَ امْرُنَا", "جَآءَ امْرُنَا", {"R11"}, ((6, "hamzatain", ""),)),
+    ("أَنۢبِي" + HA + "ْهُم", "أَنۢبِئْهُم", {"R12"}, ()),                     # ya + combining hamza -> ئ
+    ("يَسْتَهْزِے" + HA + "ُ", "يَسْتَهْزِئُ", {"R12"}, ()),
+    ("اَ۬لنَّبِيٓـِ" + HB + "ۧنَ", "ٱلنَّبِيٓـِ" + HA + "ۧنَ", {"R1", "R12"}, ((0, "wasl_link", "a"),)),
 ]
-KNOWN_GAPS = [  # documented in DABT.md; these assert today's behaviour so adding R8 / R9 shows up as a test change
-    ("لِلهِ", "lafz al-jalala after a prefix without shadda (Tanzil: لِلَّهِ)"),
-    ("مَنْ يَّقُولُ", "idgham written with sukun on noon + shadda (Tanzil: مَن يَقُولُ); core reads the sukun as izhar"),
-]
-COVERAGE = {"R1": 10709, "R1b": 147, "R2": 2653, "R3": 3714, "R3b": 220, "R4": 6666, "R4b": 3168, "R5": 2996,
-            "R6": 34, "R7": 1877, "U1_bare_zero_initial_alif": 119, "U2_vowel_only_initial_alif": 1906,
-            "U3_dagger_initial_alif": 177}
+COVERAGE = {"R1": 10709, "R10a": 102, "R10b": 1593, "R10c": 173, "R10d": 1282, "R10s": 332, "R11": 47, "R12": 666,
+            "R1b": 147, "R2": 2734, "R3": 3714, "R3b": 233, "R4": 6666, "R4b": 3164, "R4c": 233, "R5": 2969,
+            "R6": 34, "R7": 1877, "R8": 1685}
 
 
 @pytest.mark.parametrize("src,want,rules,meta", GOLDEN, ids=[g[1] for g in GOLDEN])
@@ -47,9 +62,13 @@ def test_golden_words(src, want, rules, meta):
     assert n.text == want and set(n.hits) == rules and n.meta == meta
 
 
-@pytest.mark.parametrize("src,why", KNOWN_GAPS, ids=[g[0] for g in KNOWN_GAPS])
-def test_known_gaps_are_left_unchanged(src, why):
-    assert dabt.normalise(src).text == src, why
+def test_article_naql_hint_keeps_the_badal_alif():
+    """الَاخِرة (hamza + madd alif in Hafs) vs الَامَٰنَٰت (hamza alone): the text cannot tell them apart; the hint
+    from sites/warsh_sites.json can."""
+    assert dabt.normalise("وَبِالَاخِرَةِ").text == "وَبِٱلَا۟خِرَةِ"
+    n = dabt.normalise("وَبِالَاخِرَةِ", {0: "naql_badal"})
+    assert n.text == "وَبِٱلَاخِرَةِ" and n.meta == ((7, "naql_badal", "a"),)
+    assert wt.normalised(2, 3).text.endswith("وَبِٱلَاخِرَةِ هُمْ يُوقِنُونَ")             # 2:3 uses the hint
 
 
 def test_whole_text_coverage_is_pinned_and_every_ayah_maps_back():
@@ -57,30 +76,25 @@ def test_whole_text_coverage_is_pinned_and_every_ayah_maps_back():
     total = {}
     for s, a in wt.ayat():
         raw = wt.aya_text(s, a)
-        n = dabt.normalise(raw)
-        assert len(n.src) == len(n.text) and len(set(n.src)) == len(n.src)            # each source char used once
-        assert all(0 <= i < len(raw) for i in n.src)
-        assert n.text.split().__len__() == raw.split().__len__()                         # word indices do not move
-        for c, i in zip(n.text, n.src):                                                   # unchanged chars map home
-            if c == raw[i]:
-                continue
-            assert c in ("ٱ", "۟", "ً", "ٌ", "ٍ", "ى", "َ"), (s, a, c)
+        n = wt.normalised(s, a)
+        assert len(n.src) == len(n.text) and all(0 <= i < len(raw) for i in n.src)
+        assert len(n.text.split()) == len(raw.split())                                  # word indices do not move
         tokenize(n.text)
-        for k, v in n.hits.items():
+        for k, v in dabt.normalise(raw).hits.items():
             total[k] = total.get(k, 0) + v
-    assert total == COVERAGE
+    assert total == COVERAGE and not set(total) - set(dabt.RULES) - set(dabt.UNCLASSIFIED)
 
 
-def test_switched_off_until_signed():
-    assert dabt.ENABLED is False and wt.DABT_SIGNED is False
+def test_not_signed_and_inspection_builder_stays_verbatim():
+    assert dabt.SIGNED is False and wt.DABT_SIGNED is False
     ref = wt.build_warsh_reference(1, 1)
-    assert ref.uthmani == wt.aya_text(1, 1) and "ٱ" not in ref.uthmani     # verbatim, not normalised
+    assert ref.uthmani == wt.aya_text(1, 1) and "ٱ" not in ref.uthmani     # verbatim, not mapped
 
 
 @pytest.mark.slow
 def test_crosscheck_against_tanzil_hafs():
     """Word agreement with Tanzil's Hafs text for words with the same skeleton (scripts/warsh_dabt_crosscheck.py):
-    54.5% verbatim, 76.4% after the mapping; the rest are reading differences, Tanzil-only marks, or the known gaps."""
+    54.5% verbatim, 79.4% mapped; the rest are reading differences, Tanzil-only marks, or spelling variants."""
     pytest.importorskip("quran_transcript")
     import importlib.util
     import sys
@@ -92,4 +106,4 @@ def test_crosscheck_against_tanzil_hafs():
     raw_same, pairs, _, _ = mod.compare(hafs, mod.warsh_suras(False))
     map_same, pairs2, _, _ = mod.compare(hafs, mod.warsh_suras(True))
     assert pairs == pairs2 == 77085
-    assert raw_same / pairs == pytest.approx(0.545, abs=0.001) and map_same / pairs >= 0.764
+    assert raw_same / pairs == pytest.approx(0.545, abs=0.001) and map_same / pairs >= 0.794

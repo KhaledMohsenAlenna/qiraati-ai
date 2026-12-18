@@ -29,7 +29,17 @@ def naql():
 
 
 @pytest.fixture
-def warsh_tagger():
+def no_warsh():
+    """Set the real Warsh plugin's registration aside (other tests may have registered it) and restore it after."""
+    saved = dispatch._TAGGERS.pop("warsh", None)
+    yield
+    dispatch._TAGGERS.pop("warsh", None)
+    if saved is not None:
+        dispatch._TAGGERS["warsh"] = saved
+
+
+@pytest.fixture
+def warsh_tagger(no_warsh):
     calls = []
 
     def core(ref, first_word, last_word, stop, profile):
@@ -81,7 +91,7 @@ def test_core_branches_fall_through_to_no_hypotheses(measure):
 
 
 # ------------------------------------------------------------------------------------------------ dispatch
-def test_unregistered_riwayah_raises_as_before(warsh_ref):
+def test_unregistered_riwayah_raises_as_before(warsh_ref, no_warsh):
     from tajweed_eval.rules import tag
     from tajweed_eval.rules.extended import tag_all, tag_extended
     for fn in (tag, tag_extended, tag_all):

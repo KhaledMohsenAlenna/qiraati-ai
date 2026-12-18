@@ -53,9 +53,10 @@ def test_no_hafs_text_and_fail_closed_builder():
     assert not wt.DABT_SIGNED
     with pytest.raises(wt.WarshDabtNotSigned):
         wt.build_warsh_reference(2, 2, phonetizer=object())
+    from qiraati.readings.warsh_azraq.tagger import WarshRawText
     from tajweed_eval.rules import WARSH_AZRAQ, tag
-    with pytest.raises(NotImplementedError):                                  # nothing tags Warsh text yet
-        tag(ref, profile=WARSH_AZRAQ)
+    with pytest.raises((NotImplementedError, WarshRawText)):                  # raw KFGQPC text is never tagged:
+        tag(ref, profile=WARSH_AZRAQ)                                         # unregistered, or refused if registered
 
 
 def test_drill_ayat_are_exact_bounded_and_pending():
