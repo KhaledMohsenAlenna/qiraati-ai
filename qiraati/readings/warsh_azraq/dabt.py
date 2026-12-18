@@ -180,7 +180,8 @@ def _word(word: list, hits: Counter, meta: list, base_out: int, prev, hint: str 
             marks = [(ZERO, s) if m == SUKUN else (m, s) for m, s in marks]
             hits["R3"] += 1
         elif (base == "و" and k > 0 and any(m == SUKUN for m, _ in marks)            # R3b
-              and any(m == DAMMA for m, _ in cl[k - 1][1:])):
+              and (any(m == DAMMA for m, _ in cl[k - 1][1:])
+                   or (k == 1 and cl[0][0][0] == ALIF and any(m == ZERO for m, _ in cl[0][1:])))):   # كُفَّارٌ ا۟وْلَٰٓئِكَ
             marks = [(ZERO, s) if m == SUKUN else (m, s) for m, s in marks]
             hits["R3b"] += 1
         if any(m in TANWEEN for m, _ in marks):                                       # R4

@@ -20,7 +20,7 @@ mark as no hamza, the silent alif of naql as a madd.
 | R1b wasl_zero | 147 | اُ۟عْبُدُواْ | ٱعْبُدُوا۟ | |
 | R2 wasl_prefix | 2734 | بِالْغَيْبِ، وَبِالْيَوْمِ، وَادْعُواْ، فَاتَّقُواْ، فَانفَجَرَتْ | بِٱلْغَيْبِ … | bare alif after 1-2 prefixes before lam or a sakin / doubled / bare letter |
 | R3 silent_alif | 3714 | كَفَرُواْ، مِاْئَةَ | كَفَرُوا۟ | |
-| R3b silent_waw | 233 | أُوْلَٰٓئِكَ | أُو۟لَٰٓئِكَ | |
+| R3b silent_waw | 356 | أُوْلَٰٓئِكَ، كُفَّارٌ ا۟وْلَٰٓئِكَ | أُو۟لَٰٓئِكَ | also after a silent naql carrier |
 | R4 tanween | 6666 | قَدِيرٞ، بِسُورَةٖ، مَرَضاٗ | قَدِيرٌ … | |
 | R4b tanween_carrier | 3164 | مَرَضاٗ، هُدىٗ، سَمِيعاَۢ | مَرَضًا، هُدًى، سَمِيعًۢا | |
 | R4c tanween_iqlab | 233 | صُمُّۢ، كَافِرِۢ | صُمٌّۢ | iqlab tanween written as vowel + meem: without it iqlab is missed |

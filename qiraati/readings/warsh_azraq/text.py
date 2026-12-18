@@ -87,15 +87,22 @@ def naql_hints(sura: int, aya: int) -> dict[int, str]:
     return {s["w"]: "naql_badal" for s in sites().get(f"{sura}:{aya}", []) if s["kind"] == "naql_badal"}
 
 
-def build_warsh_drill_reference(sura: int, aya: int, pause_after: tuple[int, ...] = ()) -> Reference:
+def build_warsh_drill_reference(sura: int, aya: int, pause_after: tuple[int, ...] = (), *,
+                                phonetize: bool = False) -> Reference:
     """EXPLICIT WARSH DRILL MODE: the ayah's KFGQPC text mapped by dabt.py (hints from the sites table), as a
-    Reference(riwayah="warsh") the registered Warsh tagger accepts. Uthmani layer only (no Warsh phonetizer yet), so
-    slots are tagged but never scored. While dabt.SIGNED is False every slot is drill-only; nothing here touches
-    Hafs. The mapped text keeps a character map back to the verbatim text (`normalised(sura, aya).src`)."""
-    from . import dabt, tagger
+    Reference(riwayah="warsh") the registered Warsh tagger accepts. phonetize=True adds the WarshPhonetizer's
+    expected phoneme sequence per pause variant (for forced alignment); it changes nothing about judging: while
+    dabt.SIGNED is False and no Warsh judge is calibrated, every slot stays drill-only. Nothing here touches Hafs.
+    The mapped text keeps a character map back to the verbatim text (`normalised(sura, aya).src`)."""
+    from . import tagger
     tagger.register()
     norm = normalised(sura, aya)
-    ref = build_reference(sura, aya, uthmani=norm.text, riwayah="warsh", pause_after=pause_after, phonetize=False)
+    phon = None
+    if phonetize:
+        from .phonetizer import WarshPhonetizer
+        phon = WarshPhonetizer(sura, aya, norm, pause_after=pause_after)
+    ref = build_reference(sura, aya, uthmani=norm.text, riwayah="warsh", pause_after=pause_after,
+                          phonetize=bool(phonetize), phonetizer=phon)
     tagger.remember(ref, norm)
     return ref
 
