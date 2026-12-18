@@ -55,7 +55,7 @@ def check_judge_target(profile, judge_name: str) -> None:
 
 
 def calibrate_warsh(long: pd.DataFrame, clips: pd.DataFrame, meta: pd.DataFrame,
-                    out_dir: str | Path = "stage3_warsh_out", *, k: int = 5, seeds: int = 10,
+                    out_dir: str | Path = "stage3_warsh_out", *, k: int | str = 5, seeds: int = 10,
                     config: JudgeConfig | None = None, tradeoff_alphas: tuple = (),
                     progress: bool = True) -> dict:
     """Fit and export a Warsh judge to ``judge_warsh_v1.json`` beside the Hafs ``judge.json``.
@@ -64,16 +64,27 @@ def calibrate_warsh(long: pd.DataFrame, clips: pd.DataFrame, meta: pd.DataFrame,
     ``judge_path``.  Callers are responsible for supplying Stage 2 rows produced for the Warsh
     reading; this function only guarantees that the profile, metadata, and artifact path are
     Warsh-specific.
+
+    Speaker independence is enforced before anything is fitted: meta must name readers (not clips) and hold at
+    least ``k`` of them; ``k="loso"`` runs Leave-One-Speaker-Out. Writing the judge does NOT change any rule's
+    status: every Warsh rule stays ``uncalibrated_drill_only`` in the registry until a reviewed promotion
+    (qiraati/readings/warsh_azraq/CALIBRATION.md).
     """
+    from tajweed_eval.runner.stage2 import with_readers
+    from .readings.warsh_azraq.calibration_plan import TIERS, assert_speaker_independent
     check_judge_target(WARSH_PROFILE, WARSH_JUDGE)
     out = Path(out_dir)
     if (out / HAFS_JUDGE).exists():
         raise JudgeTargetError(f"{out} holds a Hafs {HAFS_JUDGE}; write the Warsh judge to its own directory")
+    folds = assert_speaker_independent(with_readers(meta), k)
     result = run_stage3(
-        long, clips, meta, out_dir=out, config=config or QDAT_CONFIG, k=k, seeds=seeds,
+        long, clips, meta, out_dir=out, config=config or QDAT_CONFIG, k=folds, seeds=seeds,
         progress=progress, tradeoff_alphas=tradeoff_alphas, recitation_profile=WARSH_PROFILE,
         judge_name=WARSH_JUDGE,
-        judge_info={"product": "qiraati", "recitation_profile": WARSH_PROFILE},
+        judge_info={"product": "qiraati", "recitation_profile": WARSH_PROFILE,
+                    "split": "loso" if k == "loso" else f"{folds}-fold speaker-grouped",
+                    "rule_status": "uncalibrated_drill_only (promotion is a reviewed step)",
+                    "tiers": {t: list(v["rules"]) for t, v in TIERS.items()}},
     )
     result["judge_path"] = out / WARSH_JUDGE
     return result

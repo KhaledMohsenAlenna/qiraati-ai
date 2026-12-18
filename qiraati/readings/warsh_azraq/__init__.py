@@ -6,6 +6,9 @@
   sites/             derived site table (naql_badal, ibdal) from alignment with Tanzil Hafs; reviewer-pending
   rules_registry.py  Warsh-only ReadingRules, allowed values, exception lists, judging status
   tagger.py          registered for riwayah "warsh" when the drill mode is first used; refuses unmapped text
+  phonetizer.py      WarshPhonetizer: expected phoneme sequences for alignment (naql, ibdal, silat mim, Warsh
+                     lengths); taqlil / lam / ra / tashil deferred; opt-in: build_warsh_drill_reference(phonetize=True)
+  calibration_plan.py, CALIBRATION.md   rule tiers A/B/C, dataset schema, speaker-independent folds (no thresholds)
   drills/            drill ayat, reviewer-pending
   WARSH_RULES.md     coverage: what is tagged, and that nothing is judged (every Warsh slot is drill-only)
 
