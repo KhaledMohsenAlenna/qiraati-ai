@@ -1,0 +1,495 @@
+{
+ "reading": "warsh_azraq",
+ "numbering": "Madani (as in the KFGQPC Warsh text); hafs_ref is for orientation only",
+ "text_sha256": "f05d0dc652fd46b38563cacb13242f76f80db4cc64d25873da0bce157253872f",
+ "status": "UNSIGNED: every item awaits reviewer sign-off (reading, allowed set, and focus span)",
+ "items": [
+  {
+   "id": "wd01",
+   "warsh_ref": "1:3",
+   "hafs_ref": "1:4",
+   "focus": "مَلِكِ",
+   "features": [
+    "word_integrity"
+   ],
+   "note": "Nafi': مَلِكِ (Hafs: مَالِكِ); a word_integrity drill",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd02",
+   "warsh_ref": "1:5",
+   "hafs_ref": "1:6",
+   "focus": "اَ۬لصِّرَٰطَ",
+   "features": [
+    "tafkheem"
+   ],
+   "note": "ra heavy before an isti'la letter (exception to tarqiq)",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd03",
+   "warsh_ref": "2:2",
+   "hafs_ref": "2:3",
+   "focus": "يُومِنُونَ",
+   "features": [
+    "ibdal"
+   ],
+   "note": "ibdal of hamza sakina: يُومِنُونَ",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd04",
+   "warsh_ref": "2:2",
+   "hafs_ref": "2:3",
+   "focus": "اَ۬لصَّلَوٰةَ",
+   "features": [
+    "warsh.lam_taghliz"
+   ],
+   "note": "lam after sad with fatha: taghliz",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd05",
+   "warsh_ref": "2:3",
+   "hafs_ref": "2:4",
+   "focus": "بِمَآ أُنزِلَ",
+   "features": [
+    "madd_monfasel"
+   ],
+   "note": "munfasil 6",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd06",
+   "warsh_ref": "2:3",
+   "hafs_ref": "2:4",
+   "focus": "وَبِالَاخِرَةِ",
+   "features": [
+    "warsh.naql",
+    "madd_badal"
+   ],
+   "note": "naql on lam al-ta'rif + badal",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd07",
+   "warsh_ref": "2:5",
+   "hafs_ref": "2:6",
+   "focus": "عَلَيْهِمُۥٓ ءَآنذَرْتَهُمُۥٓ",
+   "features": [
+    "warsh.silat_mim_jam",
+    "tasheel"
+   ],
+   "note": "silat mim al-jam' before hamza (6) + two hamzas in one word",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd08",
+   "warsh_ref": "2:8",
+   "hafs_ref": "2:9",
+   "focus": "ءَامَنُواْۖ",
+   "features": [
+    "madd_badal"
+   ],
+   "note": "badal: qasr / tawassut / ishba', one choice per sitting",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd09",
+   "warsh_ref": "2:10",
+   "hafs_ref": "2:11",
+   "focus": "اِ۬لَارْضِ",
+   "features": [
+    "warsh.naql"
+   ],
+   "note": "naql into lam al-ta'rif: اِ۬لَارْضِ",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd10",
+   "warsh_ref": "2:18",
+   "hafs_ref": "2:19",
+   "focus": "اَ۬لسَّمَآءِ",
+   "features": [
+    "madd_muttasil"
+   ],
+   "note": "muttasil 6",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd11",
+   "warsh_ref": "2:19",
+   "hafs_ref": "2:20",
+   "focus": "شَےْءٖ",
+   "features": [
+    "madd_leen"
+   ],
+   "note": "leen mahmooz (shay')",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd12",
+   "warsh_ref": "2:19",
+   "hafs_ref": "2:20",
+   "focus": "وَأَبْصٰ۪رِهِمُۥٓۖ",
+   "features": [
+    "warsh.taqlil"
+   ],
+   "note": "taqlil of alif before ra with kasra",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd13",
+   "warsh_ref": "2:39",
+   "hafs_ref": "2:40",
+   "focus": "إِسْرَآءِيلَ",
+   "features": [
+    "madd_badal"
+   ],
+   "note": "badal exception: إسرائيل (no lengthening)",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd14",
+   "warsh_ref": "2:50",
+   "hafs_ref": "2:51",
+   "focus": "مُوس۪ىٰٓ",
+   "features": [
+    "warsh.taqlil"
+   ],
+   "note": "dhawat al-ya (fath / taqlil)",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd15",
+   "warsh_ref": "2:52",
+   "hafs_ref": "2:53",
+   "focus": "وَإِذَ اٰتَيْنَا مُوسَى",
+   "features": [
+    "warsh.naql",
+    "madd_badal",
+    "warsh.taqlil"
+   ],
+   "note": "naql + badal + موسى in wasl (badal/taqlil combinations)",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd16",
+   "warsh_ref": "2:58",
+   "hafs_ref": "2:59",
+   "focus": "ظَلَمُواْ",
+   "features": [
+    "warsh.lam_taghliz"
+   ],
+   "note": "lam after zha: taghliz",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd17",
+   "warsh_ref": "2:123",
+   "hafs_ref": "2:124",
+   "focus": "إِبْرَٰهِـيمَ",
+   "features": [
+    "tafkheem"
+   ],
+   "note": "ra exception: foreign name, heavy",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd18",
+   "warsh_ref": "2:179",
+   "hafs_ref": "2:180",
+   "focus": "خَيْراًۖ",
+   "features": [
+    "tarqeeq"
+   ],
+   "note": "ra light after ya sakina",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd19",
+   "warsh_ref": "2:184",
+   "hafs_ref": "2:185",
+   "focus": "اِ۬لْقُرْءَانُ",
+   "features": [
+    "madd_badal"
+   ],
+   "note": "badal exception: sakin sahih before the hamza",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd20",
+   "warsh_ref": "2:201",
+   "hafs_ref": "2:203",
+   "focus": "اِ۪تَّق۪ىٰۖ",
+   "features": [
+    "warsh.taqlil"
+   ],
+   "note": "dhawat al-ya",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd21",
+   "warsh_ref": "2:223",
+   "hafs_ref": "2:225",
+   "focus": "يُوَ۬اخِذُكُمُ",
+   "features": [
+    "madd_badal"
+   ],
+   "note": "badal exception: يؤاخذ",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd22",
+   "warsh_ref": "2:229",
+   "hafs_ref": "2:231",
+   "focus": "ضِرَاراٗ",
+   "features": [
+    "tafkheem"
+   ],
+   "note": "repeated ra: heavy",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd23",
+   "warsh_ref": "2:231",
+   "hafs_ref": "2:233",
+   "focus": "فِصَالاً",
+   "features": [
+    "warsh.lam_taghliz"
+   ],
+   "note": "lam taghliz with an alif between: both readings",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd24",
+   "warsh_ref": "3:16",
+   "hafs_ref": "3:16",
+   "focus": "عَذَابَ اَ۬لنّ۪ارِۖ",
+   "features": [
+    "warsh.taqlil"
+   ],
+   "note": "taqlil of alif before ra with kasra",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd25",
+   "warsh_ref": "3:145",
+   "hafs_ref": "3:145",
+   "focus": "مُّوَ۬جَّلاٗۖ",
+   "features": [
+    "ibdal"
+   ],
+   "note": "ibdal of hamza with fatha after damma: مُّوَ۬جَّلا",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd26",
+   "warsh_ref": "4:57",
+   "hafs_ref": "4:58",
+   "focus": "بَصِيراٗۖ",
+   "features": [
+    "tarqeeq"
+   ],
+   "note": "ra light",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd27",
+   "warsh_ref": "4:115",
+   "hafs_ref": "4:116",
+   "focus": "فَقَد ضَّلَّ",
+   "features": [
+    "idgham_mutaqaribain"
+   ],
+   "note": "Warsh idgham of dal into dad (verify the rule id)",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd28",
+   "warsh_ref": "10:51",
+   "hafs_ref": "10:51",
+   "focus": "ءَالَٰنَ وَقَدْ",
+   "features": [
+    "madd_badal"
+   ],
+   "note": "badal exception: آلآن (verify the allowed set)",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd29",
+   "warsh_ref": "10:91",
+   "hafs_ref": "10:91",
+   "focus": "ءَالَٰنَ وَقَدْ",
+   "features": [
+    "madd_badal"
+   ],
+   "note": "badal exception: آلآن (verify the allowed set)",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd30",
+   "warsh_ref": "11:40",
+   "hafs_ref": "11:40",
+   "focus": "جَآءَ امْرُنَا",
+   "features": [
+    "tasheel",
+    "ibdal"
+   ],
+   "note": "two hamzas across words",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd31",
+   "warsh_ref": "20:1",
+   "hafs_ref": "20:1",
+   "focus": "طَه۪ۖ",
+   "features": [
+    "imalah"
+   ],
+   "note": "imala kubra of ha (Madani count: طه is not its own ayah)",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd32",
+   "warsh_ref": "20:85",
+   "hafs_ref": "20:86",
+   "focus": "اَفَطَالَ",
+   "features": [
+    "warsh.lam_taghliz"
+   ],
+   "note": "lam taghliz with an alif between: both readings",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd33",
+   "warsh_ref": "23:1",
+   "hafs_ref": "23:1",
+   "focus": "قَدَ اَفْلَحَ",
+   "features": [
+    "warsh.naql"
+   ],
+   "note": "naql across words: قَدَ اَفْلَحَ",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd34",
+   "warsh_ref": "53:49",
+   "hafs_ref": "53:50",
+   "focus": "عَاداٗ",
+   "features": [
+    "warsh.naql",
+    "madd_badal"
+   ],
+   "note": "عاداً الأولى: naql + idgham + badal exception",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd35",
+   "warsh_ref": "91:1",
+   "hafs_ref": "91:1",
+   "focus": "وَضُحَيٰهَا",
+   "features": [
+    "warsh.taqlil"
+   ],
+   "note": "verse-end in sura 91: no taqlil mark in the KFGQPC dabt (reviewer: allowed set)",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd36",
+   "warsh_ref": "91:2",
+   "hafs_ref": "91:2",
+   "focus": "تَلَيٰهَا",
+   "features": [
+    "warsh.taqlil"
+   ],
+   "note": "verse-end in sura 91 (reviewer: allowed set)",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  },
+  {
+   "id": "wd37",
+   "warsh_ref": "97:5",
+   "hafs_ref": "97:5",
+   "focus": "مَطْلَعِ",
+   "features": [
+    "warsh.lam_taghliz"
+   ],
+   "note": "lam after ta: taghliz",
+   "reviewer_status": "pending",
+   "reviewer": null,
+   "signed_on": null
+  }
+ ]
+}

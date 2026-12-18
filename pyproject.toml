@@ -19,6 +19,9 @@ test = ["pytest"]
 [tool.setuptools.packages.find]
 include = ["tajweed_eval*", "qiraati*"]
 
+[tool.setuptools.package-data]
+"qiraati.readings.warsh_azraq" = ["data/*", "drills/*.json", "DABT.md"]
+
 [tool.pytest.ini_options]
 testpaths = ["tajweed_eval/eval"]
 # tiers (tajweed_eval/eval/conftest.py): local default runs fast only; `--tier slow|all` or QIRAATI_TEST_TIER
