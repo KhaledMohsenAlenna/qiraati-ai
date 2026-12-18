@@ -157,7 +157,7 @@ def _badal(ref, ctx, profile, i, note=""):
         pp = ctx.prv_in_word(p)
         if pp is not None and U[pp].vowel == "sukun" and U[pp].char not in "اويى":
             why = "sakin sahih before the hamza: qasr (القرآن، الظمآن) (verify)"
-    if (ref.sura, ref.aya) in R.BADAL_KHULF_SITES:
+    if (ref.sura, ref.aya, sk) in R.BADAL_KHULF_SITES:             # that word only, not the whole ayah
         why = "khulf site: full range kept for the reviewer (verify)"
     elif why:
         allowed, expected = frozenset({2}), 2
@@ -343,7 +343,7 @@ def _taqlil(ref, ctx, meta):
         if u.char == "ي" and not u.dagger:
             continue
         p = ctx.prv_in_word(i - 1 if split else i)
-        if p is None or U[p].vowel != "a" or any(_sk(ref, w) == x for x in R.NO_TAQLIL_WORDS):
+        if p is None or U[p].vowel != "a" or R.is_no_taqlil_particle(_sk(ref, w)):
             continue
         if i == ctx.last_pronounced(w) and not ctx.at_pause(w):
             f = ctx.first_of_next_word(w)
@@ -372,7 +372,8 @@ def _naql(ref, ctx, meta, receivers):
                                          and U[j].word == ctx.first and U[j].word > 0):
                 out.append(_slot(ref, R.NAQL, (j, j + 1), allowed={"tahqiq"}, expected="tahqiq",
                                  note="ibtida: the hamza is said" + ("" if kind == "naql_ibtida"
-                                                                     else " (restore it: chunk starts here)")))
+                                                                     else f" (restore it: chunk starts here; "
+                                                                          f"vowel {vowel or 'a'})")))
     for j, kinds in meta.items():
         for kind, vowel in kinds:
             if kind == "hamzatain" and ctx.lo <= j < ctx.hi and U[j].word != ctx.first:

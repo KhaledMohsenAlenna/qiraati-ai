@@ -67,16 +67,22 @@ def skeleton(word: str) -> str:
 
 # madd badal read with qasr only (2) (verify)
 BADAL_QASR_WORDS = ("اسرايل", "يواخذ", "تواخذ", "يواخذكم", "تواخذنا")
-# آلآن (Yunus 51, 91) and عادا الأولى (al-Najm): khulf, kept at the full badal range for the reviewer (verify)
-BADAL_KHULF_SITES = {(10, 51), (10, 91), (53, 49)}
+# آلآن (Yunus 51, 91) and عادا الأولى (al-Najm): khulf, kept at the full badal range for the reviewer (verify).
+# Keyed by (sura, aya, word skeleton): only that word, not every badal of the ayah (10:51 also has ءَامَنتُم).
+BADAL_KHULF_SITES = {(10, 51, "الن"), (10, 91, "الن"), (53, 49, "الاولي")}
 # leen mahmuz read with qasr (verify)
 LEEN_QASR_WORDS = ("مويلا", "الموودة")
 # ra read heavy whatever precedes it: foreign names (verify)
 RA_HEAVY_WORDS = ("ابرهيم", "اسرايل", "عمرن", "ابرهم")
 # ra with both readings (khulf) (verify)
 RA_BOTH_WORDS = ("ذكرا", "سترا", "امرا", "وزرا", "حجرا", "صهرا", "اصرا")
-# words whose alif maqsura is never inclined (particles)
+# words whose alif maqsura is never inclined (particles), also with a conjunction prefix (وَعَلَىٰ، فَإِلَىٰ)
 NO_TAQLIL_WORDS = ("علي", "الي", "حتي", "لدي")
+
+
+def is_no_taqlil_particle(sk: str) -> bool:
+    """The particle itself, or the particle after و / ف (skeletons as from `skeleton`)."""
+    return sk in NO_TAQLIL_WORDS or (len(sk) > 1 and sk[0] in "وف" and sk[1:] in NO_TAQLIL_WORDS)
 # suras whose verse-endings take taqlil (ru'us al-ay) (verify: endings in ها)
 RUUS_AL_AY_SURAS = frozenset({20, 53, 70, 75, 79, 80, 87, 91, 92, 93, 96})
 ISTILA = set("خصضغطقظ")

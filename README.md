@@ -66,7 +66,7 @@ Warsh slots over the whole text (each ayah read whole, stopping at its end):
 | `warsh.leen_mahmuz` | 227 | 4/6 |
 | `warsh.ra` (Azraq tarqiq / tafkhim) | 12,402 | by context and exception lists |
 | `warsh.lam_taghliz` | 277 | taghliz; both where a reading allows |
-| `warsh.taqlil` (taqlil / imala) | 1,982 | by class: dhawat al-ya, dhawat al-ra, ru'us al-ay, طه |
+| `warsh.taqlil` (taqlil / imala) | 1,956 | by class: dhawat al-ya, dhawat al-ra, ru'us al-ay, طه |
 | `warsh.ibdal` (single hamza) | 962 | ibdal |
 | `warsh.hamzatain` (two hamzas) | 77 | tashil / ibdal |
 | `warsh.idgham_farshi` | 20 | idgham |

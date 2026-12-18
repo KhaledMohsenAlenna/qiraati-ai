@@ -40,6 +40,33 @@ def test_naql_drops_the_glottal_stop_and_moves_its_vowel():
     assert word(20, 85, "أَفَطَالَ") == "ءَفَطَاالَ"                    # ayah start: the hamza is said
 
 
+def test_a_stop_before_a_naql_word_restores_its_hamza():
+    """The reader stops, then starts on the naql word: the hamza is said again (the previous chunk ends on a
+    sakin: the naql vowel goes with the stop)."""
+    w = wt.aya_text(20, 85).split()
+    ref = wt.build_warsh_drill_reference(20, 85, (w.index("أَمَ"),), phonetize=True)
+    first, second = ref.phonetic
+    assert first.phonemes.endswith("ءَم") and second.phonemes.startswith("ءَرَتتُم")
+    w = wt.aya_text(2, 52).split()
+    ref = wt.build_warsh_drill_reference(2, 52, (w.index("وَإِذَ"),), phonetize=True)
+    first, second = ref.phonetic
+    assert first.phonemes == "وَءِذ" and second.phonemes.startswith("ءَ" + "ا" * 4 + "تَين")   # hamza back, badal 4
+
+
+def test_drill_ayat_sequences_are_in_the_alignment_alphabet():
+    """Step 2 locally (scripts/colab_warsh_vocab_check.py --synthetic): every drill sequence, read whole and with a
+    stop after its focus, uses only tokens of the alignment alphabet. On Colab the same script checks the real
+    quran-muaalem vocabulary."""
+    import importlib.util
+    from pathlib import Path
+    from tajweed_eval.acoustic.synth import make_vocab
+    path = Path(__file__).resolve().parents[2] / "scripts" / "colab_warsh_vocab_check.py"
+    spec = importlib.util.spec_from_file_location("colab_warsh_vocab_check", path)
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    rep = mod.run(make_vocab(), all_ayat=False)
+    assert rep["layers"] >= 37 and rep["layers_ok"] == rep["layers"] and not rep["missing"] and not rep["errors"]
+
+
 def test_naql_then_badal_keeps_the_madd():
     assert word(2, 3, "وَبِٱلَاخِرَةِ") == "وَبِلَااااخِرَتِ"              # badal at its expected tawassut (4)
     assert word(2, 52, "اٰتَيْنَا") == "ااااتَينَاا"                     # وَإِذَ اٰتَيْنَا

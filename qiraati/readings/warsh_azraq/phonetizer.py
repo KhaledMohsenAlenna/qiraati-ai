@@ -80,6 +80,9 @@ def phonemes(ref, first: int, last: int, stop: bool, ibtida: str, slots) -> tupl
     # naql onto a tanween (لِنَفْسٍ اَن): the hamza's vowel is said on the tanween's noon
     naql_vowel = {s.units[0]: s.note.split("hamza's ")[1][:1] for s in slots
                   if s.rule.value == "warsh.naql" and "naql" in s.allowed and "hamza's " in s.note}
+    # a chunk that starts on a naql word (the reader stopped just before it): the hamza is said again
+    restore = {s.units[0]: s.note.rsplit("vowel ", 1)[1][:1] for s in slots
+               if s.rule.value == "warsh.naql" and "restore it" in s.note and "vowel " in s.note}
     swallowed = {s.units[0] for s in slots
                  if s.rule.value in ("idgham_mutamathilain", "idgham_mutajanisain", "idgham_mutaqaribain",
                                      "warsh.idgham_farshi") and not s.note.startswith("naqis")}
@@ -90,6 +93,9 @@ def phonemes(ref, first: int, last: int, stop: bool, ibtida: str, slots) -> tupl
         last_here = ctx.at_pause(w) and i == ctx.last_pronounced(w)
         if u.char == WASL:
             out.append((ibtida or "ءَ") if i == ctx.lo else "")
+            continue
+        if i in restore:
+            out.append("ء" + VOWEL_MARK.get(restore[i], FATHA))
             continue
         if not ctx.pronounced(i) or i in dropped or i in swallowed:
             out.append("")

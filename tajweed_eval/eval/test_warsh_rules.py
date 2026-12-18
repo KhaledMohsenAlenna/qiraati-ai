@@ -110,6 +110,23 @@ def test_taqlil_classes():
     assert not [x for x in tagged(20, 1)[1] if x.rule == Rule.IMALAH]
 
 
+def test_particles_get_no_taqlil_even_with_a_prefix():
+    """عَلَىٰ / إِلَىٰ / حَتَّىٰ / لَدَى are never inclined, bare or after و / ف (regression: وَعَلَىٰ in 2:6)."""
+    assert not on(2, 6, "وَعَلَىٰ", "warsh.taqlil") and not on(2, 6, "عَلَىٰ", "warsh.taqlil")
+    assert RR.is_no_taqlil_particle("وعلي") and RR.is_no_taqlil_particle("فالي")
+    assert not RR.is_no_taqlil_particle("موسي") and not RR.is_no_taqlil_particle("وموسي")
+    assert on(2, 6, "أَبْصَٰرِهِمْ", "warsh.taqlil")                        # the ayah's real taqlil is kept
+
+
+def test_khulf_badal_is_scoped_to_its_word():
+    """10:51 has آلآن (khulf, kept for the reviewer) and ءَامَنتُم (an ordinary badal): only the first is a khulf
+    site (regression: the exception was keyed by the whole ayah)."""
+    assert "khulf" in one(10, 51, "ءَالَٰنَ", "madd_badal").note
+    assert "khulf" not in one(10, 51, "ءَامَنتُم", "madd_badal").note
+    assert "khulf" in one(10, 91, "ءَالَٰنَ", "madd_badal").note
+    assert "khulf" in one(53, 49, "ٱلُّا۟ولَىٰ", "madd_badal").note
+
+
 def test_warsh_idgham_doubled_lam_and_iqlab_tanween():
     assert one(4, 115, "فَقَد", "warsh.idgham_farshi")                     # فَقَد ضَّلَّ
     assert on(2, 2, "ٱلَّذِينَ", "tashdeed")                                 # the doubled lam R8 restored

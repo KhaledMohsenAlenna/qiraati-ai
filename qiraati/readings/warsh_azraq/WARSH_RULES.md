@@ -38,7 +38,7 @@ Verified by `scripts/warsh_shared_rules_check.py`: on 34,763 identical-context w
 | Leen mahmuz | warsh.leen_mahmuz 227 | 4/6; qasr words مَوْئِلًا، الْمَوْءُودَة (verify) | و / ي sakin after fatha before a hamza in the word | drill_only |
 | Lam taghliz | warsh.lam_taghliz 277 | taghliz; both with an alif between, at a stop on the lam, or with taqlil | lam with fatha after ص ط ظ with fatha / sukun | drill_only |
 | Ra (Azraq) | warsh.ra 12402 | tarqiq after a fixed kasra / ya sakin; tafkhim with isti'la after, repeated ra, foreign names; khulf words both (verify) | Azraq rules (replaces Hafs ra) | drill_only |
-| Taqlil / imala | warsh.taqlil 1982 | dhawat al-ra, alif before ra with kasra, ru'us al-ay: taqlil; dhawat al-ya: fath/taqlil; طه: imala | dabt R7 meta + unmarked alif maqsura | drill_only |
+| Taqlil / imala | warsh.taqlil 1956 | dhawat al-ra, alif before ra with kasra, ru'us al-ay: taqlil; dhawat al-ya: fath/taqlil; طه: imala | dabt R7 meta + unmarked alif maqsura | drill_only |
 | Single-hamza ibdal | warsh.ibdal 962 | ibdal | derived site table (alignment with Tanzil Hafs) | drill_only |
 | Two hamzas | warsh.hamzatain 77 | tashil / ibdal (no isqat for Warsh) | in-word ءَآ / أَئِ; across words dabt R11 | drill_only |
 | Warsh idgham | warsh.idgham_farshi 20 | idgham | bare letter + doubled first letter of the next word not covered by core (فَقَد ضَّلَّ) | drill_only |
