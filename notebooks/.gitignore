@@ -1,5 +1,7 @@
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 .venv/
 venv/
 .env
@@ -11,5 +13,5 @@ _inspect_*/
 artifacts/
 .claude/
 CLAUDE.md
-.DS_Store
-Thumbs.db
+python
+"{'accept'"
