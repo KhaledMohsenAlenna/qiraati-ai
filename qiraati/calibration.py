@@ -57,7 +57,8 @@ def check_judge_target(profile, judge_name: str) -> None:
 def calibrate_warsh(long: pd.DataFrame, clips: pd.DataFrame, meta: pd.DataFrame,
                     out_dir: str | Path = "stage3_warsh_out", *, k: int | str = 5, seeds: int = 10,
                     config: JudgeConfig | None = None, tradeoff_alphas: tuple = (),
-                    progress: bool = True) -> dict:
+                    progress: bool = True, rows: pd.DataFrame | None = None, split=None, part: str = "dev",
+                    unseal: bool = False) -> dict:
     """Fit and export a Warsh judge to ``judge_warsh_v1.json`` beside the Hafs ``judge.json``.
 
     The returned mapping is :func:`tajweed_eval.runner.stage3.run_stage3`'s result plus
@@ -69,18 +70,32 @@ def calibrate_warsh(long: pd.DataFrame, clips: pd.DataFrame, meta: pd.DataFrame,
     least ``k`` of them; ``k="loso"`` runs Leave-One-Speaker-Out. Writing the judge does NOT change any rule's
     status: every Warsh rule stays ``uncalibrated_drill_only`` in the registry until a reviewed promotion
     (qiraati/readings/warsh_azraq/CALIBRATION.md).
+
+    ``rows``: labelled rows from ``qiraati.warsh_stage2.join_labels`` (blind labels by slot_id); Tier C and two-hamza
+    rows are refused. ``split`` / ``part`` / ``unseal``: the sealed reader split (``warsh_split``); the held-out
+    readers are opened once (the core leaves a marker and warns on a second opening).
     """
     from tajweed_eval.runner.stage2 import with_readers
-    from .readings.warsh_azraq.calibration_plan import TIERS, assert_speaker_independent
+    from .readings.warsh_azraq.calibration_plan import TIERS, SpeakerLeakError, assert_speaker_independent
     check_judge_target(WARSH_PROFILE, WARSH_JUDGE)
     out = Path(out_dir)
     if (out / HAFS_JUDGE).exists():
         raise JudgeTargetError(f"{out} holds a Hafs {HAFS_JUDGE}; write the Warsh judge to its own directory")
     folds = assert_speaker_independent(with_readers(meta), k)
+    if rows is not None:
+        from .readings.warsh_azraq.tagger import register
+        from .warsh_stage2 import NOT_IN_V1
+        register()                                       # Warsh rule ids must resolve when the profile is applied
+        deferred = sorted(set(rows["rule"]) & NOT_IN_V1)
+        if deferred:
+            raise ValueError(f"rows hold rules deferred from v1 calibration: {deferred}")
+        if (rows["speaker"].astype(str) == rows["id"].astype(str)).all():
+            raise SpeakerLeakError("rows name clips as speakers")
+        assert_speaker_independent(rows.assign(id=rows["id"]), k)
     result = run_stage3(
         long, clips, meta, out_dir=out, config=config or QDAT_CONFIG, k=folds, seeds=seeds,
         progress=progress, tradeoff_alphas=tradeoff_alphas, recitation_profile=WARSH_PROFILE,
-        judge_name=WARSH_JUDGE,
+        judge_name=WARSH_JUDGE, rows=rows, split=split, part=part, unseal=unseal,
         judge_info={"product": "qiraati", "recitation_profile": WARSH_PROFILE,
                     "split": "loso" if k == "loso" else f"{folds}-fold speaker-grouped",
                     "rule_status": "uncalibrated_drill_only (promotion is a reviewed step)",
