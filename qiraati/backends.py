@@ -63,12 +63,17 @@ class MuaalemBackend:
     model_version = "quran-muaalem/muaalem-model-v3_2"
 
     def __init__(self, riwayah: str, model_ref_fn: Callable, cache_root: str | Path = "stage2_cache",
-                 device: str | None = None):
+                 device: str | None = None, ref_strategy: str = "custom"):
         if str(riwayah).lower() == "hafs":
             raise ValueError("Hafs uses its frozen path (tajweed_eval.acoustic.ModelRunner), not a backend")
+        if not re.fullmatch(r"[a-z0-9_]+", ref_strategy):
+            raise ValueError("ref_strategy: lowercase letters, digits and _ only")
         from tajweed_eval.pins import PINS
         self.riwayah = riwayah
-        self.backend_id = f"{self.model_version}@{PINS['quran-muaalem']}"
+        # the sifa heads depend on the reference the model is given, but ModelRunner's own cache key does not: the
+        # strategy is part of the backend id (and so of the cache directory and the reading cache key)
+        self.ref_strategy = ref_strategy
+        self.backend_id = f"{self.model_version}@{PINS['quran-muaalem']}+ref={ref_strategy}"
         self.model_ref_fn = model_ref_fn
         slug = re.sub(r"[^A-Za-z0-9_.-]+", "_", self.backend_id)
         self.cache_dir = Path(cache_root) / riwayah / slug        # never the Hafs cache directory
@@ -99,15 +104,18 @@ class SyntheticBackend:
         self.backend_id = f"synthetic@fpt{frames_per_token}"
         self.frames_per_token, self.madd_frames, self.f0 = frames_per_token, madd_frames, f0
 
+    def token_frames(self, phonemes: str) -> list[int]:
+        """Frames given to each token: the synthetic 'truth' a dry-run benchmark measures boundaries against."""
+        from tajweed_eval.acoustic.vocab import MADD_TOKENS
+        if self.frames_per_token < 1.5:                            # squeeze: fewer frames than CTC needs
+            return [1] * len(phonemes)
+        base = max(1, int(round(self.frames_per_token)))
+        return [self.madd_frames if t in MADD_TOKENS else base for t in phonemes]
+
     def posteriors(self, wave, ref, layer, seed: int = 0):
         from tajweed_eval.acoustic.synth import make_vocab, synthesize
-        from tajweed_eval.acoustic.vocab import MADD_TOKENS
-        ph = layer.phonemes
-        base = max(1, int(round(self.frames_per_token)))
-        frames = [self.madd_frames if t in MADD_TOKENS else base for t in ph]
-        if self.frames_per_token < 1.5:                            # squeeze: fewer frames than CTC needs
-            frames = [1] * len(ph)
-        return synthesize(ph, frames, f0=self.f0, vocab=make_vocab(), seed=seed)
+        return synthesize(layer.phonemes, self.token_frames(layer.phonemes), f0=self.f0, vocab=make_vocab(),
+                          seed=seed)
 
 
 _BACKENDS: dict[str, AcousticBackend] = {}

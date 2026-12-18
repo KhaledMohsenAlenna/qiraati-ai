@@ -1,0 +1,7 @@
+recording_id,slot_id,rule,label,heard,annotator,blind
+EXAMPLE_r001,warsh:23:1:w0:u1:warsh.naql,warsh.naql,correct,naql,EXAMPLE_annotator_A,true
+EXAMPLE_r001,warsh:23:1:w2:u9:warsh.ibdal,warsh.ibdal,correct,ibdal,EXAMPLE_annotator_A,true
+EXAMPLE_r002,warsh:2:5:w3:u14:madd_muttasil,madd_muttasil,error,4,EXAMPLE_annotator_A,true
+EXAMPLE_r002,warsh:2:5:w4:u21:warsh.silat_mim_jam,warsh.silat_mim_jam,unsure,,EXAMPLE_annotator_B,true
+EXAMPLE_r002,warsh:2:5:w2:u9:warsh.ra,warsh.ra,correct,tafkhim,EXAMPLE_annotator_B,true
+EXAMPLE_r003,warsh:23:1:w0:u1:warsh.naql,warsh.naql,error,tahqiq,EXAMPLE_annotator_A,false

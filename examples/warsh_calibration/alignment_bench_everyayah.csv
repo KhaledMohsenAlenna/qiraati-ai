@@ -1,0 +1,5 @@
+recording_id,speaker_id,ayah_key,audio_path,age_group,provenance,kufan_file_key,license_status
+ea_yassin_023001,pub_everyayah_yassin_al_jazaery,23:1,https://everyayah.com/data/warsh_yassin_al_jazaery_64kbps/023001.mp3,adult,everyayah,23:1,internal_research_only
+ea_yassin_001002,pub_everyayah_yassin_al_jazaery,1:1,https://everyayah.com/data/warsh_yassin_al_jazaery_64kbps/001002.mp3,adult,everyayah,1:2,internal_research_only
+ea_dosary_023001,pub_everyayah_ibrahim_al_dosary,23:1,https://everyayah.com/data/warsh_ibrahim_aldosary_128kbps/023001.mp3,adult,everyayah,23:1,internal_research_only
+ea_dosary_002006,pub_everyayah_ibrahim_al_dosary,2:5,https://everyayah.com/data/warsh_ibrahim_aldosary_128kbps/002006.mp3,adult,everyayah,2:6,internal_research_only

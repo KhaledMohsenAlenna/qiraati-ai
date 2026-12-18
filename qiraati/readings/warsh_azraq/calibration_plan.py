@@ -110,6 +110,149 @@ def validate_labels(labels, manifest) -> list[str]:
     return problems
 
 
+# ---------------------------------------------------------------------------------- strict collection schema (v1)
+COLLECTION_COLUMNS = {
+    **MANIFEST_COLUMNS,
+    "age_group": "adult / child (children are always reported apart; never pooled with adults)",
+    "source": "natural (the reader's own reading) / elicited (a teacher reads a requested mistake on purpose)",
+    "provenance": "own_recording, or a public source: everyayah / mp3quran / islamway / other_public",
+    "consent_id": "pseudonymous reference to a signed consent record (own recordings); EMPTY for public audio",
+    "consent_scope": "what the consent covers, ';'-separated; own recordings need 'calibration'",
+    "license_status": "consented (own recordings) / internal_research_only (public audio until rights holders agree)",
+}
+COLLECTION_OPTIONAL = {
+    "age": "years (if recorded; must agree with age_group)", "gender": "m / f",
+    "pace": "declared reading pace: tahqiq / tadwir / hadr (reporting only; tempo_tier is computed by Stage 2)",
+    "kufan_file_key": "for audio numbered on the Hafs (Kufan) grid, e.g. EveryAyah: the file's Hafs sura:aya",
+    "pause_after": "word indices the reader stopped after, ';'-separated", "notes": "free text",
+}
+AGE_GROUPS, SOURCES, PACES = {"adult", "child"}, {"natural", "elicited"}, {"tahqiq", "tadwir", "hadr"}
+PUBLIC_PROVENANCE = {"everyayah", "mp3quran", "islamway", "other_public"}
+LICENSE_STATUS = {"consented", "internal_research_only"}
+DEFERRED_IN_V1 = frozenset(TIERS["C"]["rules"]) | {"warsh.hamzatain"}
+CHILD_AGE = 12.0
+_SPEAKER = r"^[A-Za-z0-9_-]{3,64}$"
+_SLOT = r"^warsh:(\d+):(\d+):w\d+:u\d+:(.+)$"
+
+
+def numbering_map() -> dict:
+    """Warsh ayah -> {"hafs": [Hafs ayat its words fall in], "same": bool} (sites/warsh_hafs_ayah_map.json)."""
+    import json
+    from pathlib import Path
+    p = Path(__file__).resolve().parent / "sites" / "warsh_hafs_ayah_map.json"
+    return json.loads(p.read_text(encoding="utf-8"))["map"]
+
+
+def numbering_check(ayah_key: str, kufan_file_key: str | None, nmap: dict | None = None) -> str | None:
+    """None when a file numbered `kufan_file_key` on the Hafs grid holds the whole Warsh `ayah_key`, else why not."""
+    nmap = nmap or numbering_map()
+    entry = nmap.get(str(ayah_key))
+    if entry is None:
+        return f"{ayah_key} is not a Warsh (Madani) ayah"
+    if not entry["hafs"]:
+        return f"{ayah_key}: no aligned Hafs ayah (numbering unknown: check by ear)"
+    if kufan_file_key and kufan_file_key not in entry["hafs"]:
+        return f"{ayah_key} is Hafs {'+'.join(entry['hafs'])}, not the file's {kufan_file_key}"
+    if kufan_file_key and len(entry["hafs"]) > 1:
+        return f"{ayah_key} spans Hafs {'+'.join(entry['hafs'])}: one Kufan file does not hold the whole Warsh ayah"
+    return None
+
+
+def _is_true(s):
+    return s.astype(str).str.strip().str.lower().isin(["true", "1", "yes"])
+
+
+def validate_collection(manifest, labels=None, *, allow_placeholders: bool = False) -> list[str]:
+    """Strict v1 checks for a collected manifest (and labels): everything validate_manifest / validate_labels check,
+    plus pseudonymous readers, age groups, natural vs elicited, consent and provenance, the Madani numbering and its
+    divergence from the Kufan grid, and labels whose slot ids belong to their recording. EXAMPLE rows are refused
+    unless allow_placeholders (the templates)."""
+    import re
+    problems = validate_manifest(manifest)
+    problems += [f"missing column {c!r}" for c in COLLECTION_COLUMNS if c not in manifest.columns
+                 and f"missing column {c!r}" not in problems]
+    if any(p.startswith("missing column") for p in problems):
+        return problems
+    m = manifest.fillna("").astype(str)
+    if not allow_placeholders:
+        cells = m.apply(lambda col: col.str.startswith("EXAMPLE")).to_numpy().any()
+        if cells:
+            problems.append("placeholder (EXAMPLE...) values: replace the template rows with real ones")
+    bad_spk = sorted(set(s for s in m["speaker_id"] if not re.fullmatch(_SPEAKER, s)))
+    if bad_spk:
+        problems.append(f"speaker_id must be a pseudonymous code ([A-Za-z0-9_-], 3-64 chars): {bad_spk[:3]}")
+    if (m["speaker_id"] == m["recording_id"]).any():
+        problems.append("a speaker_id equals its recording_id: speakers are readers, not clips")
+    for col, allowed in (("age_group", AGE_GROUPS), ("source", SOURCES), ("license_status", LICENSE_STATUS),
+                         ("provenance", PUBLIC_PROVENANCE | {"own_recording"})):
+        bad = sorted(set(m[col]) - allowed)
+        if bad:
+            problems.append(f"{col} must be one of {sorted(allowed)}, got {bad}")
+    if "pace" in m and sorted(set(m["pace"]) - PACES - {""}):
+        problems.append(f"pace must be one of {sorted(PACES)} or empty")
+    if "age" in manifest.columns:
+        age = pd_numeric(manifest["age"])
+        mismatch = [(a, g) for a, g in zip(age, m["age_group"]) if a == a and (a < CHILD_AGE) != (g == "child")]
+        if mismatch:
+            problems.append(f"age disagrees with age_group (child = under {CHILD_AGE:g}): {mismatch[:3]}")
+    own = m["provenance"] == "own_recording"
+    if (own & ((m["license_status"] != "consented") | (m["consent_id"] == "")
+               | ~m["consent_scope"].str.contains("calibration"))).any():
+        problems.append("own recordings need license_status=consented, a consent_id and 'calibration' in consent_scope")
+    if (~own & ((m["license_status"] != "internal_research_only") | (m["consent_id"] != ""))).any():
+        problems.append("public audio: license_status=internal_research_only and an EMPTY consent_id "
+                        "(no consent was given by the reciter; never invent one)")
+    if (m["ayah_key"].str.contains("-")).any():
+        problems.append("ayah ranges: the v1 runner takes one Warsh ayah per file")
+    nmap = numbering_map()
+    kufan = m["kufan_file_key"] if "kufan_file_key" in m else [""] * len(m)
+    for key, kf, prov in zip(m["ayah_key"], kufan, m["provenance"]):
+        if "-" in key:
+            continue
+        if prov == "everyayah" and not kf:
+            problems.append(f"{key}: EveryAyah audio needs kufan_file_key (its Warsh files are numbered by Hafs)")
+        why = numbering_check(key, kf, nmap) if kf else None       # unknown Madani keys: validate_manifest
+        if why:
+            problems.append(why)
+    if labels is not None:
+        problems += validate_labels(labels, manifest)
+        if not any(p.startswith("missing column") for p in problems):
+            ak = dict(zip(m["recording_id"], m["ayah_key"]))
+            for sid, rule, rid in zip(labels["slot_id"].astype(str), labels["rule"].astype(str),
+                                      labels["recording_id"].astype(str)):
+                mm = re.fullmatch(_SLOT, sid)
+                if mm is None:
+                    problems.append(f"slot_id {sid!r} is not a Warsh slot id"); continue
+                if f"{mm.group(1)}:{mm.group(2)}" != ak.get(rid) or mm.group(3) != rule:
+                    problems.append(f"slot_id {sid!r} does not belong to {rid} ({ak.get(rid)}) / rule {rule}")
+    return list(dict.fromkeys(problems))
+
+
+def calibration_eligible(labels):
+    """Mask of label rows that may calibrate v1: blind, not unsure, not Tier C / two-hamza."""
+    return _is_true(labels["blind"]) & (labels["label"].astype(str) != "unsure") & ~labels["rule"].isin(DEFERRED_IN_V1)
+
+
+def validate_joined(rows) -> list[str]:
+    """Rows about to calibrate (join_labels output): strata present and never pooled."""
+    problems = []
+    tier = rows["clip_tempo_tier"] if "clip_tempo_tier" in rows else rows.get("tempo_tier")
+    if tier is None or tier.isna().any():
+        problems.append("tempo_tier missing: thresholds are stratified by tempo tier")
+    if "band" not in rows or not set(rows["band"]) <= AGE_GROUPS:
+        problems.append("band must be adult / child for every row (unknown age group cannot calibrate)")
+    if set(rows["rule"]) & DEFERRED_IN_V1:
+        problems.append(f"deferred rules present: {sorted(set(rows['rule']) & DEFERRED_IN_V1)}")
+    if (rows["speaker"].astype(str) == rows["id"].astype(str)).any():
+        problems.append("a speaker equals its recording id")
+    return problems
+
+
+def pd_numeric(s):
+    import pandas as pd
+    return pd.to_numeric(s, errors="coerce")
+
+
 def speaker_folds(speakers, k="loso", seed: int = 0) -> list[Fold]:
     """Speaker-independent folds: 'loso' (Leave-One-Speaker-Out) or k folds of whole speakers. A reader is
     never on both sides of a fold."""
@@ -161,5 +304,7 @@ def readiness(manifest, labels=None) -> dict:
     return out
 
 
-__all__ = ["Fold", "LABEL_COLUMNS", "MANIFEST_COLUMNS", "MANIFEST_OPTIONAL", "SpeakerLeakError", "TIERS",
-           "assert_speaker_independent", "readiness", "speaker_folds", "validate_labels", "validate_manifest"]
+__all__ = ["COLLECTION_COLUMNS", "COLLECTION_OPTIONAL", "DEFERRED_IN_V1", "Fold", "LABEL_COLUMNS", "MANIFEST_COLUMNS",
+           "MANIFEST_OPTIONAL", "SpeakerLeakError", "TIERS", "assert_speaker_independent", "calibration_eligible",
+           "numbering_check", "numbering_map", "readiness", "speaker_folds", "validate_collection", "validate_joined",
+           "validate_labels", "validate_manifest"]

@@ -1,0 +1,4 @@
+recording_id,speaker_id,ayah_key,audio_path,wajh_badal,age_group,source,provenance,consent_id,consent_scope,license_status,age,gender,pace,kufan_file_key,notes
+EXAMPLE_r001,EXAMPLE_spk01,23:1,EXAMPLE_audio/EXAMPLE_r001.wav,4,adult,natural,own_recording,EXAMPLE_consent_01,research;calibration,consented,,m,tadwir,,PLACEHOLDER ROW - replace with a real recording
+EXAMPLE_r002,EXAMPLE_spk01,2:5,EXAMPLE_audio/EXAMPLE_r002.wav,4,adult,elicited,own_recording,EXAMPLE_consent_01,research;calibration,consented,,m,tadwir,,PLACEHOLDER ROW - teacher reads a requested mistake
+EXAMPLE_r003,EXAMPLE_spk02,23:1,EXAMPLE_audio/EXAMPLE_r003.wav,6,child,natural,own_recording,EXAMPLE_consent_02,research;calibration,consented,,f,tahqiq,,PLACEHOLDER ROW - child: parental consent + assent

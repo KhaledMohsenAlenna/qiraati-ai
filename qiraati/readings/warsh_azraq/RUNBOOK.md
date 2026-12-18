@@ -28,25 +28,58 @@ Pass: exit code 0 (no MISSING token, no phonetizer error). Locally the same scri
 
 ## 3. Colab: alignment benchmark (adult vs child), before any calibration
 
-1. Record a few adult and child readers on the drill ayat; fill `manifest.csv` (CALIBRATION.md schema).
-2. Hand-mark word / phoneme boundaries for a subset (two annotators; their agreement is the ceiling).
-3. Decide the backend's sifa reference (`MuaalemBackend(model_ref_fn=...)`): the phoneme head ignores it, the
-   ghonna / qalqla heads do not. Compare at least two choices on the marked subset.
-4. Run `qiraati.warsh_stage2.run_warsh_stage2(manifest, backend)`; read `stage2_clips.csv`:
-   `alignment_rejected`, `frames_per_token`, `align_ll_per_frame`, `tempo_tier`, per adult / child.
-5. Report boundary error (median, % within 20 ms), rejection rate and alignment likelihood **separately for adults
-   and children and per tempo tier**, with bootstrap intervals over readers. Never pool them.
+Script: `scripts/colab_warsh_alignment_bench.py`. It writes `runs/warsh_azraq/<UTC>-<commit>/` with `bench_clips.csv`,
+`bench_madd.csv`, `bench_summary.csv`, `numbering_report.json`, `decision.md` / `.json` and `MANIFEST.json`.
+
+```bash
+# local / CI dry run (synthetic adults, children and a reader too fast to align; no model, no audio)
+python scripts/colab_warsh_alignment_bench.py --synthetic
+
+# Colab, public adult references (internal research only), frozen quran-muaalem:
+!pip install -q quran-muaalem quran-transcript librosa
+!python scripts/colab_warsh_alignment_bench.py --manifest examples/warsh_calibration/alignment_bench_everyayah.csv \
+    --backend muaalem --ref-strategy hafs_ayah --compare-ref --numbering-check
+
+# Colab, own recordings with hand-marked boundaries (recording_id, word_index, t_end_s):
+!python scripts/colab_warsh_alignment_bench.py --manifest my_bench.csv --gold gold_boundaries.csv \
+    --backend muaalem --ref-strategy hafs_ayah --compare-ref --numbering-check
+```
+
+1. Extend the bench manifest: EveryAyah rows need `kufan_file_key`, because their files are numbered on the Hafs
+   grid. `--numbering-check` drops any clip whose file does not hold exactly its Warsh ayah, and lists it in
+   `numbering_report.json`.
+2. Hand-mark word ends for a subset (two annotators; their agreement is the ceiling).
+3. Sifa reference (`model_ref_fn`): `--compare-ref` also runs a control reference and reports the mean change in
+   the ghonna head. Near zero means any strategy will do. Clearly above zero means sifa-head features stay out of
+   Warsh v1 until a Warsh reference exists. Phoneme-head numbers (frames, boundaries, madd durations) do not depend
+   on it.
+4. Read `bench_summary.csv`: one row per age_group x tempo_tier (never pooled), giving clips, readers, alignment
+   rejections (`alignment_guard`), median alignment log-likelihood per frame, median boundary error with a 95%
+   bootstrap interval over readers, share within 20 ms, and median madd length in harakat.
 
 Go / no-go for calibration: the frozen Hafs-trained model aligns Warsh audio acceptably for adults; children are
 reported, not tuned for. Otherwise a Warsh backend is needed (it plugs in as an `AcousticBackend`).
 
 ## 4. Calibration (`judge_warsh_v1.json`), after 1–3
 
+Templates: `examples/warsh_calibration/` (manifest, labels; their README lists every rule). Validate first; nothing
+runs on a collection with problems:
+
+```python
+import pandas as pd
+from qiraati.readings.warsh_azraq import calibration_plan as CP
+manifest = pd.read_csv("manifest.csv", dtype=str).fillna("")
+labels = pd.read_csv("labels.csv", dtype=str).fillna("")
+assert CP.validate_collection(manifest, labels) == []           # readers, numbering, consent, slot ids
+labels = labels[CP.calibration_eligible(labels)]                # blind only; unsure / Tier C / two-hamza out
+```
+
 ```python
 from qiraati.warsh_stage2 import run_warsh_stage2, join_labels, warsh_split
 from qiraati.calibration import calibrate_warsh
 s2 = run_warsh_stage2(manifest, backend)                       # runs/warsh_azraq/<UTC>-<commit>/
 rows = join_labels(s2["long"], s2["clips"], manifest, labels)   # blind only, unsure / Tier C dropped
+assert CP.validate_joined(rows) == []                           # tempo tier and adult / child on every row
 split = warsh_split(manifest)                                   # freeze and commit this before fitting
 calibrate_warsh(s2["long"], s2["clips"], s2["meta"], out_dir="runs/warsh_azraq/stage3_dev",
                 k="loso", rows=rows, split=split, part="dev")

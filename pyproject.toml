@@ -20,7 +20,7 @@ test = ["pytest"]
 include = ["tajweed_eval*", "qiraati*"]
 
 [tool.setuptools.package-data]
-"qiraati.readings.warsh_azraq" = ["data/*", "drills/*.json", "sites/*.json", "DABT.md", "WARSH_RULES.md", "CALIBRATION.md"]
+"qiraati.readings.warsh_azraq" = ["data/*", "drills/*.json", "sites/*.json", "DABT.md", "WARSH_RULES.md", "CALIBRATION.md", "RUNBOOK.md"]
 
 [tool.pytest.ini_options]
 testpaths = ["tajweed_eval/eval"]

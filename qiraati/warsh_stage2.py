@@ -128,7 +128,7 @@ def join_labels(long: pd.DataFrame, clips: pd.DataFrame, manifest: pd.DataFrame,
     if "speaker" in rows:
         rows = rows.drop(columns=["speaker"])
     rows = rows.merge(manifest.rename(columns={"recording_id": "id", "speaker_id": "speaker"})[
-        ["id", "speaker"] + (["age"] if "age" in manifest else [])], on="id", how="left")
+        ["id", "speaker"] + [c for c in ("age", "age_group") if c in manifest]], on="id", how="left")
     if "age" not in rows:
         rows["age"] = np.nan
     c = clips[[x for x in ("id", "tempo_tier", "tempo_unit_s", "median_vowel_interval_s") if x in clips]].rename(
@@ -137,7 +137,10 @@ def join_labels(long: pd.DataFrame, clips: pd.DataFrame, manifest: pd.DataFrame,
     rows["correct"] = rows["verdict_label"] == "correct"
     rows["label"] = rows["rule"]
     age = pd.to_numeric(rows["age"], errors="coerce")
-    rows["band"] = np.where(age < CHILD_AGE, "child", np.where(age.notna(), "adult", "unknown"))
+    band = np.where(age < CHILD_AGE, "child", np.where(age.notna(), "adult", "unknown"))
+    if "age_group" in rows:                              # the declared group wins where no numeric age was recorded
+        band = np.where(age.isna() & rows["age_group"].isin(["adult", "child"]), rows["age_group"], band)
+    rows["band"] = band
     return rows.reset_index(drop=True)
 
 
@@ -148,6 +151,9 @@ def warsh_split(manifest: pd.DataFrame, **kw) -> dict:
     meta = manifest.rename(columns={"recording_id": "id", "speaker_id": "speaker"})
     if "age" not in meta:
         meta = meta.assign(age=np.nan)
+    if "age_group" in meta:                              # group markers where no age was recorded, so a child is never
+        age = pd.to_numeric(meta["age"], errors="coerce")  # split as an adult (they are markers, not ages)
+        meta = meta.assign(age=age.where(age.notna(), meta["age_group"].map({"child": 0.0, "adult": 99.0})))
     return make_split(meta, source=kw.pop("source", "warsh_azraq manifest"), **kw)
 
 
