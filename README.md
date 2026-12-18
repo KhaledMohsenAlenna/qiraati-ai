@@ -1,4 +1,139 @@
-# tajweed_eval
+# Qiraati (قراءاتي): multi-riwayah Quran recitation assessment
+
+Rule-by-rule tajweed assessment of recorded recitation. Every verdict has a calibrated error bound or none at all.
+A frozen, calibrated **Hafs** baseline sits beside the full **Warsh 'an Nafi' (al-Azraq)** rule set, which is
+tagged but not yet calibrated, on one shared engine.
+
+![Python](https://img.shields.io/badge/python-%E2%89%A53.10-3776AB?logo=python&logoColor=white)
+![Fast tier](https://img.shields.io/badge/pytest%20fast-432%20passed-2ea44f)
+![Slow tier](https://img.shields.io/badge/pytest%20slow-438%20passed%20%2B%201%20fixed-2ea44f)
+![Hafs v1](https://img.shields.io/badge/Hafs%20v1-frozen%20%26%20calibrated-1f6feb)
+![Warsh Azraq](https://img.shields.io/badge/Warsh%20Azraq-drill--only%20(uncalibrated)-d29922)
+
+> Test badges show local runs (no CI yet). Last full slow run (1 h 04 min): 438 passed, 1 import-boundary failure,
+> since fixed and re-verified on its own.
+
+**Contents:** [Architecture](#architecture) · [Hafs vs Warsh](#hafs-vs-warsh) · [Quick start](#quick-start) ·
+[Roadmap & sign-off](#roadmap--reviewer-sign-off) · [Key documents](#key-documents) ·
+[Technical reference](#technical-reference-the-tajweed_eval-engine)
+
+## Architecture
+
+```mermaid
+flowchart LR
+    subgraph T["Text layer"]
+        H["Tanzil Hafs text"]
+        W["KFGQPC Warsh text<br/>(verbatim, SHA-256 pinned)"] --> D["dabt.py<br/>Maghribi dabt → core conventions<br/>R1–R12 + site table"]
+    end
+    subgraph R["Rules layer"]
+        S["Shared Hafs v1 rules<br/>noon/meem sakinah, ghunna, qalqala,<br/>shared madd, idgham, lam, wasl"]
+        X["Warsh ReadingRule layer<br/>naql, badal, taqlil, Azraq ra,<br/>lam taghliz, hamza, silah, leen"]
+    end
+    subgraph O["Output"]
+        J["Hafs: conformal judge<br/>calibrated verdicts (schema v1)"]
+        Q["Warsh: drill-only slots<br/>no colour, no grade, never red"]
+    end
+    H --> S --> J
+    D --> S
+    D --> X --> Q
+    S -. "same core rules,<br/>34,763 / 34,763 words" .-> Q
+```
+
+The core engine (`tajweed_eval`) never imports the reading layer (`qiraati`). Readings plug in through a tagger
+lookup table, a `Phonetizer` interface and `ReadingRule`, and an import-boundary test enforces this. Hafs has its own
+frozen judge (`judge.json`); a reading other than Hafs can never be served from it.
+
+## Hafs vs Warsh
+
+| | **Hafs 'an 'Asim (Shatibiyya): v1 baseline** | **Warsh 'an Nafi' (al-Azraq): full rule set** |
+|---|---|---|
+| Status | Frozen & calibrated (`baselines/hafs_v1`, SHA-256 pinned) | Uncalibrated, **drill-only**, pending reviewer sign-off |
+| Text | Tanzil Uthmani | KFGQPC Warsh v0.10, 6,214 ayat (Madani count), verbatim + provenance |
+| Rules | 44 (25 core + 19 extended) | Shared core rules, plus 9 Warsh `ReadingRule`s and Warsh madd lengths |
+| Shared-rule agreement | n/a | **34,763 / 34,763** identical-context words tagged exactly as Hafs |
+| Dabt mapping | n/a | 19 named rules; spelling agreement with Hafs 54.5% → 79.4% |
+| Benchmark | qdat_bench 5:109: 159 speakers, 1,431 slots; AUC **0.970**, macro F1 **0.953**, FR **0.006**, FA **0.074**, coverage **0.767** | none yet (no Warsh phonetic layer, no labelled data) |
+| Verdicts | `correct` / `needs_correction` with conformal bounds; children never red | tagged slots only: never scored, never red |
+
+Warsh slots over the whole text (each ayah read whole, stopping at its end):
+
+| Warsh rule | Slots | Allowed values (default) |
+|---|---:|---|
+| `warsh.naql` (vowel transfer, hamza dropped) | 3,482 | naql; tahqiq at ibtida |
+| `madd_badal` | 1,750 | 2/4/6, one length per recitation (1,631); qasr exceptions (119) |
+| `madd_muttasil` / `madd_monfasel` | 2,260 / 2,530 | 6 |
+| `warsh.silat_mim_jam` | 877 | 6 |
+| `warsh.leen_mahmuz` | 227 | 4/6 |
+| `warsh.ra` (Azraq tarqiq / tafkhim) | 12,402 | by context and exception lists |
+| `warsh.lam_taghliz` | 277 | taghliz; both where a reading allows |
+| `warsh.taqlil` (taqlil / imala) | 1,982 | by class: dhawat al-ya, dhawat al-ra, ru'us al-ay, طه |
+| `warsh.ibdal` (single hamza) | 962 | ibdal |
+| `warsh.hamzatain` (two hamzas) | 77 | tashil / ibdal |
+| `warsh.idgham_farshi` | 20 | idgham |
+
+Tests: **432 fast** on Windows (~2 min); slow tier ~1 h. The Warsh layer alone has 60+ golden tests
+(`test_warsh_*.py`).
+
+## Quick start
+
+```bash
+git clone https://github.com/KhaledMohsenAlenna/qiraati-ai.git && cd qiraati-ai
+pip install -e ".[test]"                 # Python >= 3.10
+pip install "quran-transcript>=0.7"      # optional: Hafs phonetic layer + Hafs cross-checks
+
+pytest -q                                # fast tier (default locally, ~2 min)
+pytest -q --tier slow                    # + cross-validated calibration, whole-Quran sweeps (~1 h on Windows)
+pytest -q --tier all                     # + GPU / model tests (the default on Colab)
+python scripts/freeze_hafs.py --check    # Hafs v1 baseline still byte-identical?
+
+qiraati --version
+qiraati riwayahs                         # profiles and their judge artifacts
+```
+
+Warsh in the explicit drill mode:
+
+```python
+from qiraati.readings.warsh_azraq.text import build_warsh_drill_reference
+from tajweed_eval.rules import WARSH_AZRAQ
+from tajweed_eval.rules.extended import tag_all
+
+ref = build_warsh_drill_reference(23, 1)           # Warsh (Madani) numbering: قَدَ اَفْلَحَ اَ۬لْمُومِنُونَ
+for s in tag_all(ref, profile=WARSH_AZRAQ):
+    print(s.rule.value, ref.words[s.word], sorted(map(str, s.allowed)))
+```
+
+Heavy runs (Stage 2 audio, Stage 3 calibration, Warsh calibration) go to `runs/<profile>/<UTC>-<commit>/` with a
+`MANIFEST.json`, locally or on Colab (`QIRAATI_RUNS_ROOT`): `python scripts/run_stage3_colab.py --synthetic`.
+The notebook runner is `notebooks/tajweed_pipeline.ipynb`.
+
+## Roadmap & reviewer sign-off
+
+| Item | State |
+|---|---|
+| Hafs v1 freeze, guardrails, test tiers, run manifests | ✅ done |
+| Reading layer: dispatch, `Phonetizer`, `ReadingRule`, registry (Hafs, Warsh, 18 planned riwayat of the Ten) | ✅ done |
+| Warsh text, provenance, licence note, drill ayat (37 items / 34 ayat) | ✅ done · drill ayat **pending review** |
+| Warsh dabt mapping R1–R12 + derived site table | ✅ implemented · **pending sign-off** ([DABT.md](qiraati/readings/warsh_azraq/DABT.md)) |
+| Warsh rule set (shared + 9 Warsh rules) | ✅ tagged · `(verify)` items in [rules_registry.py](qiraati/readings/warsh_azraq/rules_registry.py) **pending review** |
+| Warsh phonetic layer (hypotheses for Warsh rules) | ⏳ next |
+| Warsh alignment benchmark, labelled data, `judge_warsh_v1.json` calibration | ⏳ planned: until then Warsh stays drill-only |
+| Further riwayat (Qalun first) via the same plug-in pattern | ⏳ planned |
+
+The Warsh text is used for internal research and academic evaluation; check with KFGQPC before any public
+redistribution ([source.json](qiraati/readings/warsh_azraq/data/source.json)).
+
+## Key documents
+
+- [WARSH_RULES.md](qiraati/readings/warsh_azraq/WARSH_RULES.md): every Warsh rule, how it is tagged, and its judging status
+- [DABT.md](qiraati/readings/warsh_azraq/DABT.md): the KFGQPC dabt mapping, checks, and sign-off table
+- [rules_registry.py](qiraati/readings/warsh_azraq/rules_registry.py): Warsh allowed values and exception lists
+- [drill_ayat.json](qiraati/readings/warsh_azraq/drills/drill_ayat.json): reviewer drill set
+- [docs/](docs/README.md): documentation index · [AUDIT.md](AUDIT.md): engine audit notes
+- Hafs freeze: [baselines/hafs_v1](tajweed_eval/eval/baselines/hafs_v1/MANIFEST.json)
+
+---
+
+## Technical reference: the `tajweed_eval` engine
 
 Recitation assessment on top of quran-muaalem, in six layers: `text → rules → acoustic → features → judge → eval`.
 **Stage 1: `text/`, `rules/`. Stage 2: `acoustic/`, `features/`. Stage 3: `judge/`, `eval/` metrics, `assess()`.**

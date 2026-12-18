@@ -194,4 +194,8 @@ artifacts/
 .claude/
 CLAUDE.md
 python
-"{accept'"
+# stray file from a mistyped shell redirect (quotes are literal in .gitignore)
+{'accept'*
+# local outputs of Stage 2 and of the Warsh calibration CLI (the frozen notebooks/stage3_out/ stays tracked)
+stage2_out/
+stage3_warsh_out/
