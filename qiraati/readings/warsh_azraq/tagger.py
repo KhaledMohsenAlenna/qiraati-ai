@@ -437,9 +437,12 @@ def _ibdal(ref, ctx):
 
 
 def register() -> None:
-    """Register the Warsh reading rules and taggers (idempotent; called by the drill mode)."""
+    """Register the Warsh reading rules, taggers, hypotheses and scorer families (idempotent; called by the drill
+    mode). Hypotheses and families only ask questions of the audio; no rule's drill-only status changes."""
+    from . import hypotheses
     R.register_all()
     register_tagger("warsh", core=warsh_core, extended=warsh_extended, replace=True)
+    hypotheses.register()
 
 
 __all__ = ["WarshRawText", "register", "remember", "sites", "warsh_core", "warsh_extended"]

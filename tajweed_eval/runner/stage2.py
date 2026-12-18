@@ -166,7 +166,9 @@ def process_clip(cid: str, post: Posteriors, layers: dict, bench: Benchmark,
     ends = word_ends(ref, layer, al)
     pause_after = tuple(p for p in (assign_pauses(pauses, ends) if pauses else ()) if first <= p < last)
     waqf = []
-    if WAQF_SCORING:                                 # M1: a permitted stop the pause detector missed, by likelihood
+    if WAQF_SCORING and ref.riwayah == "hafs":        # M1: a permitted stop the pause detector missed, by likelihood
+        # (the permitted stops and KNOWN_MARKS are keyed by Hafs sura:aya / word indices: never applied to another
+        # riwayah's reference, whose numbering and words differ)
         try:
             from ..acoustic.waqf import score_stops
             from ..text.waqf import permitted_stops

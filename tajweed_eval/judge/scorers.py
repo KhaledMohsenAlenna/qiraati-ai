@@ -52,8 +52,25 @@ def ordinal_lengths(row, ratio: float, with_dll: bool = True) -> np.ndarray | No
     return p / p.sum()
 
 
+_READING_FAMILY: dict = {}       # ReadingRule id -> scorer family (e.g. warsh.silat_mim_jam -> madd)
+
+
+def register_reading_family(rule_id: str, fam: str) -> None:
+    """Score a reading's own rule with an existing family. Core rule values are refused (Hafs scoring never moves),
+    and only families with a scorer can be named."""
+    from ..rules.types import Rule
+    if rule_id in {r.value for r in Rule} or "." not in rule_id:
+        raise ValueError(f"{rule_id!r} is not a namespaced reading rule id")
+    if fam not in set(FAMILY_OF.values()) | {"madd"}:
+        raise ValueError(f"unknown scorer family {fam!r}")
+    _READING_FAMILY[rule_id] = fam
+
+
 def family(rule: str) -> str:
-    return "madd" if str(rule).startswith("madd_") else FAMILY_OF.get(str(rule), "other")
+    r = str(rule)
+    if r in _READING_FAMILY:                             # only namespaced reading rule ids can be in this table
+        return _READING_FAMILY[r]
+    return "madd" if r.startswith("madd_") else FAMILY_OF.get(r, "other")
 
 
 def _load(x):

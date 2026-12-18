@@ -140,19 +140,25 @@ def run_stage3(long: pd.DataFrame, clips: pd.DataFrame, meta: pd.DataFrame, out_
                bench: Benchmark = QDAT_5_109, truth: dict = QDAT_TRUTH, config: JudgeConfig = QDAT_CONFIG,
                k: int = 5, seeds: int = 10, progress: bool = True, tradeoff_alphas: tuple = (),
                recitation_profile: str = "hafs_shatibiyyah", split=None, part: str = "dev",
-               unseal: bool = False, judge_name: str = "judge.json", judge_info: dict | None = None) -> dict:
+               unseal: bool = False, judge_name: str = "judge.json", judge_info: dict | None = None,
+               rows: pd.DataFrame | None = None) -> dict:
     """split: a frozen split (dict or path, see eval.split). With a split, only `part`'s readers are used: "dev"
     (default) for development; "holdout" needs unseal=True, is meant to be run once (M4), and leaves a marker file.
     Without a split, every reader is used (the pre-M0 behaviour, which looks at the held-out readers).
     judge_name/judge_info: artifact filename and extra metadata; Warsh calibration uses them to write
-    judge_warsh_v1.json separately while the Hafs default stays judge.json."""
+    judge_warsh_v1.json separately while the Hafs default stays judge.json.
+    rows: precomputed labelled rows (id, slot_id, rule, correct, speaker, age, clip tempo columns, Stage 2 values);
+    when given, the benchmark label mapping is skipped and only the profile is applied."""
     import logging
     from datetime import datetime, timezone
     from ..eval import split as splitmod
     from .stage2 import with_readers
     out = Path(out_dir); out.mkdir(parents=True, exist_ok=True)
     meta = with_readers(meta)                           # tables from <= 0.6.1 carry clip ids as speakers
-    rows = labelled_rows(long, clips, meta, bench, truth, recitation_profile)
+    # rows: labelled rows built elsewhere (a reading's own label join, e.g. Warsh labels.csv by slot_id); the
+    # default (None) is the benchmark path, unchanged
+    rows = (labelled_rows(long, clips, meta, bench, truth, recitation_profile) if rows is None
+            else apply_profile(rows, recitation_profile))
     split_info = {"split": "none (all readers, held-out ones included)"}
     if split is not None:
         sp = split if isinstance(split, dict) else splitmod.load_split(split)

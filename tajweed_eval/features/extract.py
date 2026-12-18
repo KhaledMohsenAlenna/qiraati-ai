@@ -236,7 +236,7 @@ def extract_features(ref: Reference, layer: PhoneticLayer, slots: list[Slot], gr
             v["qal_frac"] = _head_frac(post, "qalqla", hs)
             if letter_on is not None and hs is not None:
                 v.update(sig.burst_features((letter_on - 2) / al.fps, min(len(sig.wave) / 16000, (hs[1] + 3) / al.fps)))
-        else:
+        elif isinstance(s.rule, Rule):                   # ghunna rules (a reading's identity rule keeps only dll_*)
             v["ghunna_frac"] = _head_frac(post, "ghonna", frames)
             cs, ce, canon = e[labels[0]]
             v["run_soft_s"] = al.soft_frames(cs, ce - 1) / al.fps

@@ -24,3 +24,11 @@ def audio_hash(data: bytes) -> str:
 
 def cache_key(audio_h: str, model_version: str, rules_v: str | None = None) -> str:
     return f"{audio_h}:{model_version}:{rules_v or rules_version()}"
+
+
+def reading_cache_key(audio_h: str, riwayah: str, backend_id: str, rules_v: str | None = None) -> str:
+    """Cache key for a non-Hafs reading: (audio, riwayah, backend, rules). The Hafs key above is unchanged; a reading
+    key can never equal it (it names the riwayah), so a Warsh run never reuses posteriors computed for Hafs."""
+    if str(riwayah).lower() == "hafs":
+        raise ValueError("Hafs uses cache_key(); reading_cache_key is for the other riwayat")
+    return f"{audio_h}:{riwayah}:{backend_id}:{rules_v or rules_version()}"

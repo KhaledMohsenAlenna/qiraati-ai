@@ -92,5 +92,19 @@ def tag_extended_core(ref, first_word: int, last_word: int | None, stop: bool, p
     return _tag_extended_core(ref, first_word, last_word, stop, profile)
 
 
-__all__ = ["BUILT_IN", "ChunkContext", "TaggerEntry", "get_tagger", "register_tagger", "registered", "tag_core",
-           "tag_extended_core", "unregister_tagger"]
+def register_hypotheses(rule_id: str, fn) -> None:
+    """Competing readings for a reading's own rule: fn(slot, phonemes, span, unit_vowel, letter) -> {label: (start,
+    end, replacement)}, first entry canonical (no-op). Without this a ReadingRule has no hypotheses and is never scored.
+    Core Rule values are refused, so Hafs hypotheses never change."""
+    from ..features.hypotheses import register_reading_hypotheses
+    register_reading_hypotheses(rule_id, fn)
+
+
+def register_family(rule_id: str, fam: str) -> None:
+    """Score a reading's own rule with an existing scorer family (e.g. 'madd'). Core Rule values are refused."""
+    from ..judge.scorers import register_reading_family
+    register_reading_family(rule_id, fam)
+
+
+__all__ = ["BUILT_IN", "ChunkContext", "TaggerEntry", "get_tagger", "register_family", "register_hypotheses",
+           "register_tagger", "registered", "tag_core", "tag_extended_core", "unregister_tagger"]

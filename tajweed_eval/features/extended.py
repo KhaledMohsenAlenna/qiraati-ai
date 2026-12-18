@@ -39,6 +39,9 @@ def identity_edits(slot: Slot, ref, layer) -> dict:
     sp = span_in_layer(ref, layer, slot.units)
     r = slot.rule
     letter = ref.units[slot.units[0]].char
+    if not isinstance(r, Rule):                          # a reading's own rule: only its registered hypotheses
+        from .hypotheses import reading_edits
+        return reading_edits(slot, ph, sp, ref.units[slot.units[1] - 1].vowel, letter)
     if r in (Rule.IZHAR_HALQI, Rule.IZHAR_SHAFAWI):
         if sp is None:
             return {}

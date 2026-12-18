@@ -31,12 +31,33 @@ def _longest_run(s: str, chars) -> tuple[int, int, str] | None:
     return best
 
 
+_READING_HYPOTHESES: dict = {}      # ReadingRule id -> fn(slot, phonemes, span, unit_vowel, letter) -> edits
+
+
+def register_reading_hypotheses(rule_id: str, fn) -> None:
+    """Hypotheses for a reading's own rule (a ReadingRule id such as 'warsh.naql'). Core Rule values are refused:
+    the Hafs branches below are never replaced."""
+    if rule_id in {r.value for r in Rule}:
+        raise ValueError(f"{rule_id!r} is a core Rule: its hypotheses are built in")
+    if "." not in rule_id:
+        raise ValueError(f"{rule_id!r} is not a namespaced reading rule id")
+    _READING_HYPOTHESES[rule_id] = fn
+
+
+def reading_edits(slot: Slot, phonemes: str, span, unit_vowel=None, letter=None) -> dict:
+    """The registered hypotheses of a reading rule, or {} (no hypotheses: the slot is never scored)."""
+    fn = _READING_HYPOTHESES.get(getattr(slot.rule, "value", ""))
+    return fn(slot, phonemes, span, unit_vowel, letter) if fn is not None and span is not None else {}
+
+
 def slot_edits(slot: Slot, phonemes: str, span: tuple[int, int], unit_vowel: str | None = None,
                letter: str | None = None) -> dict:
     """label -> (start, end, replacement) in phoneme indices. The first entry is the canonical reading (no-op edit).
     Strict: the slot's own sound must lie inside its mapped span [a, b), with no look-ahead (except the Name's
     madd). Ikhfa needs the nasal ں, iqlab and ikhfa shafawi ۾, tashdeed its own letter doubled. Empty dict when it
     does not: the slot is then not judged ('reference_mismatch'), never patched from a neighbouring window."""
+    if not isinstance(slot.rule, Rule):                  # a reading's own rule: only its registered hypotheses
+        return reading_edits(slot, phonemes, span, unit_vowel, letter)
     a, b = span
     b = min(len(phonemes), b)
     r = slot.rule

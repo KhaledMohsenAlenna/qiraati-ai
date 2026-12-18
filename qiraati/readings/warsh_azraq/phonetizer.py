@@ -119,7 +119,7 @@ def phonemes(ref, first: int, last: int, stop: bool, ibtida: str, slots) -> tupl
         c = "ء" if u.char in HAMZAS else ("ي" if u.char == "ى" else u.char)
         if c == "ة":
             c = "ه" if last_here else "ت"
-        if u.char in "وي" and n is not None and u.vowel == "sukun":           # leen, lengthened (stop / mahmuz)
+        if u.char in "ويى" and n is not None and u.vowel == "sukun":          # leen, lengthened (stop / mahmuz): شَىْءٍ
             core = c * n
         elif has(i, "ikhfa", "ikhfa_shafawi", "iqlab") and not u.vowel in ("an", "un", "in"):
             core = (MEEM_MOKHFAH if has(i, "iqlab", "ikhfa_shafawi") else NOON_MOKHFAH) * GHUNNA_LEN
