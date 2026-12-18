@@ -8,13 +8,7 @@ Code: `calibration_plan.py` (tiers, schema validators, speaker folds, readiness 
 `qiraati.calibration.calibrate_warsh` (refuses clip ids as speakers, needs at least `k` readers, `k="loso"` for
 Leave-One-Speaker-Out).
 
-## Pending verification (clean full-code slow-tier run, local or Colab)
-
-The last full slow run overlapped with code edits (15 failures, all one `ImportError` from module skew around the
-`ChunkContext` re-export; 452 passed). Two checks still need a clean run of the final code:
-
-1. `test_warsh_rules.py::test_whole_warsh_text_tags_and_shared_rules_match_hafs` (slow whole-text shared-rule check)
-2. `test_qiraati.py::test_warsh_calibration_writes_its_own_judge_and_applies_warsh_profile` under the speaker guard
+Verified on `b474209`: both slow checks (whole-text shared rules, synthetic Warsh calibration under the speaker guard) and `test_import_boundaries.py` pass; Hafs baseline intact.
 
 ## Rule tiers
 
