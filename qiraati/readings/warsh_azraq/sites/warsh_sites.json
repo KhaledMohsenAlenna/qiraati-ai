@@ -1,0 +1,11761 @@
+{
+"derived": "scripts/build_warsh_sites.py",
+"built_on": "2026-12-18",
+"status": "DERIVED, reviewer-pending: word alignment by skeleton with Tanzil Hafs",
+"warsh_text_sha256": "f05d0dc652fd46b38563cacb13242f76f80db4cc64d25873da0bce157253872f",
+"hafs_text": "Tanzil Uthmani via quran_transcript 0.7.2",
+"hafs_text_sha256": "dc4e68cb5a6645c5d938517ceb4c3d2c0373adb84cc514874f30d7bc22cb3f07",
+"unaligned_warsh_words": 342,
+"counts": {
+"ibdal": 962,
+"naql_badal": 202
+},
+"sites": {
+"2:2": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"2:3": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 9,
+"kind": "naql_badal",
+"hafs": "وَبِٱلْـَٔاخِرَةِ",
+"warsh": "وَبِٱلَا۟خِرَةِ"
+}
+],
+"2:5": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"2:7": [
+{
+"w": 7,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِ"
+},
+{
+"w": 10,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِمُؤْمِنِينَ",
+"warsh": "بِمُومِنِينَۖ"
+}
+],
+"2:12": [
+{
+"w": 8,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "أَنُؤْمِنُ",
+"warsh": "أَنُومِنُ"
+}
+],
+"2:22": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْتُوا۟",
+"warsh": "فَاتُوا۟"
+}
+],
+"2:37": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيَنَّكُم",
+"warsh": "يَاتِيَنَّكُم"
+}
+],
+"2:43": [
+{
+"w": 0,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "أَتَأْمُرُونَ",
+"warsh": "أَتَامُرُونَ"
+}
+],
+"2:47": [
+{
+"w": 13,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْخَذُ",
+"warsh": "يُوخَذُ"
+}
+],
+"2:54": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نُّؤْمِنَ",
+"warsh": "نُّومِنَ"
+}
+],
+"2:61": [
+{
+"w": 11,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِ"
+}
+],
+"2:66": [
+{
+"w": 6,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْمُرُكُمْ",
+"warsh": "يَامُرُكُمُۥٓ"
+}
+],
+"2:67": [
+{
+"w": 22,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمَرُونَ",
+"warsh": "تُومَرُونَۖ"
+}
+],
+"2:74": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُوا۟",
+"warsh": "يُّومِنُوا۟"
+}
+],
+"2:84": [
+{
+"w": 15,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتُوكُمْ",
+"warsh": "يَّاتُوكُمُۥٓ"
+},
+{
+"w": 22,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "أَفَتُؤْمِنُونَ",
+"warsh": "أَفَتُومِنُونَ"
+}
+],
+"2:85": [
+{
+"w": 5,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِ"
+}
+],
+"2:87": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"2:89": [
+{
+"w": 0,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِئْسَمَا",
+"warsh": "بِيسَمَا"
+}
+],
+"2:90": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نُؤْمِنُ",
+"warsh": "نُومِنُ"
+},
+{
+"w": 29,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"2:92": [
+{
+"w": 20,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِئْسَمَا",
+"warsh": "بِيسَمَا"
+},
+{
+"w": 21,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْمُرُكُم",
+"warsh": "يَامُرُكُم"
+},
+{
+"w": 26,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"2:93": [
+{
+"w": 5,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةُ",
+"warsh": "ٱلَا۟خِرَةُ"
+}
+],
+"2:96": [
+{
+"w": 17,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِلْمُؤْمِنِينَ",
+"warsh": "لِلْمُومِنِينَۖ"
+}
+],
+"2:99": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"2:101": [
+{
+"w": 63,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+},
+{
+"w": 66,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَلَبِئْسَ",
+"warsh": "وَلَبِيسَ"
+}
+],
+"2:105": [
+{
+"w": 6,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نَأْتِ",
+"warsh": "نَاتِ"
+}
+],
+"2:108": [
+{
+"w": 24,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِىَ",
+"warsh": "يَاتِيَ"
+}
+],
+"2:113": [
+{
+"w": 27,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"2:117": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِينَآ",
+"warsh": "تَاتِينَآ"
+},
+{
+"w": 21,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"2:120": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"2:125": [
+{
+"w": 17,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِۖ"
+},
+{
+"w": 28,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَبِئْسَ",
+"warsh": "وَبِيسَ"
+}
+],
+"2:129": [
+{
+"w": 15,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"2:147": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِ",
+"warsh": "يَاتِ"
+}
+],
+"2:149": [
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "لِئَلَّا",
+"warsh": "لِيَ۬لَّا"
+}
+],
+"2:168": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْمُرُكُم",
+"warsh": "يَامُرُكُم"
+}
+],
+"2:173": [
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْكُلُونَ",
+"warsh": "يَاكُلُونَ"
+}
+],
+"2:176": [
+{
+"w": 14,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِ"
+}
+],
+"2:185": [
+{
+"w": 13,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَلْيُؤْمِنُوا۟",
+"warsh": "وَلْيُومِنُوا۟"
+}
+],
+"2:187": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُوٓا۟",
+"warsh": "تَاكُلُوٓا۟"
+},
+{
+"w": 9,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِتَأْكُلُوا۟",
+"warsh": "لِتَاكُلُوا۟"
+}
+],
+"2:188": [
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتُوا۟",
+"warsh": "تَاتُوا۟"
+},
+{
+"w": 19,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَأْتُوا۟",
+"warsh": "وَاتُوا۟"
+}
+],
+"2:199": [
+{
+"w": 21,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+},
+{
+"w": 33,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"2:204": [
+{
+"w": 10,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَلَبِئْسَ",
+"warsh": "وَلَبِيسَ"
+}
+],
+"2:208": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيَهُمُ",
+"warsh": "يَّاتِيَهُمُ"
+}
+],
+"2:212": [
+{
+"w": 6,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِكُم",
+"warsh": "يَاتِكُم"
+}
+],
+"2:215": [
+{
+"w": 50,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرَةِ",
+"warsh": "وَٱلَا۟خِرَةِۖ"
+}
+],
+"2:217": [
+{
+"w": 23,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"2:218": [
+{
+"w": 2,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرَةِ",
+"warsh": "وَٱلَا۟خِرَةِۖ"
+}
+],
+"2:219": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنَّ",
+"warsh": "يُومِنَّۖ"
+},
+{
+"w": 6,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنَةٌ",
+"warsh": "مُّومِنَةٌ"
+},
+{
+"w": 16,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُوا۟",
+"warsh": "يُومِنُوا۟ۖ"
+},
+{
+"w": 18,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنٌ",
+"warsh": "مُّومِنٌ"
+}
+],
+"2:220": [
+{
+"w": 16,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْتُوهُنَّ",
+"warsh": "فَاتُوهُنَّ"
+}
+],
+"2:221": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْتُوا۟",
+"warsh": "فَاتُوا۟"
+},
+{
+"w": 15,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"2:223": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "يُؤَاخِذُكُمُ",
+"warsh": "يُوَ۬اخِذُكُمُ"
+},
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "يُؤَاخِذُكُم",
+"warsh": "يُّوَ۬اخِذُكُم"
+}
+],
+"2:224": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْلُونَ",
+"warsh": "يُولُونَ"
+}
+],
+"2:226": [
+{
+"w": 17,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنَّ",
+"warsh": "يُومِنَّ"
+},
+{
+"w": 20,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِۖ"
+}
+],
+"2:227": [
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْخُذُوا۟",
+"warsh": "تَاخُذُوا۟"
+}
+],
+"2:230": [
+{
+"w": 20,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُ",
+"warsh": "يُومِنُ"
+},
+{
+"w": 23,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِۖ"
+}
+],
+"2:245": [
+{
+"w": 21,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتَ",
+"warsh": "يُوتَ"
+},
+{
+"w": 36,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتِى",
+"warsh": "يُوتِى"
+}
+],
+"2:246": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيَكُمُ",
+"warsh": "يَّاتِيَكُمُ"
+},
+{
+"w": 29,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"2:252": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِىَ",
+"warsh": "يَّاتِيَ"
+}
+],
+"2:254": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْخُذُهُۥ",
+"warsh": "تَاخُذُهُۥ"
+}
+],
+"2:255": [
+{
+"w": 12,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيُؤْمِنۢ",
+"warsh": "وَيُومِنۢ"
+}
+],
+"2:257": [
+{
+"w": 27,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِى",
+"warsh": "يَاتِى"
+},
+{
+"w": 31,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْتِ",
+"warsh": "فَاتِ"
+}
+],
+"2:259": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمِن",
+"warsh": "تُومِنۖ"
+},
+{
+"w": 32,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِينَكَ",
+"warsh": "يَاتِينَكَ"
+}
+],
+"2:263": [
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُ",
+"warsh": "يُومِنُ"
+},
+{
+"w": 17,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِۖ"
+}
+],
+"2:265": [
+{
+"w": 32,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"2:267": [
+{
+"w": 3,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيَأْمُرُكُم",
+"warsh": "وَيَامُرُكُم"
+}
+],
+"2:268": [
+{
+"w": 0,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتِى",
+"warsh": "يُوتِى"
+},
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتَ",
+"warsh": "يُّوتَ"
+}
+],
+"2:270": [
+{
+"w": 7,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَتُؤْتُوهَا",
+"warsh": "وَتُوتُوهَا"
+}
+],
+"2:274": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْكُلُونَ",
+"warsh": "يَاكُلُونَ"
+}
+],
+"2:277": [
+{
+"w": 12,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"2:278": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْذَنُوا۟",
+"warsh": "فَاذَنُوا۟"
+}
+],
+"2:281": [
+{
+"w": 15,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْبَ",
+"warsh": "يَابَ"
+},
+{
+"w": 72,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْبَ",
+"warsh": "يَابَ"
+}
+],
+"2:282": [
+{
+"w": 13,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "فَلْيُؤَدِّ",
+"warsh": "فَلْيُوَ۬دِّ"
+},
+{
+"w": 15,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱؤْتُمِنَ",
+"warsh": "ٱوتُمِنَ"
+}
+],
+"2:284": [
+{
+"w": 7,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْمِنُونَ",
+"warsh": "وَٱلْمُومِنُونَۖ"
+}
+],
+"2:285": [
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "تُؤَاخِذْنَآ",
+"warsh": "تُوَ۬اخِذْنَآ"
+}
+],
+"3:7": [
+{
+"w": 25,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْوِيلِهِۦ",
+"warsh": "تَاوِيلِهِۦۖ"
+},
+{
+"w": 28,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْوِيلَهُۥٓ",
+"warsh": "تَاوِيلَهُۥٓ"
+}
+],
+"3:12": [
+{
+"w": 7,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَبِئْسَ",
+"warsh": "وَبِيسَ"
+}
+],
+"3:13": [
+{
+"w": 19,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "يُؤَيِّدُ",
+"warsh": "يُوَ۬يِّدُ"
+}
+],
+"3:15": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "u",
+"tashil_dot": false,
+"hafs": "أَؤُنَبِّئُكُم",
+"warsh": "ا۟وْ۟نَبِّئُكُم"
+}
+],
+"3:21": [
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْمُرُونَ",
+"warsh": "يَامُرُونَ"
+}
+],
+"3:22": [
+{
+"w": 6,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرَةِ",
+"warsh": "وَٱلَا۟خِرَةِۖ"
+}
+],
+"3:26": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْتِى",
+"warsh": "تُوتِى"
+}
+],
+"3:28": [
+{
+"w": 2,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَ"
+},
+{
+"w": 7,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"3:45": [
+{
+"w": 17,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرَةِ",
+"warsh": "وَٱلَا۟خِرَةِ"
+}
+],
+"3:48": [
+{
+"w": 37,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُونَ",
+"warsh": "تَاكُلُونَ"
+},
+{
+"w": 49,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"3:55": [
+{
+"w": 8,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرَةِ",
+"warsh": "وَٱلَا۟خِرَةِۖ"
+}
+],
+"3:57": [
+{
+"w": 4,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"3:67": [
+{
+"w": 12,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"3:72": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمِنُوٓا۟",
+"warsh": "تُومِنُوٓا۟"
+},
+{
+"w": 12,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتَىٰٓ",
+"warsh": "يُّوتَىٰٓ"
+},
+{
+"w": 26,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتِيهِ",
+"warsh": "يُوتِيهِ"
+}
+],
+"3:74": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْمَنْهُ",
+"warsh": "تَامَنْهُ"
+},
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "يُؤَدِّهِۦٓ",
+"warsh": "يُوَ۬دِّهِۦٓ"
+},
+{
+"w": 12,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْمَنْهُ",
+"warsh": "تَامَنْهُ"
+},
+{
+"w": 15,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "يُؤَدِّهِۦٓ",
+"warsh": "يُوَ۬دِّهِۦٓ"
+}
+],
+"3:76": [
+{
+"w": 13,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"3:78": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتِيَهُ",
+"warsh": "يُّوتِيَهُ"
+}
+],
+"3:79": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْمُرَكُمْ",
+"warsh": "يَامُرُكُمُۥٓ"
+},
+{
+"w": 7,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "أَيَأْمُرُكُم",
+"warsh": "ا۟يَامُرُكُم"
+}
+],
+"3:80": [
+{
+"w": 16,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لَتُؤْمِنُنَّ",
+"warsh": "لَتُومِنُنَّ"
+}
+],
+"3:84": [
+{
+"w": 10,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"3:93": [
+{
+"w": 18,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْتُوا۟",
+"warsh": "فَاتُوا۟"
+}
+],
+"3:104": [
+{
+"w": 6,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيَأْمُرُونَ",
+"warsh": "وَيَامُرُونَ"
+}
+],
+"3:110": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْمُرُونَ",
+"warsh": "تَامُرُونَ"
+},
+{
+"w": 10,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَتُؤْمِنُونَ",
+"warsh": "وَتُومِنُونَ"
+},
+{
+"w": 20,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَۖ"
+}
+],
+"3:114": [
+{
+"w": 0,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 3,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِ"
+},
+{
+"w": 4,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيَأْمُرُونَ",
+"warsh": "وَيَامُرُونَ"
+}
+],
+"3:118": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْلُونَكُمْ",
+"warsh": "يَالُونَكُمْ"
+},
+{
+"w": 26,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"3:119": [
+{
+"w": 5,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَتُؤْمِنُونَ",
+"warsh": "وَتُومِنُونَ"
+}
+],
+"3:121": [
+{
+"w": 5,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"3:122": [
+{
+"w": 11,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَۖ"
+}
+],
+"3:124": [
+{
+"w": 2,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِلْمُؤْمِنِينَ",
+"warsh": "لِلْمُومِنِينَ"
+}
+],
+"3:125": [
+{
+"w": 4,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيَأْتُوكُم",
+"warsh": "وَيَاتُوكُم"
+}
+],
+"3:130": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُوا۟",
+"warsh": "تَاكُلُوا۟"
+}
+],
+"3:139": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"3:145": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "مُّؤَجَّلًۭا",
+"warsh": "مُّوَ۬جَّلًاۖ"
+},
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نُؤْتِهِۦ",
+"warsh": "نُوتِهِۦ"
+},
+{
+"w": 19,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+},
+{
+"w": 20,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نُؤْتِهِۦ",
+"warsh": "نُوتِهِۦ"
+}
+],
+"3:148": [
+{
+"w": 6,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِۖ"
+}
+],
+"3:151": [
+{
+"w": 16,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَبِئْسَ",
+"warsh": "وَبِيسَ"
+}
+],
+"3:152": [
+{
+"w": 27,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةَ",
+"warsh": "ٱلَا۟خِرَةَۖ"
+},
+{
+"w": 39,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"3:160": [
+{
+"w": 17,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَۖ"
+}
+],
+"3:161": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِ",
+"warsh": "يَاتِ"
+}
+],
+"3:162": [
+{
+"w": 11,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَبِئْسَ",
+"warsh": "وَبِيسَ"
+}
+],
+"3:164": [
+{
+"w": 4,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"3:166": [
+{
+"w": 8,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"3:171": [
+{
+"w": 10,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"3:175": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"3:176": [
+{
+"w": 18,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِۖ"
+}
+],
+"3:179": [
+{
+"w": 4,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+},
+{
+"w": 31,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمِنُوا۟",
+"warsh": "تُومِنُوا۟"
+}
+],
+"3:183": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نُؤْمِنَ",
+"warsh": "نُومِنَ"
+},
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيَنَا",
+"warsh": "يَاتِيَنَا"
+},
+{
+"w": 12,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُهُ",
+"warsh": "تَاكُلُهُ"
+}
+],
+"3:187": [
+{
+"w": 18,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَبِئْسَ",
+"warsh": "فَبِيسَ"
+}
+],
+"3:197": [
+{
+"w": 5,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَبِئْسَ",
+"warsh": "وَبِيسَ"
+}
+],
+"3:199": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُ",
+"warsh": "يُّومِنُ"
+}
+],
+"4:2": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُوٓا۟",
+"warsh": "تَاكُلُوٓا۟"
+}
+],
+"4:5": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْتُوا۟",
+"warsh": "تُوتُوا۟"
+}
+],
+"4:6": [
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُوهَآ",
+"warsh": "تَاكُلُوهَآ"
+},
+{
+"w": 26,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَلْيَأْكُلْ",
+"warsh": "فَلْيَاكُلْ"
+}
+],
+"4:10": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْكُلُونَ",
+"warsh": "يَاكُلُونَ"
+},
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْكُلُونَ",
+"warsh": "يَاكُلُونَ"
+}
+],
+"4:15": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِينَ",
+"warsh": "يَاتِينَ"
+}
+],
+"4:16": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيَـٰنِهَا",
+"warsh": "يَاتِيَٰنِهَا"
+}
+],
+"4:19": [
+{
+"w": 18,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِينَ",
+"warsh": "يَّاتِينَ"
+}
+],
+"4:20": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْخُذُوا۟",
+"warsh": "تَاخُذُوا۟"
+},
+{
+"w": 13,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "أَتَأْخُذُونَهُۥ",
+"warsh": "ا۟تَاخُذُونَهُۥ"
+}
+],
+"4:21": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْخُذُونَهُۥ",
+"warsh": "تَاخُذُونَهُۥ"
+}
+],
+"4:25": [
+{
+"w": 8,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنَـٰتِ",
+"warsh": "ٱلْمُومِنَٰتِ"
+},
+{
+"w": 15,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنَـٰتِ",
+"warsh": "ٱلْمُومِنَٰتِۖ"
+}
+],
+"4:29": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُوٓا۟",
+"warsh": "تَاكُلُوٓا۟"
+}
+],
+"4:37": [
+{
+"w": 2,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيَأْمُرُونَ",
+"warsh": "وَيَامُرُونَ"
+}
+],
+"4:38": [
+{
+"w": 6,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 10,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِۖ"
+}
+],
+"4:39": [
+{
+"w": 6,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِ"
+}
+],
+"4:40": [
+{
+"w": 10,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيُؤْتِ",
+"warsh": "وَيُوتِ"
+}
+],
+"4:45": [
+{
+"w": 35,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"4:50": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"4:52": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتُونَ",
+"warsh": "يُوتُونَ"
+}
+],
+"4:57": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْمُرُكُمْ",
+"warsh": "يَامُرُكُمُۥٓ"
+},
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "تُؤَدُّوا۟",
+"warsh": "تُوَ۬دُّوا۟"
+}
+],
+"4:58": [
+{
+"w": 20,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمِنُونَ",
+"warsh": "تُومِنُونَ"
+},
+{
+"w": 23,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِۖ"
+},
+{
+"w": 27,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْوِيلًا",
+"warsh": "تَاوِيلًاۖ"
+}
+],
+"4:64": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"4:73": [
+{
+"w": 8,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِۖ"
+},
+{
+"w": 18,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نُؤْتِيهِ",
+"warsh": "نُوتِيهِ"
+}
+],
+"4:76": [
+{
+"w": 41,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرَةُ",
+"warsh": "وَٱلَا۟خِرَةُ"
+}
+],
+"4:83": [
+{
+"w": 9,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"4:90": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْمَنُوكُمْ",
+"warsh": "يَّامَنُوكُمْ"
+},
+{
+"w": 5,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيَأْمَنُوا۟",
+"warsh": "وَيَامَنُوا۟"
+}
+],
+"4:91": [
+{
+"w": 2,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِمُؤْمِنٍ",
+"warsh": "لِمُومِنٍ"
+},
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنًا",
+"warsh": "مُومِنًاۖ"
+},
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنًا",
+"warsh": "مُومِنًا"
+},
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنَةٍۢ",
+"warsh": "مُّومِنَةٍ"
+},
+{
+"w": 29,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنٌۭ",
+"warsh": "مُومِنٌ"
+},
+{
+"w": 32,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنَةٍۢ",
+"warsh": "مُّومِنَةٍۖ"
+},
+{
+"w": 46,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنَةٍۢ",
+"warsh": "مُّومِنَةٍۖ"
+}
+],
+"4:92": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنًۭا",
+"warsh": "مُومِنًا"
+}
+],
+"4:93": [
+{
+"w": 16,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنًۭا",
+"warsh": "مُومِنًا"
+}
+],
+"4:94": [
+{
+"w": 4,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"4:101": [
+{
+"w": 10,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَلْيَأْخُذُوٓا۟",
+"warsh": "وَلْيَاخُذُوٓا۟"
+},
+{
+"w": 17,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَلْتَأْتِ",
+"warsh": "وَلْتَاتِ"
+},
+{
+"w": 24,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَلْيَأْخُذُوا۟",
+"warsh": "وَلْيَاخُذُوا۟"
+}
+],
+"4:102": [
+{
+"w": 17,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"4:103": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْلَمُونَ",
+"warsh": "تَالَمُونَ"
+},
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْلَمُونَ",
+"warsh": "يَالَمُونَ"
+},
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْلَمُونَ",
+"warsh": "تَالَمُونَ"
+}
+],
+"4:113": [
+{
+"w": 23,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نُؤْتِيهِ",
+"warsh": "نُوتِيهِ"
+}
+],
+"4:114": [
+{
+"w": 12,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"4:123": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنٌۭ",
+"warsh": "مُومِنٌ"
+}
+],
+"4:126": [
+{
+"w": 17,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْتُونَهُنَّ",
+"warsh": "تُوتُونَهُنَّ"
+}
+],
+"4:132": [
+{
+"w": 5,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيَأْتِ",
+"warsh": "وَيَاتِ"
+}
+],
+"4:133": [
+{
+"w": 9,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرَةِ",
+"warsh": "وَٱلَا۟خِرَةِۖ"
+}
+],
+"4:135": [
+{
+"w": 23,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِ"
+}
+],
+"4:138": [
+{
+"w": 6,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"4:140": [
+{
+"w": 23,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+},
+{
+"w": 34,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"4:143": [
+{
+"w": 9,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"4:145": [
+{
+"w": 11,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+},
+{
+"w": 13,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتِ",
+"warsh": "يُوتِ"
+},
+{
+"w": 15,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"4:149": [
+{
+"w": 12,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نُؤْمِنُ",
+"warsh": "نُومِنُ"
+}
+],
+"4:154": [
+{
+"w": 19,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"4:158": [
+{
+"w": 5,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لَيُؤْمِنَنَّ",
+"warsh": "لَيُومِنَنَّ"
+}
+],
+"4:161": [
+{
+"w": 5,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْمِنُونَ",
+"warsh": "وَٱلْمُومِنُونَ"
+},
+{
+"w": 6,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 16,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْتُونَ",
+"warsh": "وَٱلْمُوتُونَ"
+},
+{
+"w": 18,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْمِنُونَ",
+"warsh": "وَٱلْمُومِنُونَ"
+},
+{
+"w": 21,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِ"
+},
+{
+"w": 23,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "سَنُؤْتِيهِمْ",
+"warsh": "سَنُوتِيهِمُۥٓ"
+}
+],
+"4:164": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "لِئَلَّا",
+"warsh": "لِيَ۬لَّا"
+}
+],
+"5:6": [
+{
+"w": 15,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنَـٰتِ",
+"warsh": "ٱلْمُومِنَٰتِ"
+},
+{
+"w": 40,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"5:12": [
+{
+"w": 22,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَۖ"
+}
+],
+"5:22": [
+{
+"w": 18,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتِ",
+"warsh": "يُوتِ"
+}
+],
+"5:25": [
+{
+"w": 20,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"5:28": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْسَ",
+"warsh": "تَاسَ"
+}
+],
+"5:29": [
+{
+"w": 15,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخَرِ",
+"warsh": "ٱلَا۟خَرِۖ"
+}
+],
+"5:35": [
+{
+"w": 31,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"5:43": [
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمِن",
+"warsh": "تُومِن"
+},
+{
+"w": 25,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتُوكَ",
+"warsh": "يَاتُوكَۖ"
+},
+{
+"w": 38,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْتَوْهُ",
+"warsh": "تُوتَوْهُ"
+},
+{
+"w": 64,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"5:45": [
+{
+"w": 14,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِٱلْمُؤْمِنِينَ",
+"warsh": "بِٱلْمُومِنِينَۖ"
+}
+],
+"5:54": [
+{
+"w": 15,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِىَ",
+"warsh": "يَّاتِيَ"
+}
+],
+"5:56": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِى",
+"warsh": "يَاتِى"
+},
+{
+"w": 16,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+},
+{
+"w": 31,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتِيهِ",
+"warsh": "يُوتِيهِ"
+}
+],
+"5:57": [
+{
+"w": 9,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيُؤْتُونَ",
+"warsh": "وَيُوتُونَ"
+}
+],
+"5:59": [
+{
+"w": 22,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"5:64": [
+{
+"w": 9,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لَبِئْسَ",
+"warsh": "لَبِيسَ"
+}
+],
+"5:65": [
+{
+"w": 9,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لَبِئْسَ",
+"warsh": "لَبِيسَ"
+}
+],
+"5:70": [
+{
+"w": 26,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْسَ",
+"warsh": "تَاسَ"
+}
+],
+"5:71": [
+{
+"w": 11,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِ"
+}
+],
+"5:77": [
+{
+"w": 20,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+},
+{
+"w": 24,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْفَكُونَ",
+"warsh": "يُوفَكُونَۖ"
+}
+],
+"5:81": [
+{
+"w": 6,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لَبِئْسَ",
+"warsh": "لَبِيسَ"
+}
+],
+"5:82": [
+{
+"w": 6,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لَبِئْسَ",
+"warsh": "لَبِيسَ"
+}
+],
+"5:83": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"5:86": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نُؤْمِنُ",
+"warsh": "نُومِنُ"
+}
+],
+"5:90": [
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنُونَ",
+"warsh": "مُومِنُونَۖ"
+}
+],
+"5:91": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "يُؤَاخِذُكُمُ",
+"warsh": "يُوَ۬اخِذُكُمُ"
+},
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "يُؤَاخِذُكُم",
+"warsh": "يُّوَ۬اخِذُكُم"
+}
+],
+"5:108": [
+{
+"w": 50,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاثِمِينَ",
+"warsh": "ٱلَا۟ثِمِينَۖ"
+}
+],
+"5:110": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتُوا۟",
+"warsh": "يَّاتُوا۟"
+}
+],
+"5:114": [
+{
+"w": 20,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"5:115": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نَّأْكُلَ",
+"warsh": "نَّاكُلَ"
+}
+],
+"6:5": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِيهِم",
+"warsh": "تَاتِيهِم"
+}
+],
+"6:6": [
+{
+"w": 6,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيهِمْ",
+"warsh": "يَاتِيهِمُۥٓ"
+}
+],
+"6:13": [
+{
+"w": 24,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"6:21": [
+{
+"w": 12,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"6:26": [
+{
+"w": 18,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُوا۟",
+"warsh": "يُومِنُوا۟"
+}
+],
+"6:28": [
+{
+"w": 15,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"6:33": [
+{
+"w": 7,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةُ",
+"warsh": "ٱلَا۟خِرَةُ"
+}
+],
+"6:36": [
+{
+"w": 16,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَتَأْتِيَهُم",
+"warsh": "فَتَاتِيَهُم"
+}
+],
+"6:47": [
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيكُم",
+"warsh": "يَاتِيكُم"
+},
+{
+"w": 19,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"6:55": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"6:56": [
+{
+"w": 2,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"6:66": [
+{
+"w": 24,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"6:70": [
+{
+"w": 29,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْخَذْ",
+"warsh": "يُوخَذْ"
+}
+],
+"6:71": [
+{
+"w": 28,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱئْتِنَا",
+"warsh": "ٱيتِنَاۖ"
+}
+],
+"6:77": [
+{
+"w": 14,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔافِلِينَ",
+"warsh": "ٱلَا۟فِلِينَۖ"
+}
+],
+"6:93": [
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 15,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِ"
+},
+{
+"w": 16,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"6:96": [
+{
+"w": 16,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْفَكُونَ",
+"warsh": "تُوفَكُونَۖ"
+}
+],
+"6:98": [
+{
+"w": 13,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"6:99": [
+{
+"w": 10,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"6:100": [
+{
+"w": 43,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"6:106": [
+{
+"w": 2,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"6:110": [
+{
+"w": 7,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لَّيُؤْمِنُنَّ",
+"warsh": "لَّيُومِنُنَّ"
+},
+{
+"w": 11,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتُ",
+"warsh": "ٱلَا۟يَٰتُ"
+},
+{
+"w": 20,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"6:111": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُوا۟",
+"warsh": "يُومِنُوا۟"
+}
+],
+"6:112": [
+{
+"w": 14,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِيُؤْمِنُوٓا۟",
+"warsh": "لِيُومِنُوٓا۟"
+}
+],
+"6:114": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 6,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِ"
+}
+],
+"6:119": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنِينَ",
+"warsh": "مُومِنِينَۖ"
+}
+],
+"6:120": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُوا۟",
+"warsh": "تَاكُلُوا۟"
+}
+],
+"6:122": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُوا۟",
+"warsh": "تَاكُلُوا۟"
+}
+],
+"6:125": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نُّؤْمِنَ",
+"warsh": "نُّومِنَ"
+},
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نُؤْتَىٰ",
+"warsh": "نُوتَىٰ"
+}
+],
+"6:126": [
+{
+"w": 27,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"6:127": [
+{
+"w": 6,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"6:131": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِكُمْ",
+"warsh": "يَاتِكُمْ"
+}
+],
+"6:151": [
+{
+"w": 22,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 23,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِ"
+}
+],
+"6:155": [
+{
+"w": 16,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"6:159": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِيَهُمُ",
+"warsh": "تَاتِيَهُمُ"
+},
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِىَ",
+"warsh": "يَاتِيَ"
+},
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِىَ",
+"warsh": "يَاتِيَ"
+},
+{
+"w": 15,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِى",
+"warsh": "يَاتِى"
+}
+],
+"7:1": [
+{
+"w": 13,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِلْمُؤْمِنِينَ",
+"warsh": "لِلْمُومِنِينَۖ"
+}
+],
+"7:26": [
+{
+"w": 29,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"7:27": [
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْمُرُ",
+"warsh": "يَامُرُ"
+}
+],
+"7:30": [
+{
+"w": 23,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"7:33": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيَنَّكُمْ",
+"warsh": "يَاتِيَنَّكُمْ"
+}
+],
+"7:43": [
+{
+"w": 21,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "مُؤَذِّنٌۢ",
+"warsh": "مُوَ۬ذِّنٌۢ"
+}
+],
+"7:44": [
+{
+"w": 8,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِ"
+}
+],
+"7:51": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"7:52": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْوِيلَهُۥ",
+"warsh": "تَاوِيلَهُۥۖ"
+},
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِى",
+"warsh": "يَاتِى"
+},
+{
+"w": 6,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْوِيلُهُۥ",
+"warsh": "تَاوِيلُهُۥ"
+}
+],
+"7:57": [
+{
+"w": 14,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"7:69": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْتِنَا",
+"warsh": "فَاتِنَا"
+}
+],
+"7:71": [
+{
+"w": 12,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنِينَ",
+"warsh": "مُومِنِينَۖ"
+}
+],
+"7:72": [
+{
+"w": 24,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلْ",
+"warsh": "تَاكُلْ"
+},
+{
+"w": 31,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَيَأْخُذَكُمْ",
+"warsh": "فَيَاخُذَكُمْ"
+}
+],
+"7:74": [
+{
+"w": 22,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنُونَ",
+"warsh": "مُومِنُونَۖ"
+}
+],
+"7:76": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱئْتِنَا",
+"warsh": "ٱيتِنَا"
+}
+],
+"7:79": [
+{
+"w": 4,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "أَتَأْتُونَ",
+"warsh": "أَتَاتُونَ"
+}
+],
+"7:80": [
+{
+"w": 1,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لَتَأْتُونَ",
+"warsh": "لَتَاتُونَ"
+}
+],
+"7:84": [
+{
+"w": 36,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"7:86": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُوا۟",
+"warsh": "يُومِنُوا۟"
+}
+],
+"7:96": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيَهُم",
+"warsh": "يَّاتِيَهُم"
+}
+],
+"7:97": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيَهُم",
+"warsh": "يَّاتِيَهُم"
+}
+],
+"7:98": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْمَنُ",
+"warsh": "يَامَنُ"
+}
+],
+"7:100": [
+{
+"w": 12,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِيُؤْمِنُوا۟",
+"warsh": "لِيُومِنُوا۟"
+}
+],
+"7:105": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْتِ",
+"warsh": "فَاتِ"
+}
+],
+"7:109": [
+{
+"w": 6,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْمُرُونَ",
+"warsh": "تَامُرُونَۖ"
+}
+],
+"7:111": [
+{
+"w": 0,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتُوكَ",
+"warsh": "يَاتُوكَ"
+}
+],
+"7:116": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْفِكُونَ",
+"warsh": "يَافِكُونَۖ"
+}
+],
+"7:128": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِيَنَا",
+"warsh": "تَاتِيَنَا"
+}
+],
+"7:131": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِنَا",
+"warsh": "تَاتِنَا"
+},
+{
+"w": 11,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِمُؤْمِنِينَ",
+"warsh": "بِمُومِنِينَۖ"
+}
+],
+"7:133": [
+{
+"w": 16,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لَنُؤْمِنَنَّ",
+"warsh": "لَنُومِنَنَّ"
+}
+],
+"7:143": [
+{
+"w": 40,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"7:145": [
+{
+"w": 13,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَأْمُرْ",
+"warsh": "وَامُرْ"
+},
+{
+"w": 15,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْخُذُوا۟",
+"warsh": "يَاخُذُوا۟"
+}
+],
+"7:146": [
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُوا۟",
+"warsh": "يُومِنُوا۟"
+}
+],
+"7:147": [
+{
+"w": 4,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"7:150": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِئْسَمَا",
+"warsh": "بِيسَمَا"
+}
+],
+"7:156": [
+{
+"w": 7,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِۖ"
+},
+{
+"w": 24,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيُؤْتُونَ",
+"warsh": "وَيُوتُونَ"
+},
+{
+"w": 29,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"7:157": [
+{
+"w": 12,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْمُرُهُم",
+"warsh": "يَامُرُهُم"
+}
+],
+"7:158": [
+{
+"w": 25,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُ",
+"warsh": "يُومِنُ"
+}
+],
+"7:163": [
+{
+"w": 12,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِيهِمْ",
+"warsh": "تَاتِيهِمْ"
+},
+{
+"w": 21,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِيهِمْ",
+"warsh": "تَاتِيهِمْۖ"
+}
+],
+"7:169": [
+{
+"w": 6,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْخُذُونَ",
+"warsh": "يَاخُذُونَ"
+},
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِهِمْ",
+"warsh": "يَّاتِهِمْ"
+},
+{
+"w": 17,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْخُذُوهُ",
+"warsh": "يَاخُذُوهُۖ"
+},
+{
+"w": 19,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْخَذْ",
+"warsh": "يُوخَذْ"
+},
+{
+"w": 34,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةُ",
+"warsh": "ٱلَا۟خِرَةُ"
+}
+],
+"7:174": [
+{
+"w": 2,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"7:185": [
+{
+"w": 21,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"7:187": [
+{
+"w": 20,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِيكُمْ",
+"warsh": "تَاتِيكُمُۥٓ"
+}
+],
+"7:188": [
+{
+"w": 27,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"7:199": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَأْمُرْ",
+"warsh": "وَامُرْ"
+}
+],
+"7:203": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِهِم",
+"warsh": "تَاتِهِم"
+},
+{
+"w": 22,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"7:205": [
+{
+"w": 11,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاصَالِ",
+"warsh": "وَٱلَا۟صَالِ"
+}
+],
+"8:1": [
+{
+"w": 17,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"8:2": [
+{
+"w": 1,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَ"
+}
+],
+"8:4": [
+{
+"w": 2,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَ"
+}
+],
+"8:5": [
+{
+"w": 9,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"8:16": [
+{
+"w": 18,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَبِئْسَ",
+"warsh": "وَبِيسَ"
+}
+],
+"8:17": [
+{
+"w": 13,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"8:19": [
+{
+"w": 23,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"8:32": [
+{
+"w": 16,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱئْتِنَا",
+"warsh": "ٱيتِنَا"
+}
+],
+"8:56": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"8:63": [
+{
+"w": 11,
+"pos": 5,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَبِٱلْمُؤْمِنِينَ",
+"warsh": "وَبِٱلْمُومِنِينَ"
+}
+],
+"8:65": [
+{
+"w": 7,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"8:66": [
+{
+"w": 3,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"8:68": [
+{
+"w": 16,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةَ",
+"warsh": "ٱلَا۟خِرَةَۖ"
+}
+],
+"8:71": [
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتِكُمْ",
+"warsh": "يُوتِكُمْ"
+}
+],
+"8:75": [
+{
+"w": 12,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَ"
+}
+],
+"9:6": [
+{
+"w": 12,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مَأْمَنَهُۥ",
+"warsh": "مَامَنَهُۥۖ"
+}
+],
+"9:8": [
+{
+"w": 12,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَتَأْبَىٰ",
+"warsh": "وَتَابَىٰ"
+}
+],
+"9:10": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنٍ",
+"warsh": "مُومِنٍ"
+}
+],
+"9:11": [
+{
+"w": 10,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"9:12": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "i",
+"tashil_dot": false,
+"hafs": "أَئِمَّةَ",
+"warsh": "أَيَمَّةَ"
+}
+],
+"9:13": [
+{
+"w": 19,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"9:14": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَ"
+}
+],
+"9:16": [
+{
+"w": 18,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"9:18": [
+{
+"w": 8,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِ"
+}
+],
+"9:19": [
+{
+"w": 10,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِ"
+}
+],
+"9:24": [
+{
+"w": 25,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِىَ",
+"warsh": "يَاتِيَ"
+}
+],
+"9:26": [
+{
+"w": 7,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"9:29": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 7,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِ"
+}
+],
+"9:30": [
+{
+"w": 22,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْفَكُونَ",
+"warsh": "يُوفَكُونَۖ"
+}
+],
+"9:32": [
+{
+"w": 6,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيَأْبَى",
+"warsh": "وَيَابَى"
+}
+],
+"9:34": [
+{
+"w": 8,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لَيَأْكُلُونَ",
+"warsh": "لَيَاكُلُونَ"
+}
+],
+"9:38": [
+{
+"w": 19,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِۖ"
+},
+{
+"w": 25,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"9:44": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 6,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِ"
+}
+],
+"9:45": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 7,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِ"
+}
+],
+"9:49": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱئْذَن",
+"warsh": "ٱيذَن"
+}
+],
+"9:51": [
+{
+"w": 13,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَۖ"
+}
+],
+"9:54": [
+{
+"w": 12,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتُونَ",
+"warsh": "يَاتُونَ"
+}
+],
+"9:59": [
+{
+"w": 10,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "سَيُؤْتِينَا",
+"warsh": "سَيُوتِينَا"
+}
+],
+"9:60": [
+{
+"w": 6,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "وَٱلْمُؤَلَّفَةِ",
+"warsh": "وَٱلْمُوَ۬لَّفَةِ"
+}
+],
+"9:61": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْذُونَ",
+"warsh": "يُوذُونَ"
+},
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُ",
+"warsh": "يُومِنُ"
+},
+{
+"w": 13,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيُؤْمِنُ",
+"warsh": "وَيُومِنُ"
+},
+{
+"w": 14,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِلْمُؤْمِنِينَ",
+"warsh": "لِلْمُومِنِينَ"
+},
+{
+"w": 20,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْذُونَ",
+"warsh": "يُوذُونَ"
+}
+],
+"9:62": [
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنِينَ",
+"warsh": "مُومِنِينَۖ"
+}
+],
+"9:67": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْمُرُونَ",
+"warsh": "يَامُرُونَ"
+}
+],
+"9:69": [
+{
+"w": 28,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرَةِ",
+"warsh": "وَٱلَا۟خِرَةِۖ"
+}
+],
+"9:70": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِهِمْ",
+"warsh": "يَاتِهِمْ"
+}
+],
+"9:71": [
+{
+"w": 4,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْتَفِكَـٰتِ",
+"warsh": "وَٱلْمُوتَفِكَٰتِۖ"
+}
+],
+"9:72": [
+{
+"w": 0,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْمِنُونَ",
+"warsh": "وَٱلْمُومِنُونَ"
+},
+{
+"w": 1,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْمِنَـٰتُ",
+"warsh": "وَٱلْمُومِنَٰتُ"
+},
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْمُرُونَ",
+"warsh": "يَامُرُونَ"
+},
+{
+"w": 12,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيُؤْتُونَ",
+"warsh": "وَيُوتُونَ"
+}
+],
+"9:73": [
+{
+"w": 2,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+},
+{
+"w": 3,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْمِنَـٰتِ",
+"warsh": "وَٱلْمُومِنَٰتِ"
+}
+],
+"9:74": [
+{
+"w": 9,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَبِئْسَ",
+"warsh": "وَبِيسَ"
+}
+],
+"9:75": [
+{
+"w": 37,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرَةِ",
+"warsh": "وَٱلَا۟خِرَةِۖ"
+}
+],
+"9:80": [
+{
+"w": 4,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"9:91": [
+{
+"w": 4,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِيُؤْذَنَ",
+"warsh": "لِيُوذَنَ"
+}
+],
+"9:95": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نُّؤْمِنَ",
+"warsh": "نُّومِنَ"
+}
+],
+"9:100": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُ",
+"warsh": "يُّومِنُ"
+},
+{
+"w": 6,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِ"
+}
+],
+"9:105": [
+{
+"w": 9,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيَأْخُذُ",
+"warsh": "وَيَاخُذُ"
+}
+],
+"9:106": [
+{
+"w": 6,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْمِنُونَ",
+"warsh": "وَٱلْمُومِنُونَۖ"
+}
+],
+"9:108": [
+{
+"w": 7,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"9:112": [
+{
+"w": 4,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"9:113": [
+{
+"w": 6,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔامِرُونَ",
+"warsh": "ٱلَا۟مِرُونَ"
+},
+{
+"w": 15,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"9:123": [
+{
+"w": 2,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَ"
+}
+],
+"9:129": [
+{
+"w": 11,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِٱلْمُؤْمِنِينَ",
+"warsh": "بِٱلْمُومِنِينَ"
+}
+],
+"10:5": [
+{
+"w": 20,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"10:13": [
+{
+"w": 12,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِيُؤْمِنُوا۟",
+"warsh": "لِيُومِنُوا۟ۖ"
+}
+],
+"10:15": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱئْتِ",
+"warsh": "ٱيتِ"
+}
+],
+"10:24": [
+{
+"w": 13,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْكُلُ",
+"warsh": "يَاكُلُ"
+},
+{
+"w": 40,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"10:33": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"10:34": [
+{
+"w": 16,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْفَكُونَ",
+"warsh": "تُوفَكُونَۖ"
+}
+],
+"10:38": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْتُوا۟",
+"warsh": "فَاتُوا۟"
+}
+],
+"10:39": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِهِمْ",
+"warsh": "يَاتِهِمْ"
+},
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْوِيلُهُۥ",
+"warsh": "تَاوِيلُهُۥۖ"
+}
+],
+"10:40": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُ",
+"warsh": "يُّومِنُ"
+},
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُ",
+"warsh": "يُومِنُ"
+}
+],
+"10:57": [
+{
+"w": 13,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِّلْمُؤْمِنِينَ",
+"warsh": "لِّلْمُومِنِينَۖ"
+}
+],
+"10:64": [
+{
+"w": 6,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِۖ"
+}
+],
+"10:74": [
+{
+"w": 11,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِيُؤْمِنُوا۟",
+"warsh": "لِيُومِنُوا۟"
+}
+],
+"10:78": [
+{
+"w": 15,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِمُؤْمِنِينَ",
+"warsh": "بِمُومِنِينَۖ"
+}
+],
+"10:79": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱئْتُونِى",
+"warsh": "ٱيتُونِى"
+}
+],
+"10:87": [
+{
+"w": 15,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"10:88": [
+{
+"w": 24,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُوا۟",
+"warsh": "يُومِنُوا۟"
+}
+],
+"10:96": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"10:99": [
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنِينَ",
+"warsh": "مُومِنِينَۖ"
+}
+],
+"10:100": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمِنَ",
+"warsh": "تُومِنَ"
+}
+],
+"10:101": [
+{
+"w": 8,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتُ",
+"warsh": "ٱلَا۟يَٰتُ"
+},
+{
+"w": 13,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"10:103": [
+{
+"w": 9,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"10:104": [
+{
+"w": 25,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"11:3": [
+{
+"w": 12,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيُؤْتِ",
+"warsh": "وَيُوتِ"
+}
+],
+"11:8": [
+{
+"w": 12,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيهِمْ",
+"warsh": "يَاتِيهِمْ"
+}
+],
+"11:13": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْتُوا۟",
+"warsh": "فَاتُوا۟"
+}
+],
+"11:16": [
+{
+"w": 5,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"11:17": [
+{
+"w": 16,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 38,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"11:19": [
+{
+"w": 8,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِ"
+}
+],
+"11:22": [
+{
+"w": 4,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"11:31": [
+{
+"w": 19,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتِيَهُمُ",
+"warsh": "يُّوتِيَهُمُ"
+}
+],
+"11:32": [
+{
+"w": 6,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْتِنَا",
+"warsh": "فَاتِنَا"
+}
+],
+"11:33": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيكُم",
+"warsh": "يَاتِيكُم"
+}
+],
+"11:36": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنَ",
+"warsh": "يُّومِنَ"
+}
+],
+"11:39": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيهِ",
+"warsh": "يَّاتِيهِ"
+}
+],
+"11:53": [
+{
+"w": 14,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِمُؤْمِنِينَ",
+"warsh": "بِمُومِنِينَۖ"
+}
+],
+"11:63": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلْ",
+"warsh": "تَاكُلْ"
+},
+{
+"w": 14,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَيَأْخُذَكُمْ",
+"warsh": "فَيَاخُذَكُمْ"
+}
+],
+"11:85": [
+{
+"w": 6,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"11:87": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْمُرُكَ",
+"warsh": "تَامُرُكَ"
+}
+],
+"11:93": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيهِ",
+"warsh": "يَّاتِيهِ"
+}
+],
+"11:98": [
+{
+"w": 6,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَبِئْسَ",
+"warsh": "وَبِيسَ"
+}
+],
+"11:99": [
+{
+"w": 6,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِئْسَ",
+"warsh": "بِيسَ"
+}
+],
+"11:103": [
+{
+"w": 7,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِۖ"
+}
+],
+"11:104": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "نُؤَخِّرُهُۥٓ",
+"warsh": "نُوَ۬خِّرُهُۥٓ"
+}
+],
+"11:105": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِ",
+"warsh": "يَاتِۦ"
+}
+],
+"11:119": [
+{
+"w": 16,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِلْمُؤْمِنِينَ",
+"warsh": "لِلْمُومِنِينَۖ"
+}
+],
+"11:120": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"12:6": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْوِيلِ",
+"warsh": "تَاوِيلِ"
+}
+],
+"12:11": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْمَ۫نَّا",
+"warsh": "تَامَ۬نَّا"
+}
+],
+"12:13": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْكُلَهُ",
+"warsh": "يَّاكُلَهُ"
+},
+{
+"w": 9,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلذِّئْبُ",
+"warsh": "ٱلذِّيبُ"
+}
+],
+"12:14": [
+{
+"w": 3,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلذِّئْبُ",
+"warsh": "ٱلذِّيبُ"
+}
+],
+"12:17": [
+{
+"w": 10,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلذِّئْبُ",
+"warsh": "ٱلذِّيبُۖ"
+},
+{
+"w": 13,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِمُؤْمِنٍۢ",
+"warsh": "بِمُومِنٍ"
+}
+],
+"12:21": [
+{
+"w": 21,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْوِيلِ",
+"warsh": "تَاوِيلِ"
+}
+],
+"12:35": [
+{
+"w": 7,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"12:36": [
+{
+"w": 11,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخَرُ",
+"warsh": "ٱلَا۟خَرُ"
+},
+{
+"w": 18,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُ",
+"warsh": "تَاكُلُ"
+},
+{
+"w": 22,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِتَأْوِيلِهِۦٓ",
+"warsh": "بِتَاوِيلِهِۦٓ"
+}
+],
+"12:37": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيكُمَا",
+"warsh": "يَاتِيكُمَا"
+},
+{
+"w": 7,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِتَأْوِيلِهِۦ",
+"warsh": "بِتَاوِيلِهِۦ"
+},
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيَكُمَا",
+"warsh": "يَّاتِيَكُمَاۖ"
+},
+{
+"w": 20,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 23,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِ"
+}
+],
+"12:41": [
+{
+"w": 8,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخَرُ",
+"warsh": "ٱلَا۟خَرُ"
+},
+{
+"w": 10,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَتَأْكُلُ",
+"warsh": "فَتَاكُلُ"
+}
+],
+"12:43": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْكُلُهُنَّ",
+"warsh": "يَاكُلُهُنَّ"
+}
+],
+"12:44": [
+{
+"w": 5,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِتَأْوِيلِ",
+"warsh": "بِتَاوِيلِ"
+}
+],
+"12:45": [
+{
+"w": 9,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِتَأْوِيلِهِۦ",
+"warsh": "بِتَاوِيلِهِۦ"
+}
+],
+"12:46": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْكُلُهُنَّ",
+"warsh": "يَاكُلُهُنَّ"
+}
+],
+"12:47": [
+{
+"w": 13,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُونَ",
+"warsh": "تَاكُلُونَۖ"
+}
+],
+"12:48": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِى",
+"warsh": "يَاتِى"
+},
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْكُلْنَ",
+"warsh": "يَاكُلْنَ"
+}
+],
+"12:49": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِى",
+"warsh": "يَاتِى"
+}
+],
+"12:50": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱئْتُونِى",
+"warsh": "ٱيتُونِى"
+}
+],
+"12:54": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱئْتُونِى",
+"warsh": "ٱيتُونِى"
+}
+],
+"12:57": [
+{
+"w": 1,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"12:59": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱئْتُونِى",
+"warsh": "ٱيتُونِى"
+}
+],
+"12:60": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتُونِى",
+"warsh": "تَاتُونِى"
+}
+],
+"12:66": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْتُونِ",
+"warsh": "تُوتُونِ"
+},
+{
+"w": 9,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لَتَأْتُنَّنِى",
+"warsh": "لَتَاتُنَّنِى"
+}
+],
+"12:70": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "مُؤَذِّنٌ",
+"warsh": "مُوَ۬ذِّنٌ"
+}
+],
+"12:76": [
+{
+"w": 15,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِيَأْخُذَ",
+"warsh": "لِيَاخُذَ"
+}
+],
+"12:79": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نَّأْخُذَ",
+"warsh": "نَّاخُذَ"
+}
+],
+"12:80": [
+{
+"w": 27,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْذَنَ",
+"warsh": "يَاذَنَ"
+}
+],
+"12:83": [
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيَنِى",
+"warsh": "يَّاتِيَنِى"
+}
+],
+"12:93": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِ",
+"warsh": "يَاتِ"
+},
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَأْتُونِى",
+"warsh": "وَاتُونِى"
+}
+],
+"12:100": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْوِيلُ",
+"warsh": "تَاوِيلُ"
+}
+],
+"12:101": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْوِيلِ",
+"warsh": "تَاوِيلِ"
+},
+{
+"w": 16,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرَةِ",
+"warsh": "وَٱلَا۟خِرَةِ"
+}
+],
+"12:103": [
+{
+"w": 5,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِمُؤْمِنِينَ",
+"warsh": "بِمُومِنِينَۖ"
+}
+],
+"12:106": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُ",
+"warsh": "يُومِنُ"
+}
+],
+"12:107": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِيَهُمْ",
+"warsh": "تَاتِيَهُمْ"
+},
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِيَهُمُ",
+"warsh": "تَاتِيَهُمُ"
+}
+],
+"12:109": [
+{
+"w": 23,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"12:111": [
+{
+"w": 22,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"13:1": [
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"13:2": [
+{
+"w": 21,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"13:16": [
+{
+"w": 10,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاصَالِ",
+"warsh": "وَٱلَا۟صَالِۖ"
+}
+],
+"13:20": [
+{
+"w": 25,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَبِئْسَ",
+"warsh": "وَبِيسَ"
+}
+],
+"13:27": [
+{
+"w": 13,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"13:32": [
+{
+"w": 43,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِىَ",
+"warsh": "يَاتِيَ"
+}
+],
+"13:35": [
+{
+"w": 6,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"13:39": [
+{
+"w": 13,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِىَ",
+"warsh": "يَّاتِيَ"
+}
+],
+"13:42": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نَأْتِى",
+"warsh": "نَاتِى"
+}
+],
+"14:4": [
+{
+"w": 5,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"14:11": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِكُمْ",
+"warsh": "يَاتِكُمْ"
+}
+],
+"14:13": [
+{
+"w": 13,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "وَيُؤَخِّرَكُمْ",
+"warsh": "وَيُوَ۬خِّرَكُمُۥٓ"
+},
+{
+"w": 30,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْتُونَا",
+"warsh": "فَاتُونَا"
+}
+],
+"14:14": [
+{
+"w": 20,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نَّأْتِيَكُم",
+"warsh": "نَّاتِيَكُم"
+},
+{
+"w": 28,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَۖ"
+}
+],
+"14:20": [
+{
+"w": 4,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيَأْتِيهِ",
+"warsh": "وَيَاتِيهِ"
+}
+],
+"14:22": [
+{
+"w": 11,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيَأْتِ",
+"warsh": "وَيَاتِ"
+}
+],
+"14:27": [
+{
+"w": 0,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْتِىٓ",
+"warsh": "تُوتِىٓ"
+}
+],
+"14:29": [
+{
+"w": 10,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِۖ"
+}
+],
+"14:31": [
+{
+"w": 2,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَبِئْسَ",
+"warsh": "وَبِيسَ"
+}
+],
+"14:33": [
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِىَ",
+"warsh": "يَّاتِيَ"
+}
+],
+"14:43": [
+{
+"w": 4,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَلِلْمُؤْمِنِينَ",
+"warsh": "وَلِلْمُومِنِينَ"
+}
+],
+"14:44": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "يُؤَخِّرُهُمْ",
+"warsh": "يُوَ۬خِّرُهُمْ"
+}
+],
+"14:46": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيهِمُ",
+"warsh": "يَاتِيهِمُ"
+}
+],
+"15:3": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْكُلُوا۟",
+"warsh": "يَاكُلُوا۟"
+}
+],
+"15:7": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِينَا",
+"warsh": "تَاتِينَا"
+}
+],
+"15:11": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيهِم",
+"warsh": "يَاتِيهِم"
+}
+],
+"15:13": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"15:65": [
+{
+"w": 13,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمَرُونَ",
+"warsh": "تُومَرُونَۖ"
+}
+],
+"15:77": [
+{
+"w": 4,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِّلْمُؤْمِنِينَ",
+"warsh": "لِّلْمُومِنِينَۖ"
+}
+],
+"15:88": [
+{
+"w": 14,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِلْمُؤْمِنِينَ",
+"warsh": "لِلْمُومِنِينَۖ"
+}
+],
+"15:94": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمَرُ",
+"warsh": "تُومَرُۖ"
+}
+],
+"15:99": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيَكَ",
+"warsh": "يَاتِيَكَ"
+}
+],
+"16:5": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُونَ",
+"warsh": "تَاكُلُونَۖ"
+}
+],
+"16:14": [
+{
+"w": 4,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِتَأْكُلُوا۟",
+"warsh": "لِتَاكُلُوا۟"
+}
+],
+"16:22": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 6,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِ"
+}
+],
+"16:29": [
+{
+"w": 5,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَلَبِئْسَ",
+"warsh": "فَلَبِيسَ"
+}
+],
+"16:30": [
+{
+"w": 15,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"16:33": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِيَهُمُ",
+"warsh": "تَاتِيَهُمُ"
+},
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِىَ",
+"warsh": "يَاتِيَ"
+}
+],
+"16:41": [
+{
+"w": 13,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"16:45": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيَهُمُ",
+"warsh": "يَاتِيَهُمُ"
+}
+],
+"16:46": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْخُذَهُمْ",
+"warsh": "يَاخُذَهُمْ"
+}
+],
+"16:47": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْخُذَهُمْ",
+"warsh": "يَاخُذَهُمْ"
+}
+],
+"16:50": [
+{
+"w": 6,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمَرُونَ",
+"warsh": "يُومَرُونَۖ"
+}
+],
+"16:60": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 3,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِ"
+}
+],
+"16:61": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "يُؤَاخِذُ",
+"warsh": "يُوَ۬اخِذُ"
+},
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "يُؤَخِّرُهُمْ",
+"warsh": "يُّوَ۬خِّرُهُمُۥٓ"
+}
+],
+"16:64": [
+{
+"w": 13,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"16:72": [
+{
+"w": 16,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"16:76": [
+{
+"w": 17,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِ",
+"warsh": "يَاتِ"
+},
+{
+"w": 23,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْمُرُ",
+"warsh": "يَّامُرُ"
+}
+],
+"16:79": [
+{
+"w": 17,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"16:84": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْذَنُ",
+"warsh": "يُوذَنُ"
+}
+],
+"16:90": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْمُرُ",
+"warsh": "يَامُرُ"
+}
+],
+"16:97": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنٌۭ",
+"warsh": "مُومِنٌ"
+}
+],
+"16:104": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"16:105": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"16:107": [
+{
+"w": 6,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"16:109": [
+{
+"w": 4,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"16:111": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِى",
+"warsh": "تَاتِى"
+}
+],
+"16:112": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيهَا",
+"warsh": "يَاتِيهَا"
+}
+],
+"16:122": [
+{
+"w": 6,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"17:7": [
+{
+"w": 10,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"17:9": [
+{
+"w": 8,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"17:10": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 4,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِ"
+}
+],
+"17:19": [
+{
+"w": 2,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةَ",
+"warsh": "ٱلَا۟خِرَةَ"
+},
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنٌۭ",
+"warsh": "مُومِنٌ"
+}
+],
+"17:35": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْوِيلًۭا",
+"warsh": "تَاوِيلًاۖ"
+}
+],
+"17:45": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 9,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِ"
+}
+],
+"17:59": [
+{
+"w": 4,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔايَـٰتِ",
+"warsh": "بِٱلَا۟يَٰتِ"
+},
+{
+"w": 18,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔايَـٰتِ",
+"warsh": "بِٱلَا۟يَٰتِ"
+}
+],
+"17:72": [
+{
+"w": 7,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"17:82": [
+{
+"w": 7,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِّلْمُؤْمِنِينَ",
+"warsh": "لِّلْمُومِنِينَۖ"
+}
+],
+"17:88": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتُوا۟",
+"warsh": "يَّاتُوا۟"
+},
+{
+"w": 12,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتُونَ",
+"warsh": "يَاتُونَ"
+}
+],
+"17:90": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نُّؤْمِنَ",
+"warsh": "نُّومِنَ"
+}
+],
+"17:92": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِىَ",
+"warsh": "تَاتِيَ"
+}
+],
+"17:93": [
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نُّؤْمِنَ",
+"warsh": "نُّومِنَ"
+}
+],
+"17:94": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُوٓا۟",
+"warsh": "يُّومِنُوٓا۟"
+}
+],
+"17:104": [
+{
+"w": 10,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"17:107": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمِنُوٓا۟",
+"warsh": "تُومِنُوٓا۟ۖ"
+}
+],
+"18:2": [
+{
+"w": 7,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"18:6": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُوا۟",
+"warsh": "يُومِنُوا۟"
+}
+],
+"18:15": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتُونَ",
+"warsh": "يَاتُونَ"
+}
+],
+"18:19": [
+{
+"w": 30,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَلْيَأْتِكُم",
+"warsh": "فَلْيَاتِكُم"
+}
+],
+"18:29": [
+{
+"w": 6,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَلْيُؤْمِن",
+"warsh": "فَلْيُومِنْ"
+},
+{
+"w": 24,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِئْسَ",
+"warsh": "بِيسَ"
+}
+],
+"18:39": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتِيَنِ",
+"warsh": "يُّوتِيَنِۦ"
+}
+],
+"18:49": [
+{
+"w": 23,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِئْسَ",
+"warsh": "بِيسَ"
+}
+],
+"18:54": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُوٓا۟",
+"warsh": "يُّومِنُوٓا۟"
+},
+{
+"w": 12,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِيَهُمْ",
+"warsh": "تَاتِيَهُمْ"
+},
+{
+"w": 16,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيَهُمُ",
+"warsh": "يَاتِيَهُمُ"
+}
+],
+"18:57": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "يُؤَاخِذُهُم",
+"warsh": "يُوَ۬اخِذُهُم"
+}
+],
+"18:72": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "تُؤَاخِذْنِى",
+"warsh": "تُوَ۬اخِذْنِى"
+}
+],
+"18:77": [
+{
+"w": 6,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِتَأْوِيلِ",
+"warsh": "بِتَاوِيلِ"
+}
+],
+"18:78": [
+{
+"w": 13,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْخُذُ",
+"warsh": "يَاخُذُ"
+}
+],
+"18:79": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنَيْنِ",
+"warsh": "مُومِنَيْنِ"
+}
+],
+"18:81": [
+{
+"w": 29,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْوِيلُ",
+"warsh": "تَاوِيلُ"
+}
+],
+"18:90": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْجُوجَ",
+"warsh": "يَاجُوجَ"
+},
+{
+"w": 5,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَمَأْجُوجَ",
+"warsh": "وَمَاجُوجَ"
+}
+],
+"19:37": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتُونَنَا",
+"warsh": "يَاتُونَنَاۖ"
+}
+],
+"19:38": [
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"19:43": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِكَ",
+"warsh": "يَاتِكَ"
+}
+],
+"19:55": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْمُرُ",
+"warsh": "يَامُرُ"
+}
+],
+"19:61": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مَأْتِيًّۭا",
+"warsh": "مَاتِيًّاۖ"
+}
+],
+"19:81": [
+{
+"w": 3,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيَأْتِينَا",
+"warsh": "وَيَاتِينَا"
+}
+],
+"20:15": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُ",
+"warsh": "يُومِنُ"
+}
+],
+"20:38": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْخُذْهُ",
+"warsh": "يَاخُذْهُ"
+}
+],
+"20:57": [
+{
+"w": 0,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَلَنَأْتِيَنَّكَ",
+"warsh": "فَلَنَاتِيَنَّكَ"
+}
+],
+"20:63": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱئْتُوا۟",
+"warsh": "ٱيتُوا۟"
+}
+],
+"20:71": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نُّؤْثِرَكَ",
+"warsh": "نُّوثِرَكَ"
+}
+],
+"20:73": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِ",
+"warsh": "يَّاتِ"
+}
+],
+"20:74": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِهِۦ",
+"warsh": "يَّاتِهِۦ"
+},
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنًۭا",
+"warsh": "مُومِنًا"
+}
+],
+"20:92": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْخُذْ",
+"warsh": "تَاخُذْ"
+}
+],
+"20:109": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنٌۭ",
+"warsh": "مُومِنٌ"
+}
+],
+"20:120": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيَنَّكُم",
+"warsh": "يَاتِيَنَّكُم"
+}
+],
+"20:125": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنۢ",
+"warsh": "يُومِنۢ"
+},
+{
+"w": 9,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"20:131": [
+{
+"w": 0,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَأْمُرْ",
+"warsh": "وَامُرَ"
+}
+],
+"20:132": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِينَا",
+"warsh": "يَاتِينَا"
+},
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِهِم",
+"warsh": "تَاتِهِم"
+}
+],
+"21:2": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيهِم",
+"warsh": "يَاتِيهِم"
+}
+],
+"21:3": [
+{
+"w": 11,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "أَفَتَأْتُونَ",
+"warsh": "أَفَتَاتُونَ"
+}
+],
+"21:5": [
+{
+"w": 9,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَلْيَأْتِنَا",
+"warsh": "فَلْيَاتِنَا"
+}
+],
+"21:6": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"21:8": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْكُلُونَ",
+"warsh": "يَاكُلُونَ"
+}
+],
+"21:30": [
+{
+"w": 17,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"21:40": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِيهِم",
+"warsh": "تَاتِيهِم"
+}
+],
+"21:44": [
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نَأْتِى",
+"warsh": "نَاتِى"
+}
+],
+"21:61": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْتُوا۟",
+"warsh": "فَاتُوا۟"
+}
+],
+"21:87": [
+{
+"w": 7,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"21:93": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنٌۭ",
+"warsh": "مُومِنٌ"
+}
+],
+"21:95": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْجُوجُ",
+"warsh": "يَاجُوجُ"
+},
+{
+"w": 4,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَمَأْجُوجُ",
+"warsh": "وَمَاجُوجُ"
+}
+],
+"22:11": [
+{
+"w": 20,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرَةَ",
+"warsh": "وَٱلَا۟خِرَةَۖ"
+}
+],
+"22:13": [
+{
+"w": 6,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لَبِئْسَ",
+"warsh": "لَبِيسَ"
+},
+{
+"w": 8,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَلَبِئْسَ",
+"warsh": "وَلَبِيسَ"
+}
+],
+"22:15": [
+{
+"w": 9,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرَةِ",
+"warsh": "وَٱلَا۟خِرَةِ"
+}
+],
+"22:25": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتُوكَ",
+"warsh": "يَاتُوكَ"
+},
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِينَ",
+"warsh": "يَاتِينَ"
+}
+],
+"22:43": [
+{
+"w": 10,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَبِئْرٍۢ",
+"warsh": "وَبِيرٍ"
+}
+],
+"22:52": [
+{
+"w": 8,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَيُؤْمِنُوا۟",
+"warsh": "فَيُومِنُوا۟"
+}
+],
+"22:53": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِيَهُمُ",
+"warsh": "تَاتِيَهُمُ"
+},
+{
+"w": 12,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيَهُمْ",
+"warsh": "يَاتِيَهُمْ"
+}
+],
+"22:70": [
+{
+"w": 27,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَبِئْسَ",
+"warsh": "وَبِيسَ"
+}
+],
+"23:1": [
+{
+"w": 2,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَۖ"
+}
+],
+"23:19": [
+{
+"w": 12,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُونَ",
+"warsh": "تَاكُلُونَ"
+}
+],
+"23:21": [
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُونَ",
+"warsh": "تَاكُلُونَ"
+}
+],
+"23:33": [
+{
+"w": 8,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+},
+{
+"w": 18,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْكُلُ",
+"warsh": "يَاكُلُ"
+},
+{
+"w": 20,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُونَ",
+"warsh": "تَاكُلُونَ"
+}
+],
+"23:38": [
+{
+"w": 11,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِمُؤْمِنِينَ",
+"warsh": "بِمُومِنِينَۖ"
+}
+],
+"23:44": [
+{
+"w": 18,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"23:48": [
+{
+"w": 1,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "أَنُؤْمِنُ",
+"warsh": "أَنُومِنُ"
+}
+],
+"23:59": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"23:61": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتُونَ",
+"warsh": "يُوتُونَ"
+}
+],
+"23:69": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِ",
+"warsh": "يَاتِ"
+}
+],
+"23:75": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 4,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِ"
+}
+],
+"24:2": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْخُذْكُم",
+"warsh": "تَاخُذْكُم"
+},
+{
+"w": 17,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمِنُونَ",
+"warsh": "تُومِنُونَ"
+},
+{
+"w": 20,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِۖ"
+},
+{
+"w": 25,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"24:3": [
+{
+"w": 17,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"24:4": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتُوا۟",
+"warsh": "يَاتُوا۟"
+}
+],
+"24:12": [
+{
+"w": 4,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَ"
+},
+{
+"w": 5,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْمِنَـٰتُ",
+"warsh": "وَٱلْمُومِنَٰتُ"
+}
+],
+"24:13": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتُوا۟",
+"warsh": "يَاتُوا۟"
+}
+],
+"24:14": [
+{
+"w": 7,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرَةِ",
+"warsh": "وَٱلَا۟خِرَةِ"
+}
+],
+"24:17": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"24:18": [
+{
+"w": 3,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِۖ"
+}
+],
+"24:19": [
+{
+"w": 14,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرَةِ",
+"warsh": "وَٱلَا۟خِرَةِۖ"
+}
+],
+"24:21": [
+{
+"w": 12,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْمُرُ",
+"warsh": "يَامُرُ"
+}
+],
+"24:22": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتَلِ",
+"warsh": "يَاتَلِ"
+},
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتُوٓا۟",
+"warsh": "يُّوتُوٓا۟"
+}
+],
+"24:23": [
+{
+"w": 5,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنَـٰتِ",
+"warsh": "ٱلْمُومِنَٰتِ"
+},
+{
+"w": 9,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرَةِ",
+"warsh": "وَٱلَا۟خِرَةِ"
+}
+],
+"24:27": [
+{
+"w": 9,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَسْتَأْنِسُوا۟",
+"warsh": "تَسْتَانِسُوا۟"
+}
+],
+"24:28": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْذَنَ",
+"warsh": "يُوذَنَ"
+}
+],
+"24:30": [
+{
+"w": 1,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِّلْمُؤْمِنِينَ",
+"warsh": "لِّلْمُومِنِينَ"
+}
+],
+"24:31": [
+{
+"w": 1,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِّلْمُؤْمِنَـٰتِ",
+"warsh": "لِّلْمُومِنَٰتِ"
+},
+{
+"w": 75,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَ"
+}
+],
+"24:36": [
+{
+"w": 13,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاصَالِ",
+"warsh": "وَٱلَا۟صَالِ"
+}
+],
+"24:42": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "يُؤَلِّفُ",
+"warsh": "يُوَ۬لِّفُ"
+}
+],
+"24:45": [
+{
+"w": 14,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِٱلْمُؤْمِنِينَ",
+"warsh": "بِٱلْمُومِنِينَۖ"
+}
+],
+"24:47": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتُوٓا۟",
+"warsh": "يَاتُوٓا۟"
+}
+],
+"24:49": [
+{
+"w": 3,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"24:55": [
+{
+"w": 9,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَلَبِئْسَ",
+"warsh": "وَلَبِيسَ"
+}
+],
+"24:56": [
+{
+"w": 45,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِۖ"
+}
+],
+"24:59": [
+{
+"w": 16,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُوا۟",
+"warsh": "تَاكُلُوا۟"
+},
+{
+"w": 53,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُوا۟",
+"warsh": "تَاكُلُوا۟"
+},
+{
+"w": 73,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"24:60": [
+{
+"w": 1,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَ"
+},
+{
+"w": 21,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 28,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْذَن",
+"warsh": "فَاذَن"
+}
+],
+"25:7": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْكُلُ",
+"warsh": "يَاكُلُ"
+}
+],
+"25:8": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْكُلُ",
+"warsh": "يَاكُلُ"
+}
+],
+"25:20": [
+{
+"w": 7,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لَيَأْكُلُونَ",
+"warsh": "لَيَاكُلُونَ"
+}
+],
+"25:33": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتُونَكَ",
+"warsh": "يَاتُونَكَ"
+}
+],
+"25:60": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْمُرُنَا",
+"warsh": "تَامُرُنَا"
+}
+],
+"26:2": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنِينَ",
+"warsh": "مُومِنِينَۖ"
+}
+],
+"26:4": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيهِم",
+"warsh": "يَاتِيهِم"
+}
+],
+"26:5": [
+{
+"w": 2,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَسَيَأْتِيهِمْ",
+"warsh": "فَسَيَاتِيهِمُۥٓ"
+}
+],
+"26:7": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"26:9": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱئْتِ",
+"warsh": "ٱيتِ"
+}
+],
+"26:15": [
+{
+"w": 0,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْتِيَا",
+"warsh": "فَاتِيَا"
+}
+],
+"26:30": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْتِ",
+"warsh": "فَاتِ"
+}
+],
+"26:34": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْمُرُونَ",
+"warsh": "تَامُرُونَۖ"
+}
+],
+"26:36": [
+{
+"w": 0,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتُوكَ",
+"warsh": "يَاتُوكَ"
+}
+],
+"26:44": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْفِكُونَ",
+"warsh": "يَافِكُونَۖ"
+}
+],
+"26:51": [
+{
+"w": 10,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"26:64": [
+{
+"w": 2,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخَرِينَ",
+"warsh": "ٱلَا۟خَرِينَۖ"
+}
+],
+"26:66": [
+{
+"w": 2,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخَرِينَ",
+"warsh": "ٱلَا۟خَرِينَۖ"
+}
+],
+"26:67": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"26:84": [
+{
+"w": 5,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِينَ",
+"warsh": "ٱلَا۟خِرِينَۖ"
+}
+],
+"26:102": [
+{
+"w": 6,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"26:103": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"26:111": [
+{
+"w": 1,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "أَنُؤْمِنُ",
+"warsh": "أَنُومِنُ"
+}
+],
+"26:114": [
+{
+"w": 3,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"26:118": [
+{
+"w": 8,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"26:121": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"26:139": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"26:154": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْتِ",
+"warsh": "فَاتِ"
+}
+],
+"26:156": [
+{
+"w": 3,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَيَأْخُذَكُمْ",
+"warsh": "فَيَاخُذَكُمْ"
+}
+],
+"26:158": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"26:165": [
+{
+"w": 0,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "أَتَأْتُونَ",
+"warsh": "أَتَاتُونَ"
+}
+],
+"26:172": [
+{
+"w": 2,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخَرِينَ",
+"warsh": "ٱلَا۟خَرِينَۖ"
+}
+],
+"26:174": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"26:190": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"26:199": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنِينَ",
+"warsh": "مُومِنِينَۖ"
+}
+],
+"26:201": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"26:202": [
+{
+"w": 0,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَيَأْتِيَهُم",
+"warsh": "فَيَاتِيَهُم"
+}
+],
+"26:214": [
+{
+"w": 5,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"27:2": [
+{
+"w": 2,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِلْمُؤْمِنِينَ",
+"warsh": "لِلْمُومِنِينَ"
+}
+],
+"27:3": [
+{
+"w": 3,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيُؤْتُونَ",
+"warsh": "وَيُوتُونَ"
+},
+{
+"w": 6,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِ"
+}
+],
+"27:4": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 4,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِ"
+}
+],
+"27:5": [
+{
+"w": 7,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"27:15": [
+{
+"w": 14,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"27:21": [
+{
+"w": 6,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لَيَأْتِيَنِّى",
+"warsh": "لَيَاتِيَنِّى"
+}
+],
+"27:31": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَأْتُونِى",
+"warsh": "وَاتُونِى"
+}
+],
+"27:34": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْمُرِينَ",
+"warsh": "تَامُرِينَۖ"
+}
+],
+"27:38": [
+{
+"w": 2,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَلَنَأْتِيَنَّهُم",
+"warsh": "فَلَنَاتِيَنَّهُم"
+}
+],
+"27:39": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِينِى",
+"warsh": "يَاتِينِى"
+},
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتُونِى",
+"warsh": "يَّاتُونِى"
+}
+],
+"27:56": [
+{
+"w": 4,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "أَتَأْتُونَ",
+"warsh": "أَتَاتُونَ"
+}
+],
+"27:57": [
+{
+"w": 1,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لَتَأْتُونَ",
+"warsh": "لَتَاتُونَ"
+}
+],
+"27:68": [
+{
+"w": 4,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِۖ"
+}
+],
+"27:79": [
+{
+"w": 3,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِّلْمُؤْمِنِينَ",
+"warsh": "لِّلْمُومِنِينَۖ"
+}
+],
+"27:83": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُ",
+"warsh": "يُّومِنُ"
+}
+],
+"27:88": [
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"28:2": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"28:9": [
+{
+"w": 16,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"28:19": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتَمِرُونَ",
+"warsh": "يَاتَمِرُونَ"
+}
+],
+"28:27": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْجُرَنِى",
+"warsh": "تَاجُرَنِى"
+}
+],
+"28:31": [
+{
+"w": 18,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔامِنِينَ",
+"warsh": "ٱلَا۟مِنِينَۖ"
+}
+],
+"28:47": [
+{
+"w": 17,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"28:49": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْتُوا۟",
+"warsh": "فَاتُوا۟"
+}
+],
+"28:52": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"28:54": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتَوْنَ",
+"warsh": "يُوتَوْنَ"
+}
+],
+"28:70": [
+{
+"w": 10,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرَةِ",
+"warsh": "وَٱلَا۟خِرَةِۖ"
+}
+],
+"28:71": [
+{
+"w": 15,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيكُم",
+"warsh": "يَاتِيكُم"
+}
+],
+"28:72": [
+{
+"w": 15,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيكُم",
+"warsh": "يَاتِيكُم"
+}
+],
+"28:77": [
+{
+"w": 5,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةَ",
+"warsh": "ٱلَا۟خِرَةَۖ"
+}
+],
+"28:83": [
+{
+"w": 2,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةُ",
+"warsh": "ٱلَا۟خِرَةُ"
+}
+],
+"29:19": [
+{
+"w": 12,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةَ",
+"warsh": "ٱلَا۟خِرَةَۖ"
+}
+],
+"29:23": [
+{
+"w": 19,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"29:26": [
+{
+"w": 15,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"29:27": [
+{
+"w": 5,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لَتَأْتُونَ",
+"warsh": "لَتَاتُونَ"
+}
+],
+"29:28": [
+{
+"w": 1,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لَتَأْتُونَ",
+"warsh": "لَتَاتُونَ"
+}
+],
+"29:29": [
+{
+"w": 0,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَتَأْتُونَ",
+"warsh": "وَتَاتُونَ"
+},
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱئْتِنَا",
+"warsh": "ٱيتِنَا"
+}
+],
+"29:36": [
+{
+"w": 10,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَ",
+"warsh": "ٱلَا۟خِرَ"
+}
+],
+"29:44": [
+{
+"w": 9,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِّلْمُؤْمِنِينَ",
+"warsh": "لِّلْمُومِنِينَۖ"
+}
+],
+"29:47": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 12,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُ",
+"warsh": "يُّومِنُ"
+}
+],
+"29:50": [
+{
+"w": 9,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتُ",
+"warsh": "ٱلَا۟يَٰتُ"
+}
+],
+"29:51": [
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"29:53": [
+{
+"w": 7,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَلَيَأْتِيَنَّهُم",
+"warsh": "وَلَيَاتِيَنَّهُم"
+}
+],
+"29:61": [
+{
+"w": 12,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْفَكُونَ",
+"warsh": "يُوفَكُونَۖ"
+}
+],
+"29:64": [
+{
+"w": 9,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةَ",
+"warsh": "ٱلَا۟خِرَةَ"
+}
+],
+"29:67": [
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"30:3": [
+{
+"w": 8,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَ"
+}
+],
+"30:6": [
+{
+"w": 7,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"30:15": [
+{
+"w": 6,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"30:27": [
+{
+"w": 24,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"30:36": [
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"30:42": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِىَ",
+"warsh": "يَّاتِيَ"
+}
+],
+"30:46": [
+{
+"w": 17,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"30:52": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُ",
+"warsh": "يُّومِنُ"
+}
+],
+"30:54": [
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْفَكُونَ",
+"warsh": "يُوفَكُونَۖ"
+}
+],
+"31:3": [
+{
+"w": 3,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيُؤْتُونَ",
+"warsh": "وَيُوتُونَ"
+},
+{
+"w": 6,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِ"
+}
+],
+"31:15": [
+{
+"w": 17,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِ",
+"warsh": "يَاتِ"
+}
+],
+"31:16": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَأْمُرْ",
+"warsh": "وَامُرْ"
+}
+],
+"32:15": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُ",
+"warsh": "يُومِنُ"
+}
+],
+"32:18": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنًۭا",
+"warsh": "مُومِنًا"
+}
+],
+"32:27": [
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُ",
+"warsh": "تَاكُلُ"
+}
+],
+"33:6": [
+{
+"w": 2,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِٱلْمُؤْمِنِينَ",
+"warsh": "بِٱلْمُومِنِينَ"
+},
+{
+"w": 16,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"33:11": [
+{
+"w": 2,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَ"
+}
+],
+"33:18": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتُونَ",
+"warsh": "يَاتُونَ"
+}
+],
+"33:19": [
+{
+"w": 26,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُوا۟",
+"warsh": "يُومِنُوا۟"
+}
+],
+"33:20": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِ",
+"warsh": "يَّاتِ"
+}
+],
+"33:21": [
+{
+"w": 13,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَ",
+"warsh": "ٱلَا۟خِرَ"
+}
+],
+"33:22": [
+{
+"w": 2,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَ"
+}
+],
+"33:23": [
+{
+"w": 1,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"33:25": [
+{
+"w": 10,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"33:26": [
+{
+"w": 14,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَتَأْسِرُونَ",
+"warsh": "وَتَاسِرُونَ"
+}
+],
+"33:29": [
+{
+"w": 6,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةَ",
+"warsh": "ٱلَا۟خِرَةَ"
+}
+],
+"33:30": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِ",
+"warsh": "يَّاتِ"
+}
+],
+"33:31": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نُّؤْتِهَآ",
+"warsh": "نُّوتِهَآ"
+}
+],
+"33:35": [
+{
+"w": 3,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْمِنِينَ",
+"warsh": "وَٱلْمُومِنِينَ"
+},
+{
+"w": 4,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْمِنَـٰتِ",
+"warsh": "وَٱلْمُومِنَٰتِ"
+}
+],
+"33:36": [
+{
+"w": 2,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِمُؤْمِنٍۢ",
+"warsh": "لِمُومِنٍ"
+},
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنَةٍ",
+"warsh": "مُومِنَةٍ"
+}
+],
+"33:37": [
+{
+"w": 35,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"33:43": [
+{
+"w": 11,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِٱلْمُؤْمِنِينَ",
+"warsh": "بِٱلْمُومِنِينَ"
+}
+],
+"33:47": [
+{
+"w": 1,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"33:49": [
+{
+"w": 5,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنَـٰتِ",
+"warsh": "ٱلْمُومِنَٰتِ"
+}
+],
+"33:50": [
+{
+"w": 28,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنَةً",
+"warsh": "مُّومِنَةً"
+},
+{
+"w": 42,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"33:53": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْذَنَ",
+"warsh": "يُّوذَنَ"
+},
+{
+"w": 29,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْذِى",
+"warsh": "يُوذِى"
+},
+{
+"w": 53,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْذُوا۟",
+"warsh": "تُوذُوا۟"
+}
+],
+"33:57": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْذُونَ",
+"warsh": "يُوذُونَ"
+},
+{
+"w": 9,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرَةِ",
+"warsh": "وَٱلَا۟خِرَةِ"
+}
+],
+"33:58": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْذُونَ",
+"warsh": "يُوذُونَ"
+},
+{
+"w": 2,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+},
+{
+"w": 3,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْمِنَـٰتِ",
+"warsh": "وَٱلْمُومِنَٰتِ"
+}
+],
+"33:59": [
+{
+"w": 6,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+},
+{
+"w": 16,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْذَيْنَ",
+"warsh": "يُوذَيْنَۖ"
+}
+],
+"33:73": [
+{
+"w": 9,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+},
+{
+"w": 10,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْمِنَـٰتِ",
+"warsh": "وَٱلْمُومِنَٰتِۖ"
+}
+],
+"34:1": [
+{
+"w": 13,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِۖ"
+}
+],
+"34:3": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِينَا",
+"warsh": "تَاتِينَا"
+},
+{
+"w": 9,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لَتَأْتِيَنَّكُمْ",
+"warsh": "لَتَاتِيَنَّكُمْۖ"
+}
+],
+"34:8": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 11,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِ"
+}
+],
+"34:14": [
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُ",
+"warsh": "تَاكُلُ"
+}
+],
+"34:20": [
+{
+"w": 9,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"34:21": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُ",
+"warsh": "يُّومِنُ"
+},
+{
+"w": 10,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِ"
+}
+],
+"34:31": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نُّؤْمِنَ",
+"warsh": "نُّومِنَ"
+},
+{
+"w": 31,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنِينَ",
+"warsh": "مُومِنِينَۖ"
+}
+],
+"34:33": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْمُرُونَنَآ",
+"warsh": "تَامُرُونَنَآ"
+}
+],
+"34:41": [
+{
+"w": 12,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنُونَ",
+"warsh": "مُّومِنُونَۖ"
+}
+],
+"35:3": [
+{
+"w": 20,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْفَكُونَ",
+"warsh": "تُوفَكُونَۖ"
+}
+],
+"35:12": [
+{
+"w": 13,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُونَ",
+"warsh": "تَاكُلُونَ"
+}
+],
+"35:16": [
+{
+"w": 3,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيَأْتِ",
+"warsh": "وَيَاتِ"
+}
+],
+"35:46": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "يُؤَاخِذُ",
+"warsh": "يُوَ۬اخِذُ"
+},
+{
+"w": 13,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "يُؤَخِّرُهُمْ",
+"warsh": "يُّوَ۬خِّرُهُمُۥٓ"
+}
+],
+"36:6": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"36:9": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"36:29": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيهِم",
+"warsh": "يَاتِيهِم"
+}
+],
+"36:32": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْكُلُونَ",
+"warsh": "يَاكُلُونَۖ"
+}
+],
+"36:34": [
+{
+"w": 0,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِيَأْكُلُوا۟",
+"warsh": "لِيَاكُلُوا۟"
+}
+],
+"36:45": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِيهِم",
+"warsh": "تَاتِيهِم"
+}
+],
+"36:48": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْخُذُهُمْ",
+"warsh": "تَاخُذُهُمْ"
+}
+],
+"36:71": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْكُلُونَ",
+"warsh": "يَاكُلُونَۖ"
+}
+],
+"37:28": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتُونَنَا",
+"warsh": "تَاتُونَنَا"
+}
+],
+"37:29": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنِينَ",
+"warsh": "مُومِنِينَۖ"
+}
+],
+"37:78": [
+{
+"w": 3,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِينَ",
+"warsh": "ٱلَا۟خِرِينَۖ"
+}
+],
+"37:81": [
+{
+"w": 3,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"37:82": [
+{
+"w": 2,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخَرِينَ",
+"warsh": "ٱلَا۟خَرِينَۖ"
+}
+],
+"37:91": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُونَ",
+"warsh": "تَاكُلُونَ"
+}
+],
+"37:102": [
+{
+"w": 19,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمَرُ",
+"warsh": "تُومَرُۖ"
+}
+],
+"37:108": [
+{
+"w": 3,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِينَ",
+"warsh": "ٱلَا۟خِرِينَۖ"
+}
+],
+"37:111": [
+{
+"w": 3,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"37:119": [
+{
+"w": 3,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِينَ",
+"warsh": "ٱلَا۟خِرِينَۖ"
+}
+],
+"37:122": [
+{
+"w": 3,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"37:129": [
+{
+"w": 3,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِينَ",
+"warsh": "ٱلَا۟خِرِينَۖ"
+}
+],
+"37:132": [
+{
+"w": 3,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"37:136": [
+{
+"w": 2,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخَرِينَ",
+"warsh": "ٱلَا۟خَرِينَۖ"
+}
+],
+"37:157": [
+{
+"w": 0,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْتُوا۟",
+"warsh": "فَاتُوا۟"
+}
+],
+"38:4": [
+{
+"w": 1,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔالِهَةَ",
+"warsh": "ٱلَا۟لِهَةَ"
+}
+],
+"38:6": [
+{
+"w": 5,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"38:55": [
+{
+"w": 2,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَبِئْسَ",
+"warsh": "فَبِيسَ"
+}
+],
+"38:59": [
+{
+"w": 9,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَبِئْسَ",
+"warsh": "فَبِيسَ"
+}
+],
+"39:10": [
+{
+"w": 8,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةَ",
+"warsh": "ٱلَا۟خِرَةَ"
+}
+],
+"39:25": [
+{
+"w": 7,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"39:37": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيهِ",
+"warsh": "يَّاتِيهِ"
+}
+],
+"39:42": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 9,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِۖ"
+}
+],
+"39:49": [
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"39:51": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيَكُمُ",
+"warsh": "يَّاتِيَكُمُ"
+}
+],
+"39:52": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيَكُمُ",
+"warsh": "يَّاتِيَكُمُ"
+}
+],
+"39:61": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْمُرُوٓنِّىٓ",
+"warsh": "تَامُرُونِيَ"
+}
+],
+"39:68": [
+{
+"w": 15,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِكُمْ",
+"warsh": "يَاتِكُمْ"
+}
+],
+"39:69": [
+{
+"w": 6,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَبِئْسَ",
+"warsh": "فَبِيسَ"
+}
+],
+"40:4": [
+{
+"w": 11,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِيَأْخُذُوهُ",
+"warsh": "لِيَاخُذُوهُۖ"
+}
+],
+"40:6": [
+{
+"w": 8,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيُؤْمِنُونَ",
+"warsh": "وَيُومِنُونَ"
+}
+],
+"40:11": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمِنُوا۟",
+"warsh": "تُومِنُوا۟ۖ"
+}
+],
+"40:17": [
+{
+"w": 2,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔازِفَةِ",
+"warsh": "ٱلَا۟زِفَةِ"
+}
+],
+"40:22": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَّأْتِيهِمْ",
+"warsh": "تَّاتِيهِمْ"
+}
+],
+"40:27": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُ",
+"warsh": "يُومِنُ"
+}
+],
+"40:28": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنٌۭ",
+"warsh": "مُّومِنٌ"
+}
+],
+"40:39": [
+{
+"w": 7,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةَ",
+"warsh": "ٱلَا۟خِرَةَ"
+}
+],
+"40:40": [
+{
+"w": 15,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنٌۭ",
+"warsh": "مُومِنٌ"
+}
+],
+"40:43": [
+{
+"w": 12,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"40:50": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِيكُمْ",
+"warsh": "تَاتِيكُمْ"
+}
+],
+"40:59": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"40:62": [
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْفَكُونَ",
+"warsh": "تُوفَكُونَۖ"
+}
+],
+"40:63": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْفَكُ",
+"warsh": "يُوفَكُ"
+}
+],
+"40:75": [
+{
+"w": 5,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَبِئْسَ",
+"warsh": "فَبِيسَ"
+}
+],
+"40:77": [
+{
+"w": 18,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِىَ",
+"warsh": "يَّاتِيَ"
+}
+],
+"40:78": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُونَ",
+"warsh": "تَاكُلُونَۖ"
+}
+],
+"41:6": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتُونَ",
+"warsh": "يُوتُونَ"
+},
+{
+"w": 5,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِ"
+}
+],
+"41:10": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱئْتِيَا",
+"warsh": "ٱيتِيَا"
+}
+],
+"41:15": [
+{
+"w": 14,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"41:30": [
+{
+"w": 6,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِۖ"
+}
+],
+"41:39": [
+{
+"w": 15,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِىٓ",
+"warsh": "يَّاتِىٓ"
+}
+],
+"41:41": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيهِ",
+"warsh": "يَاتِيهِ"
+}
+],
+"41:43": [
+{
+"w": 18,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"41:52": [
+{
+"w": 3,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔافَاقِ",
+"warsh": "ٱلَا۟فَاقِ"
+}
+],
+"42:16": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"42:18": [
+{
+"w": 4,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+},
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "نُؤْتِهِۦ",
+"warsh": "نُوتِهِۦ"
+},
+{
+"w": 19,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"42:19": [
+{
+"w": 9,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْذَنۢ",
+"warsh": "يَاذَنۢ"
+}
+],
+"42:44": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِىَ",
+"warsh": "يَّاتِيَ"
+}
+],
+"43:6": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيهِم",
+"warsh": "يَاتِيهِم"
+}
+],
+"43:34": [
+{
+"w": 8,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرَةُ",
+"warsh": "وَٱلَا۟خِرَةُ"
+}
+],
+"43:37": [
+{
+"w": 9,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَبِئْسَ",
+"warsh": "فَبِيسَ"
+}
+],
+"43:66": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِيَهُم",
+"warsh": "تَاتِيَهُم"
+}
+],
+"43:73": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُونَ",
+"warsh": "تَاكُلُونَۖ"
+}
+],
+"43:87": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْفَكُونَ",
+"warsh": "يُوفَكُونَۖ"
+}
+],
+"43:88": [
+{
+"w": 6,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"44:9": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِى",
+"warsh": "تَاتِى"
+}
+],
+"44:11": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنُونَ",
+"warsh": "مُومِنُونَۖ"
+}
+],
+"44:20": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمِنُوا۟",
+"warsh": "تُومِنُوا۟"
+}
+],
+"44:32": [
+{
+"w": 2,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"44:34": [
+{
+"w": 0,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْتُوا۟",
+"warsh": "فَاتُوا۟"
+}
+],
+"45:2": [
+{
+"w": 5,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِّلْمُؤْمِنِينَ",
+"warsh": "لِّلْمُومِنِينَۖ"
+}
+],
+"45:5": [
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"45:24": [
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱئْتُوا۟",
+"warsh": "ٱيتُوا۟"
+}
+],
+"46:3": [
+{
+"w": 17,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱئْتُونِى",
+"warsh": "ٱيتُونِى"
+}
+],
+"46:21": [
+{
+"w": 2,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِتَأْفِكَنَا",
+"warsh": "لِتَافِكَنَا"
+},
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَأْتِنَا",
+"warsh": "فَاتِنَا"
+}
+],
+"46:26": [
+{
+"w": 7,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"47:13": [
+{
+"w": 15,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيَأْكُلُونَ",
+"warsh": "وَيَاكُلُونَ"
+},
+{
+"w": 17,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُ",
+"warsh": "تَاكُلُ"
+}
+],
+"47:19": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِيَهُم",
+"warsh": "تَاتِيَهُم"
+}
+],
+"47:20": [
+{
+"w": 8,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَلِلْمُؤْمِنِينَ",
+"warsh": "وَلِلْمُومِنِينَ"
+},
+{
+"w": 9,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْمِنَـٰتِ",
+"warsh": "وَٱلْمُومِنَٰتِۖ"
+}
+],
+"47:37": [
+{
+"w": 6,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمِنُوا۟",
+"warsh": "تُومِنُوا۟"
+},
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتِكُمْ",
+"warsh": "يُوتِكُمُۥٓ"
+}
+],
+"48:4": [
+{
+"w": 6,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"48:5": [
+{
+"w": 1,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+},
+{
+"w": 2,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْمِنَـٰتِ",
+"warsh": "وَٱلْمُومِنَٰتِ"
+}
+],
+"48:9": [
+{
+"w": 0,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِّتُؤْمِنُوا۟",
+"warsh": "لِّتُومِنُوا۟"
+}
+],
+"48:12": [
+{
+"w": 6,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْمِنُونَ",
+"warsh": "وَٱلْمُومِنُونَ"
+}
+],
+"48:13": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنۢ",
+"warsh": "يُومِنۢ"
+}
+],
+"48:15": [
+{
+"w": 6,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِتَأْخُذُوهَا",
+"warsh": "لِتَاخُذُوهَا"
+}
+],
+"48:16": [
+{
+"w": 15,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتِكُمُ",
+"warsh": "يُوتِكُمُ"
+}
+],
+"48:18": [
+{
+"w": 4,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"48:19": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْخُذُونَهَا",
+"warsh": "يَاخُذُونَهَاۖ"
+}
+],
+"48:20": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْخُذُونَهَا",
+"warsh": "تَاخُذُونَهَا"
+},
+{
+"w": 14,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِّلْمُؤْمِنِينَ",
+"warsh": "لِّلْمُومِنِينَ"
+}
+],
+"48:25": [
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنُونَ",
+"warsh": "مُّومِنُونَ"
+},
+{
+"w": 16,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنَـٰتٌۭ",
+"warsh": "مُّومِنَٰتٌ"
+}
+],
+"48:26": [
+{
+"w": 15,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"49:9": [
+{
+"w": 3,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"49:10": [
+{
+"w": 1,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَ"
+}
+],
+"49:11": [
+{
+"w": 28,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِئْسَ",
+"warsh": "بِيسَ"
+}
+],
+"49:12": [
+{
+"w": 20,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْكُلَ",
+"warsh": "يَّاكُلَ"
+}
+],
+"49:14": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمِنُوا۟",
+"warsh": "تُومِنُوا۟"
+}
+],
+"49:15": [
+{
+"w": 1,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَ"
+}
+],
+"51:9": [
+{
+"w": 0,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْفَكُ",
+"warsh": "يُوفَكُ"
+}
+],
+"51:27": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْكُلُونَ",
+"warsh": "تَاكُلُونَۖ"
+}
+],
+"51:35": [
+{
+"w": 5,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+}
+],
+"51:55": [
+{
+"w": 4,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"52:21": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْثِيمٌۭ",
+"warsh": "تَاثِيمٌۖ"
+}
+],
+"52:30": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْمُرُهُمْ",
+"warsh": "تَامُرُهُمُۥٓ"
+}
+],
+"52:31": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"52:32": [
+{
+"w": 0,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَلْيَأْتُوا۟",
+"warsh": "فَلْيَاتُوا۟"
+}
+],
+"52:36": [
+{
+"w": 5,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَلْيَأْتِ",
+"warsh": "فَلْيَاتِ"
+}
+],
+"53:25": [
+{
+"w": 1,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةُ",
+"warsh": "ٱلَا۟خِرَةُ"
+}
+],
+"53:26": [
+{
+"w": 13,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْذَنَ",
+"warsh": "يَّاذَنَ"
+}
+],
+"53:27": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 4,
+"kind": "naql_badal",
+"hafs": "بِٱلْـَٔاخِرَةِ",
+"warsh": "بِٱلَا۟خِرَةِ"
+}
+],
+"53:52": [
+{
+"w": 0,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْتَفِكَةَ",
+"warsh": "وَٱلْمُوتَفِكَةَ"
+}
+],
+"53:56": [
+{
+"w": 1,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔازِفَةُ",
+"warsh": "ٱلَا۟زِفَةُۖ"
+}
+],
+"55:40": [
+{
+"w": 3,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَيُؤْخَذُ",
+"warsh": "فَيُوخَذُ"
+}
+],
+"56:16": [
+{
+"w": 2,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِينَ",
+"warsh": "ٱلَا۟خِرِينَ"
+}
+],
+"56:27": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْثِيمًا",
+"warsh": "تَاثِيمًاۖ"
+}
+],
+"56:42": [
+{
+"w": 2,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِينَ",
+"warsh": "ٱلَا۟خِرِينَۖ"
+}
+],
+"56:52": [
+{
+"w": 3,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرِينَ",
+"warsh": "وَٱلَا۟خِرِينَ"
+}
+],
+"57:3": [
+{
+"w": 2,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرُ",
+"warsh": "وَٱلَا۟خِرُ"
+}
+],
+"57:8": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمِنُونَ",
+"warsh": "تُومِنُونَ"
+},
+{
+"w": 7,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِتُؤْمِنُوا۟",
+"warsh": "لِتُومِنُوا۟"
+},
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنِينَ",
+"warsh": "مُّومِنِينَۖ"
+}
+],
+"57:12": [
+{
+"w": 2,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+},
+{
+"w": 3,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْمِنَـٰتِ",
+"warsh": "وَٱلْمُومِنَٰتِ"
+}
+],
+"57:14": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْخَذُ",
+"warsh": "يُوخَذُ"
+},
+{
+"w": 13,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَبِئْسَ",
+"warsh": "وَبِيسَ"
+}
+],
+"57:15": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْنِ",
+"warsh": "يَانِ"
+}
+],
+"57:16": [
+{
+"w": 10,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَـٰتِ",
+"warsh": "ٱلَا۟يَٰتِ"
+}
+],
+"57:19": [
+{
+"w": 26,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"57:20": [
+{
+"w": 18,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتِيهِ",
+"warsh": "يُوتِيهِ"
+}
+],
+"57:22": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْسَوْا۟",
+"warsh": "تَاسَوْا۟"
+}
+],
+"57:23": [
+{
+"w": 2,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيَأْمُرُونَ",
+"warsh": "وَيَامُرُونَ"
+}
+],
+"57:27": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتِكُمْ",
+"warsh": "يُوتِكُمْ"
+}
+],
+"57:28": [
+{
+"w": 0,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "لِّئَلَّا",
+"warsh": "لِّيَ۬لَّا"
+},
+{
+"w": 15,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتِيهِ",
+"warsh": "يُوتِيهِ"
+}
+],
+"58:4": [
+{
+"w": 17,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "لِتُؤْمِنُوا۟",
+"warsh": "لِتُومِنُوا۟"
+}
+],
+"58:8": [
+{
+"w": 36,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَبِئْسَ",
+"warsh": "فَبِيسَ"
+}
+],
+"58:10": [
+{
+"w": 16,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَۖ"
+}
+],
+"58:21": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+},
+{
+"w": 6,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِ"
+}
+],
+"59:2": [
+{
+"w": 36,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"59:3": [
+{
+"w": 11,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"59:9": [
+{
+"w": 17,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيُؤْثِرُونَ",
+"warsh": "وَيُوثِرُونَ"
+}
+],
+"59:23": [
+{
+"w": 10,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُ",
+"warsh": "ٱلْمُومِنُ"
+}
+],
+"60:1": [
+{
+"w": 21,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمِنُوا۟",
+"warsh": "تُومِنُوا۟"
+}
+],
+"60:4": [
+{
+"w": 29,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمِنُوا۟",
+"warsh": "تُومِنُوا۟"
+}
+],
+"60:6": [
+{
+"w": 11,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَ",
+"warsh": "ٱلَا۟خِرَۖ"
+}
+],
+"60:10": [
+{
+"w": 5,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنَـٰتُ",
+"warsh": "ٱلْمُومِنَٰتُ"
+},
+{
+"w": 13,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنَـٰتٍۢ",
+"warsh": "مُومِنَٰتٍ"
+}
+],
+"60:11": [
+{
+"w": 20,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنُونَ",
+"warsh": "مُومِنُونَۖ"
+}
+],
+"60:12": [
+{
+"w": 4,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنَـٰتُ",
+"warsh": "ٱلْمُومِنَٰتُ"
+},
+{
+"w": 20,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِينَ",
+"warsh": "يَاتِينَ"
+}
+],
+"60:13": [
+{
+"w": 12,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"61:5": [
+{
+"w": 6,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْذُونَنِى",
+"warsh": "تُوذُونَنِى"
+}
+],
+"61:6": [
+{
+"w": 19,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِى",
+"warsh": "يَاتِى"
+}
+],
+"61:11": [
+{
+"w": 0,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمِنُونَ",
+"warsh": "تُومِنُونَ"
+}
+],
+"61:13": [
+{
+"w": 8,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"62:4": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتِيهِ",
+"warsh": "يُوتِيهِ"
+}
+],
+"62:5": [
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِئْسَ",
+"warsh": "بِيسَ"
+}
+],
+"63:4": [
+{
+"w": 21,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْفَكُونَ",
+"warsh": "يُوفَكُونَۖ"
+}
+],
+"63:8": [
+{
+"w": 12,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَلِلْمُؤْمِنِينَ",
+"warsh": "وَلِلْمُومِنِينَۖ"
+}
+],
+"63:10": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِىَ",
+"warsh": "يَّاتِيَ"
+}
+],
+"63:11": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "يُؤَخِّرَ",
+"warsh": "يُّوَ۬خِّرَ"
+}
+],
+"64:2": [
+{
+"w": 6,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنٌۭ",
+"warsh": "مُّومِنٌۖ"
+}
+],
+"64:5": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِكُمْ",
+"warsh": "يَاتِكُمْ"
+}
+],
+"64:6": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَّأْتِيهِمْ",
+"warsh": "تَّاتِيهِمْ"
+}
+],
+"64:9": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنۢ",
+"warsh": "يُّومِنۢ"
+}
+],
+"64:10": [
+{
+"w": 9,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَبِئْسَ",
+"warsh": "وَبِيسَ"
+}
+],
+"64:11": [
+{
+"w": 8,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنۢ",
+"warsh": "يُّومِنۢ"
+}
+],
+"64:13": [
+{
+"w": 8,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنُونَ",
+"warsh": "ٱلْمُومِنُونَۖ"
+}
+],
+"65:1": [
+{
+"w": 20,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِينَ",
+"warsh": "يَّاتِينَ"
+}
+],
+"65:2": [
+{
+"w": 20,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُ",
+"warsh": "يُومِنُ"
+},
+{
+"w": 23,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِ",
+"warsh": "ٱلَا۟خِرِۖ"
+}
+],
+"65:6": [
+{
+"w": 24,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَأْتَمِرُوا۟",
+"warsh": "وَاتَمِرُوا۟"
+}
+],
+"65:11": [
+{
+"w": 16,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنۢ",
+"warsh": "يُّومِنۢ"
+}
+],
+"66:4": [
+{
+"w": 16,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَۖ"
+}
+],
+"66:5": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْمِنَـٰتٍۢ",
+"warsh": "مُّومِنَٰتٍ"
+}
+],
+"66:6": [
+{
+"w": 21,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمَرُونَ",
+"warsh": "يُومَرُونَۖ"
+}
+],
+"66:9": [
+{
+"w": 9,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَبِئْسَ",
+"warsh": "وَبِيسَ"
+}
+],
+"67:6": [
+{
+"w": 5,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَبِئْسَ",
+"warsh": "وَبِيسَ"
+}
+],
+"67:8": [
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِكُمْ",
+"warsh": "يَاتِكُمْ"
+}
+],
+"67:31": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيكُم",
+"warsh": "يَّاتِيكُم"
+}
+],
+"68:33": [
+{
+"w": 3,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"68:41": [
+{
+"w": 3,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَلْيَأْتُوا۟",
+"warsh": "فَلْيَاتُوا۟"
+}
+],
+"69:8": [
+{
+"w": 4,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْتَفِكَـٰتُ",
+"warsh": "وَٱلْمُوتَفِكَٰتُ"
+}
+],
+"69:33": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُ",
+"warsh": "يُومِنُ"
+}
+],
+"69:37": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْكُلُهُۥٓ",
+"warsh": "يَاكُلُهُۥٓ"
+}
+],
+"69:41": [
+{
+"w": 6,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْمِنُونَ",
+"warsh": "تُومِنُونَ"
+}
+],
+"70:28": [
+{
+"w": 4,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مَأْمُونٍۢ",
+"warsh": "مَامُونٍۖ"
+}
+],
+"71:1": [
+{
+"w": 11,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يَأْتِيَهُمْ",
+"warsh": "يَّاتِيَهُمْ"
+}
+],
+"71:4": [
+{
+"w": 4,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "وَيُؤَخِّرْكُمْ",
+"warsh": "وَيُوَ۬خِّرْكُمُۥٓ"
+},
+{
+"w": 14,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "a",
+"tashil_dot": true,
+"hafs": "يُؤَخَّرُ",
+"warsh": "يُوَ۬خَّرُ"
+}
+],
+"71:30": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُؤْمِنًۭا",
+"warsh": "مُومِنًا"
+},
+{
+"w": 8,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَلِلْمُؤْمِنِينَ",
+"warsh": "وَلِلْمُومِنِينَ"
+},
+{
+"w": 9,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْمِنَـٰتِ",
+"warsh": "وَٱلْمُومِنَٰتِۖ"
+}
+],
+"72:9": [
+{
+"w": 8,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔانَ",
+"warsh": "ٱلَا۟نَ"
+}
+],
+"72:13": [
+{
+"w": 7,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنۢ",
+"warsh": "يُّومِنۢ"
+}
+],
+"74:24": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْثَرُ",
+"warsh": "يُوثَرُ"
+}
+],
+"74:31": [
+{
+"w": 26,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْمِنُونَ",
+"warsh": "وَٱلْمُومِنُونَ"
+}
+],
+"74:51": [
+{
+"w": 6,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتَىٰ",
+"warsh": "يُّوتَىٰ"
+}
+],
+"74:52": [
+{
+"w": 4,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةَ",
+"warsh": "ٱلَا۟خِرَةَۖ"
+}
+],
+"75:20": [
+{
+"w": 1,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةَ",
+"warsh": "ٱلَا۟خِرَةَۖ"
+}
+],
+"77:17": [
+{
+"w": 2,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرِينَ",
+"warsh": "ٱلَا۟خِرِينَۖ"
+}
+],
+"77:36": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْذَنُ",
+"warsh": "يُوذَنُ"
+}
+],
+"77:50": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَۖ"
+}
+],
+"78:18": [
+{
+"w": 4,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "فَتَأْتُونَ",
+"warsh": "فَتَاتُونَ"
+}
+],
+"79:20": [
+{
+"w": 1,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔايَةَ",
+"warsh": "ٱلَا۟يَةَ"
+}
+],
+"79:25": [
+{
+"w": 3,
+"kind": "naql_badal",
+"hafs": "ٱلْـَٔاخِرَةِ",
+"warsh": "ٱلَا۟خِرَةِ"
+}
+],
+"84:20": [
+{
+"w": 3,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُونَ",
+"warsh": "يُومِنُونَ"
+}
+],
+"85:7": [
+{
+"w": 4,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "بِٱلْمُؤْمِنِينَ",
+"warsh": "بِٱلْمُومِنِينَ"
+}
+],
+"85:8": [
+{
+"w": 5,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْمِنُوا۟",
+"warsh": "يُّومِنُوا۟"
+}
+],
+"85:10": [
+{
+"w": 3,
+"pos": 3,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "ٱلْمُؤْمِنِينَ",
+"warsh": "ٱلْمُومِنِينَ"
+},
+{
+"w": 4,
+"pos": 4,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَٱلْمُؤْمِنَـٰتِ",
+"warsh": "وَٱلْمُومِنَٰتِ"
+}
+],
+"87:16": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تُؤْثِرُونَ",
+"warsh": "تُوثِرُونَ"
+}
+],
+"87:17": [
+{
+"w": 0,
+"kind": "naql_badal",
+"hafs": "وَٱلْـَٔاخِرَةُ",
+"warsh": "وَٱلَا۟خِرَةُ"
+}
+],
+"89:21": [
+{
+"w": 0,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَتَأْكُلُونَ",
+"warsh": "وَتَاكُلُونَ"
+}
+],
+"90:20": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْصَدَةٌۢ",
+"warsh": "مُّوصَدَةٌۖ"
+}
+],
+"92:18": [
+{
+"w": 1,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "يُؤْتِى",
+"warsh": "يُوتِى"
+}
+],
+"98:1": [
+{
+"w": 10,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "تَأْتِيَهُمُ",
+"warsh": "تَاتِيَهُمُ"
+}
+],
+"98:5": [
+{
+"w": 11,
+"pos": 2,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "وَيُؤْتُوا۟",
+"warsh": "وَيُوتُوا۟"
+}
+],
+"104:8": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مُّؤْصَدَةٌۭ",
+"warsh": "مُّوصَدَةٌ"
+}
+],
+"105:5": [
+{
+"w": 2,
+"pos": 1,
+"kind": "ibdal",
+"hamza_vowel": "sukun",
+"tashil_dot": false,
+"hafs": "مَّأْكُولٍۭ",
+"warsh": "مَّاكُولٍۖ"
+}
+]
+}
+}
