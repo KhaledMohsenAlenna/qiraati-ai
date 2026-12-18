@@ -122,19 +122,34 @@ def rules_for_upstream(type_name: str) -> tuple[Rule, ...]:
 PHONEME_IDENTITY_RULES = frozenset(r for r, i in CATALOG.items() if i.phoneme_identity)
 
 
+def _reading(rule):
+    """The registered ReadingRule for a non-core rule (or its string), else None. Core Rules never get here."""
+    from .reading_rules import ReadingRule, _TABLE
+    return rule if isinstance(rule, ReadingRule) else _TABLE.get(str(rule))
+
+
 def info(rule) -> RuleInfo:
-    return CATALOG[Rule(rule)]
+    """A core rule's RuleInfo; a registered ReadingRule answers for itself (same fields). Unknown raises."""
+    try:
+        return CATALOG[Rule(rule)]
+    except ValueError:
+        r = _reading(rule)
+        if r is None:
+            raise
+        return r
 
 
 def name_ar(rule) -> str:
     try:
         return CATALOG[Rule(rule)].name_ar
     except (ValueError, KeyError):
-        return str(rule)
+        r = _reading(rule)
+        return r.name_ar if r is not None else str(rule)
 
 
 def tier_ceiling(rule) -> str:
     try:
         return CATALOG[Rule(rule)].tier_ceiling
     except (ValueError, KeyError):
-        return PROVISIONAL
+        r = _reading(rule)
+        return r.tier_ceiling if r is not None else PROVISIONAL

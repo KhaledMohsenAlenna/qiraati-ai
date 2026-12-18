@@ -114,17 +114,35 @@ def _phonetize(ref_text: str, tokens: Tokens, v: PauseVariant, moshaf) -> Phonet
 
 
 def build_reference(sura: int, aya: int, uthmani: str | None = None, riwayah: str = "hafs",
-                    pause_after: tuple[int, ...] = (), phonetize: bool | None = None, moshaf=None) -> Reference:
+                    pause_after: tuple[int, ...] = (), phonetize: bool | None = None, moshaf=None,
+                    phonetizer=None) -> Reference:
     """Build the reference for an ayah read in chunks that end after each word in `pause_after`.
-    phonetize=None: use quran_transcript when it is installed; True: require it; False: Uthmani layer only.
-    Non-Hafs phonetic references require an explicit riwayah-specific `moshaf`."""
+    phonetize=None: phonetize when the phonetizer is available; True: require it; False: Uthmani layer only.
+    Hafs with phonetizer=None: quran_transcript with `moshaf` or the default Hafs moshaf (unchanged).
+    Any other riwayah phonetizes only with its own `phonetizer` (text.phonetizer.Phonetizer) or an explicit
+    riwayah-specific `moshaf`. NOTE: with uthmani=None the text loaded is the Hafs text whatever the riwayah (as
+    before); reading plugins must pass their own text, which the reading layer enforces (not this function, so the
+    existing fail-closed tests keep their meaning)."""
+    is_hafs = str(riwayah).lower() == "hafs"
+    if phonetizer is not None:
+        if str(phonetizer.riwayah).lower() != str(riwayah).lower():
+            raise ValueError(f"phonetizer is for {phonetizer.riwayah!r}, the reference is {riwayah!r}")
+        if moshaf is not None:
+            raise ValueError("pass a phonetizer or a moshaf, not both")
     text = uthmani if uthmani is not None else load_uthmani(sura, aya)
     tokens = tokenize(text)
     variants = pause_variants(tokens.words, pause_after)
     layers: tuple[PhoneticLayer, ...] = ()
-    if phonetize is not False:
-        if str(riwayah).lower() != "hafs" and moshaf is None:
-            raise ValueError(f"{riwayah} phonetic references require an explicit riwayah-specific moshaf")
+    if phonetize is not False and phonetizer is not None:
+        try:
+            layers = tuple(phonetizer.phonetize(text, tokens, v) for v in variants)
+        except ImportError:
+            if phonetize:
+                raise
+    elif phonetize is not False:
+        if not is_hafs and moshaf is None:
+            raise ValueError(f"{riwayah} phonetic references require an explicit riwayah-specific moshaf "
+                             "or phonetizer")
         try:
             m = moshaf or default_moshaf()
             layers = tuple(_phonetize(text, tokens, v, m) for v in variants)

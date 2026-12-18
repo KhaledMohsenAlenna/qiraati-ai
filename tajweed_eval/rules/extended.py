@@ -278,7 +278,15 @@ def tag_extended(ref: Reference, first_word: int = 0, last_word: int | None = No
     if ref.riwayah != profile.riwayah:
         raise ValueError(f"reference riwayah {ref.riwayah!r} does not match profile {profile.name!r}")
     if ref.riwayah != "hafs":
-        raise NotImplementedError(f"rule tagging for riwayah {ref.riwayah!r} is not implemented")
+        from .dispatch import get_tagger
+        entry = get_tagger(ref.riwayah)
+        return [] if entry.extended is None else entry.extended(ref, first_word, last_word, stop, profile)
+    return _tag_extended_core(ref, first_word, last_word, stop, profile)
+
+
+def _tag_extended_core(ref: Reference, first_word: int, last_word: int | None, stop: bool,
+                       profile: Profile) -> list[Slot]:
+    """The extended tagging body, without the riwayah guard (rules.dispatch.tag_extended_core for plugins)."""
     last = len(ref.words) - 1 if last_word is None else last_word
     ctx = ChunkContext(ref, first_word, last, stop)
     e = _Ext(ref, ctx, profile)

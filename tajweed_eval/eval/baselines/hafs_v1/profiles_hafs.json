@@ -1,0 +1,258 @@
+{
+ "hafs_shatibiyya": {
+  "name": "hafs_shatibiyya",
+  "riwayah": "hafs",
+  "constraints": [
+   "leen_not_longer_than_aared",
+   "same_length_per_rule_per_sitting"
+  ],
+  "allowed": {
+   "madd_aared": [
+    2,
+    4,
+    6
+   ],
+   "madd_badal": [
+    2
+   ],
+   "madd_harfi_tabii": [
+    2
+   ],
+   "madd_iwad": [
+    2
+   ],
+   "madd_lazim_harfi_mukhaffaf": [
+    6
+   ],
+   "madd_lazim_harfi_muthaqqal": [
+    6
+   ],
+   "madd_lazim_kalimi_mukhaffaf": [
+    6
+   ],
+   "madd_lazim_kalimi_muthaqqal": [
+    6
+   ],
+   "madd_leen": [
+    2,
+    4,
+    6
+   ],
+   "madd_leen_harfi": [
+    4,
+    6
+   ],
+   "madd_monfasel": [
+    4,
+    5
+   ],
+   "madd_muttasil": [
+    4,
+    5
+   ],
+   "madd_muttasil@pause": [
+    4,
+    5,
+    6
+   ],
+   "madd_silah_kubra": [
+    4,
+    5
+   ],
+   "madd_silah_sughra": [
+    2
+   ],
+   "madd_tabii": [
+    2
+   ]
+  },
+  "expected": {
+   "madd_aared": 4,
+   "madd_badal": 2,
+   "madd_harfi_tabii": 2,
+   "madd_iwad": 2,
+   "madd_lazim_harfi_mukhaffaf": 6,
+   "madd_lazim_harfi_muthaqqal": 6,
+   "madd_lazim_kalimi_mukhaffaf": 6,
+   "madd_lazim_kalimi_muthaqqal": 6,
+   "madd_leen": 4,
+   "madd_leen_harfi": 6,
+   "madd_monfasel": 4,
+   "madd_muttasil": 4,
+   "madd_muttasil@pause": 4,
+   "madd_silah_kubra": 4,
+   "madd_silah_sughra": 2,
+   "madd_tabii": 2
+  }
+ },
+ "hafs_tayyiba": {
+  "name": "hafs_tayyiba",
+  "riwayah": "hafs",
+  "constraints": [
+   "leen_not_longer_than_aared",
+   "same_length_per_rule_per_sitting"
+  ],
+  "allowed": {
+   "madd_aared": [
+    2,
+    4,
+    6
+   ],
+   "madd_badal": [
+    2
+   ],
+   "madd_harfi_tabii": [
+    2
+   ],
+   "madd_iwad": [
+    2
+   ],
+   "madd_lazim_harfi_mukhaffaf": [
+    6
+   ],
+   "madd_lazim_harfi_muthaqqal": [
+    6
+   ],
+   "madd_lazim_kalimi_mukhaffaf": [
+    6
+   ],
+   "madd_lazim_kalimi_muthaqqal": [
+    6
+   ],
+   "madd_leen": [
+    2,
+    4,
+    6
+   ],
+   "madd_leen_harfi": [
+    4,
+    6
+   ],
+   "madd_monfasel": [
+    2,
+    4,
+    5
+   ],
+   "madd_muttasil": [
+    4,
+    5
+   ],
+   "madd_muttasil@pause": [
+    4,
+    5,
+    6
+   ],
+   "madd_silah_kubra": [
+    2,
+    4,
+    5
+   ],
+   "madd_silah_sughra": [
+    2
+   ],
+   "madd_tabii": [
+    2
+   ]
+  },
+  "expected": {
+   "madd_aared": 4,
+   "madd_badal": 2,
+   "madd_harfi_tabii": 2,
+   "madd_iwad": 2,
+   "madd_lazim_harfi_mukhaffaf": 6,
+   "madd_lazim_harfi_muthaqqal": 6,
+   "madd_lazim_kalimi_mukhaffaf": 6,
+   "madd_lazim_kalimi_muthaqqal": 6,
+   "madd_leen": 4,
+   "madd_leen_harfi": 6,
+   "madd_monfasel": 4,
+   "madd_muttasil": 4,
+   "madd_muttasil@pause": 4,
+   "madd_silah_kubra": 4,
+   "madd_silah_sughra": 2,
+   "madd_tabii": 2
+  }
+ },
+ "hafs_tayyiba_qasr": {
+  "name": "hafs_tayyiba_qasr",
+  "riwayah": "hafs",
+  "constraints": [
+   "leen_not_longer_than_aared",
+   "same_length_per_rule_per_sitting"
+  ],
+  "allowed": {
+   "madd_aared": [
+    2,
+    4,
+    6
+   ],
+   "madd_badal": [
+    2
+   ],
+   "madd_harfi_tabii": [
+    2
+   ],
+   "madd_iwad": [
+    2
+   ],
+   "madd_lazim_harfi_mukhaffaf": [
+    6
+   ],
+   "madd_lazim_harfi_muthaqqal": [
+    6
+   ],
+   "madd_lazim_kalimi_mukhaffaf": [
+    6
+   ],
+   "madd_lazim_kalimi_muthaqqal": [
+    6
+   ],
+   "madd_leen": [
+    2,
+    4,
+    6
+   ],
+   "madd_leen_harfi": [
+    4,
+    6
+   ],
+   "madd_monfasel": [
+    2
+   ],
+   "madd_muttasil": [
+    4
+   ],
+   "madd_muttasil@pause": [
+    4,
+    6
+   ],
+   "madd_silah_kubra": [
+    2
+   ],
+   "madd_silah_sughra": [
+    2
+   ],
+   "madd_tabii": [
+    2
+   ]
+  },
+  "expected": {
+   "madd_aared": 4,
+   "madd_badal": 2,
+   "madd_harfi_tabii": 2,
+   "madd_iwad": 2,
+   "madd_lazim_harfi_mukhaffaf": 6,
+   "madd_lazim_harfi_muthaqqal": 6,
+   "madd_lazim_kalimi_mukhaffaf": 6,
+   "madd_lazim_kalimi_muthaqqal": 6,
+   "madd_leen": 4,
+   "madd_leen_harfi": 6,
+   "madd_monfasel": 2,
+   "madd_muttasil": 4,
+   "madd_muttasil@pause": 4,
+   "madd_silah_kubra": 2,
+   "madd_silah_sughra": 2,
+   "madd_tabii": 2
+  }
+ }
+}

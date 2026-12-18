@@ -3,6 +3,10 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from enum import Enum
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:                                  # annotation only: reading_rules imports this module
+    from .reading_rules import ReadingRule
 
 
 class Measure(str, Enum):
@@ -91,7 +95,7 @@ class Slot:
     """One place where a rule applies. `units` is the [start, end) range of Uthmani units it covers;
     `allowed` lists every valid value for this riwayah and profile, `expected` the reader's chosen one."""
     id: str
-    rule: Rule
+    rule: Rule | ReadingRule                       # ReadingRule: a non-Hafs reading's own rule (rules.reading_rules)
     measure: Measure
     sura: int
     aya: int

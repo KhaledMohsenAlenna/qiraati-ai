@@ -15,7 +15,8 @@ import sys
 from pathlib import Path
 
 from . import PRODUCT, PRODUCT_AR, __version__
-from .calibration import HAFS_JUDGE, WARSH_JUDGE, WARSH_PROFILE, calibrate_warsh, calibrate_warsh_from_stage2
+from .calibration import (HAFS_JUDGE, WARSH_JUDGE, WARSH_PROFILE, calibrate_warsh, calibrate_warsh_from_stage2,
+                          judge_artifact)
 from tajweed_eval.rules import PROFILES
 
 
@@ -43,7 +44,7 @@ def _parser() -> argparse.ArgumentParser:
 def _riwayahs() -> int:
     print(f"{PRODUCT} ({PRODUCT_AR}) {__version__}")
     for name, profile in PROFILES.items():
-        artifact = WARSH_JUDGE if profile.name == WARSH_PROFILE else HAFS_JUDGE
+        artifact = judge_artifact(profile)
         print(f"  {name:<18} riwayah={profile.riwayah:<5} judge={artifact}")
     return 0
 

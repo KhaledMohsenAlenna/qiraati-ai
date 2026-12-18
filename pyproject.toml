@@ -21,3 +21,8 @@ include = ["tajweed_eval*", "qiraati*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tajweed_eval/eval"]
+# tiers (tajweed_eval/eval/conftest.py): local default runs fast only; `--tier slow|all` or QIRAATI_TEST_TIER
+markers = [
+    "slow: long-running (whole-Quran sweeps, cross-validated calibration, end-to-end runs); tiers slow and all",
+    "colab: needs a GPU, the acoustic model or downloaded datasets; tier all (the Colab default)",
+]

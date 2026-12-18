@@ -1,0 +1,74 @@
+{
+ "baseline": "hafs_v1",
+ "frozen_at_utc": "2026-12-18T00:10:25Z",
+ "git_commit": "51ec0ba0d6be77a7899cfb53cbeeb8ef435c440a",
+ "git_dirty_paths": [],
+ "tajweed_eval_version": "1.0.0",
+ "python": "3.14.6",
+ "hash": "sha256 of the file bytes with CRLF folded to LF (tajweed_eval.eval.freeze.sha256_lf)",
+ "recitation_profile": "hafs_shatibiyya",
+ "files": {
+  "notebooks/stage3_out/judge.json": "bf93681626322d2cf60da82fe56d1f25419b24752d45ba92017d80a91b5647d8",
+  "notebooks/stage3_out/stage3_report.csv": "4862bb67c5e07ce7eebec3f53582b8a2a02890df08842f8798ee513ec089f0ff",
+  "notebooks/stage3_out/stage3_thresholds.csv": "3af48121f5487804b334a323d62d9cee96ba1f880cbbfbd55514f0deed2480a7",
+  "notebooks/stage3_out/stage3_summary.txt": "37f71d27464ac0b87f2af764c05061184952a96ec10036a0b535aa1886647ee0",
+  "tajweed_eval/eval/golden/api_v1_demo.json": "de09cd6a6e400a2eca2152962690473876dee92bae0828481593c0d2e15f8469"
+ },
+ "headline_metrics": {
+  "all": {
+   "speakers": 159,
+   "n_ok": 1121,
+   "n_err": 310,
+   "FR": 0.006244,
+   "FA": 0.074194,
+   "caught": 0.587097,
+   "coverage": 0.766616,
+   "uncertain": 0.196752,
+   "not_judged": 0.074773,
+   "suppressed": 0.033892,
+   "AUC": 0.9703,
+   "AUC_lo": 0.960392,
+   "AUC_hi": 0.979478,
+   "macro_F1_decided": 0.952874,
+   "forced_F1": 0.957383
+  },
+  "adult": {
+   "speakers": 150,
+   "n_ok": 1060,
+   "n_err": 290,
+   "FR": 0.006604,
+   "FA": 0.07931,
+   "caught": 0.627586,
+   "coverage": 0.809752,
+   "uncertain": 0.152278,
+   "not_judged": 0.073333,
+   "suppressed": 0.035185,
+   "AUC": 0.973541,
+   "AUC_lo": 0.964428,
+   "AUC_hi": 0.983928,
+   "macro_F1_decided": 0.952851,
+   "forced_F1": 0.959237
+  },
+  "child": {
+   "speakers": 9,
+   "n_ok": 61,
+   "n_err": 20,
+   "FR": 0.0,
+   "FA": 0.0,
+   "caught": 0.0,
+   "coverage": 0.027397,
+   "uncertain": 0.958904,
+   "not_judged": 0.098765,
+   "suppressed": 0.012346,
+   "AUC": 0.902836,
+   "AUC_lo": 0.733085,
+   "AUC_hi": 0.969278,
+   "macro_F1_decided": 1.0,
+   "forced_F1": 0.924372
+  }
+ },
+ "snapshots": {
+  "profiles": "profiles_hafs.json",
+  "slots": "slots_golden_ayat.json"
+ }
+}

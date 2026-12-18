@@ -17,14 +17,41 @@ import pandas as pd
 from tajweed_eval.judge import JudgeConfig
 from tajweed_eval.runner.stage3 import QDAT_CONFIG, load_stage2, run_stage3
 
+from . import registry
+
 WARSH_PROFILE = "warsh_azraq"
-HAFS_JUDGE = "judge.json"
-WARSH_JUDGE = "judge_warsh_v1.json"
+HAFS_JUDGE = registry.HAFS_JUDGE
+WARSH_JUDGE = registry.judge_artifact(WARSH_PROFILE)
 
 
-def judge_artifact(profile: str) -> str:
-    """The judge filename for a profile name; Warsh has its own artifact."""
-    return WARSH_JUDGE if profile == WARSH_PROFILE else HAFS_JUDGE
+class JudgeTargetError(ValueError):
+    """A judge artifact would be written or read under the wrong reading's name."""
+
+
+def canonical_profile(profile) -> str:
+    """The canonical profile name for a name, an alias ('hafs_shatibiyyah', 'Hafs-Tayyibah') or a Profile, from the
+    qiraati registry. Unknown names raise instead of falling back to Hafs."""
+    return registry.canonical_name(profile)
+
+
+def judge_artifact(profile) -> str:
+    """The judge filename for a profile (any alias), from the registry. A reading without one (planned) raises
+    rather than silently getting the Hafs judge."""
+    try:
+        return registry.judge_artifact(profile)
+    except LookupError as e:
+        if isinstance(e, KeyError):
+            raise
+        raise JudgeTargetError(str(e)) from None
+
+
+def check_judge_target(profile, judge_name: str) -> None:
+    """Refuse a judge filename that does not belong to the profile's riwayah: above all, a non-Hafs judge written
+    as judge.json, where it would replace (or be served as) the Hafs judge."""
+    want = judge_artifact(profile)
+    if judge_name != want:
+        raise JudgeTargetError(f"profile {canonical_profile(profile)!r} must write {want!r}, not {judge_name!r}"
+                               + (" (judge.json is reserved for Hafs)" if judge_name == HAFS_JUDGE else ""))
 
 
 def calibrate_warsh(long: pd.DataFrame, clips: pd.DataFrame, meta: pd.DataFrame,
@@ -38,7 +65,10 @@ def calibrate_warsh(long: pd.DataFrame, clips: pd.DataFrame, meta: pd.DataFrame,
     reading; this function only guarantees that the profile, metadata, and artifact path are
     Warsh-specific.
     """
+    check_judge_target(WARSH_PROFILE, WARSH_JUDGE)
     out = Path(out_dir)
+    if (out / HAFS_JUDGE).exists():
+        raise JudgeTargetError(f"{out} holds a Hafs {HAFS_JUDGE}; write the Warsh judge to its own directory")
     result = run_stage3(
         long, clips, meta, out_dir=out, config=config or QDAT_CONFIG, k=k, seeds=seeds,
         progress=progress, tradeoff_alphas=tradeoff_alphas, recitation_profile=WARSH_PROFILE,
@@ -55,5 +85,5 @@ def calibrate_warsh_from_stage2(stage2_dir: str | Path, out_dir: str | Path = "s
     return calibrate_warsh(*load_stage2(stage2_dir), out_dir=out_dir, **kwargs)
 
 
-__all__ = ["HAFS_JUDGE", "WARSH_JUDGE", "WARSH_PROFILE", "calibrate_warsh",
-           "calibrate_warsh_from_stage2", "judge_artifact"]
+__all__ = ["HAFS_JUDGE", "WARSH_JUDGE", "WARSH_PROFILE", "JudgeTargetError", "calibrate_warsh",
+           "calibrate_warsh_from_stage2", "canonical_profile", "check_judge_target", "judge_artifact"]

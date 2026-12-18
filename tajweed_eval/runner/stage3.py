@@ -90,7 +90,14 @@ def apply_profile(rows: pd.DataFrame, profile) -> pd.DataFrame:
         try:
             r = Rule(rule)
         except ValueError:
-            allowed.append(None); expected.append(None); continue
+            if prof.riwayah == "hafs":                    # Hafs: unchanged, rows of unknown rules are left as they are
+                allowed.append(None); expected.append(None); continue
+            from ..rules.reading_rules import resolve_rule
+            try:                                          # any other reading: its own rules, or fail loudly
+                r = resolve_rule(rule)
+            except ValueError as err:
+                raise ValueError(f"profile {prof.name!r}: {err} (register the reading's rules before applying "
+                                 "its profile; an unknown rule is never dropped silently)") from None
         a = prof.allowed_for(r, bool(at_pause)); e = prof.expected_for(r, bool(at_pause))
         allowed.append(json.dumps(sorted(x if isinstance(x, (int, float, bool)) else str(x) for x in a)))
         expected.append(json.dumps(e if isinstance(e, (int, float, bool)) else str(e)))

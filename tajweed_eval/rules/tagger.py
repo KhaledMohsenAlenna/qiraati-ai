@@ -192,11 +192,18 @@ def _tag_qalqala_tashdeed(e: _Emitter):
 
 def tag(ref: Reference, first_word: int = 0, last_word: int | None = None, stop: bool = True,
         profile: Profile = HAFS_SHATIBIYYA) -> list[Slot]:
-    """All rule slots for words [first_word, last_word] read as one chunk ending in a stop (if `stop`)."""
+    """All rule slots for words [first_word, last_word] read as one chunk ending in a stop (if `stop`).
+    Hafs is tagged here directly; any other riwayah goes to the tagger it registered in rules.dispatch."""
     if ref.riwayah != profile.riwayah:
         raise ValueError(f"reference riwayah {ref.riwayah!r} does not match profile {profile.name!r}")
     if ref.riwayah != "hafs":
-        raise NotImplementedError(f"rule tagging for riwayah {ref.riwayah!r} is not implemented")
+        from .dispatch import get_tagger
+        return get_tagger(ref.riwayah).core(ref, first_word, last_word, stop, profile)
+    return _tag_core(ref, first_word, last_word, stop, profile)
+
+
+def _tag_core(ref: Reference, first_word: int, last_word: int | None, stop: bool, profile: Profile) -> list[Slot]:
+    """The tagging body, without the riwayah guard (exposed to reading plugins as rules.dispatch.tag_core)."""
     last = len(ref.words) - 1 if last_word is None else last_word
     ctx = ChunkContext(ref, first_word, last, stop)
     e = _Emitter(ref, ctx, profile)
