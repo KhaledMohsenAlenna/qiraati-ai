@@ -133,6 +133,51 @@ def test_bench_template_passes_the_bench_and_numbering_checks():
     assert any("internal_research_only" in p for p in mod.validate_bench(man.assign(license_status="consented")))
 
 
+def test_bench_empty_summary_and_decision_do_not_crash():
+    """Regression: decision() read summary.age_group on an empty / column-less summary (AttributeError)."""
+    mod = _bench()
+    empty = mod.summarise(pd.DataFrame(), pd.DataFrame())
+    assert list(empty.columns) == list(mod.SUMMARY_COLUMNS) and empty.empty
+    assert mod.summarise(pd.DataFrame({"recording_id": ["r1"]}), None).empty           # missing columns
+    for summary in (empty, pd.DataFrame()):
+        d = mod.decision(summary, [], None, "b", failures=[{"recording_id": "r1", "error": "HTTPError: 404"}],
+                         attempted=1)
+        assert d["status"] == "no_data" and d["measured"] == 0 and d["failed"] == 1 and d["cohorts"] == []
+        assert any("FAILED" in n and "404" in n for n in d["notes"])
+        assert any("NO CLIP WAS MEASURED" in n for n in d["notes"])
+
+
+def _failing(mod, monkeypatch, pattern):
+    real = mod.measure_clip
+
+    def measure(rec, *a, **k):
+        if pattern in rec["recording_id"]:
+            raise ConnectionError(f"could not fetch {rec['recording_id']}")
+        return real(rec, *a, **k)
+    monkeypatch.setattr(mod, "measure_clip", measure)
+
+
+def test_bench_all_clips_failing_is_reported_not_empty(tmp_path, monkeypatch):
+    mod = _bench()
+    _failing(mod, monkeypatch, "syn_")                                     # every clip fails to fetch
+    res = mod.main(["--synthetic", "--out", str(tmp_path / "bench")])
+    d = res["decision"]
+    assert d["status"] == "no_data" and d["measured"] == 0 and d["failed"] == d["attempted"] == 12
+    assert res["summary"].empty and list(res["summary"].columns) == list(mod.SUMMARY_COLUMNS)
+    md = (res["folder"] / "decision.md").read_text(encoding="utf-8")
+    assert "no_data" in md and "## Failures" in md and "ConnectionError" in md
+    assert json.loads((res["folder"] / "decision.json").read_text(encoding="utf-8"))["failed"] == 12
+
+
+def test_bench_partial_failures_keep_the_rest(tmp_path, monkeypatch):
+    mod = _bench()
+    _failing(mod, monkeypatch, "syn_child_2")                              # one reader's clips fail
+    res = mod.main(["--synthetic", "--out", str(tmp_path / "bench")])
+    d = res["decision"]
+    assert d["status"] == "partial" and d["failed"] == 2 and d["measured"] > 0
+    assert set(res["summary"].age_group) == {"adult", "child"}             # the other child still reported
+
+
 def test_bench_synthetic_dry_run(tmp_path):
     mod = _bench()
     res = mod.main(["--synthetic", "--out", str(tmp_path / "bench")])

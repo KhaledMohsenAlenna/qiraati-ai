@@ -164,10 +164,22 @@ def _boot_ci(values_by_speaker: dict, stat, n: int = 1000, seed: int = 0):
     return tuple(float(x) for x in np.nanpercentile(draws, [2.5, 97.5]))
 
 
+SUMMARY_COLUMNS = ("age_group", "tempo_tier", "clips", "speakers", "rejected", "rejection_rate",
+                   "align_ll_per_frame_median", "boundary_mae_s_median", "boundary_mae_ci95", "within_20ms",
+                   "madd_harakat_median")
+_SUMMARY_NEEDS = ("age_group", "tempo_tier", "alignment_rejected", "speaker_id")
+
+
 def summarise(clips: pd.DataFrame, madd: pd.DataFrame) -> pd.DataFrame:
-    """One row per (age_group, tempo_tier): adults and children, and tempo tiers, are never pooled."""
+    """One row per (age_group, tempo_tier): adults and children, and tempo tiers, are never pooled. Always has
+    SUMMARY_COLUMNS, empty when no clip was measured (failures are reported by `decision`, not hidden here)."""
+    if clips is None or clips.empty or any(c not in clips.columns for c in _SUMMARY_NEEDS):
+        return pd.DataFrame(columns=list(SUMMARY_COLUMNS))
+    madd = madd if madd is not None and {"age_group", "tempo_tier", "harakat"} <= set(madd.columns) \
+        else pd.DataFrame(columns=["age_group", "tempo_tier", "harakat"])
     rows = []
-    clips = clips.assign(tempo_tier=clips["tempo_tier"].fillna(-1))
+    clips = clips.assign(tempo_tier=clips["tempo_tier"].fillna(-1),
+                         alignment_rejected=clips["alignment_rejected"].fillna(False).astype(bool))
     for (grp, tier), g in clips.groupby(["age_group", "tempo_tier"], dropna=False):
         ok = g[~g.alignment_rejected]
         by_spk = {s: x["boundary_mae_s"].dropna().to_numpy() for s, x in ok.groupby("speaker_id")} \
@@ -182,19 +194,32 @@ def summarise(clips: pd.DataFrame, madd: pd.DataFrame) -> pd.DataFrame:
                      "boundary_mae_ci95": _boot_ci(by_spk, np.nanmedian) if len(mae) else (np.nan, np.nan),
                      "within_20ms": float(ok["boundary_within_20ms"].mean()) if len(mae) else np.nan,
                      "madd_harakat_median": float(md["harakat"].median()) if len(md) else np.nan})
-    return pd.DataFrame(rows)
+    return pd.DataFrame(rows, columns=list(SUMMARY_COLUMNS))
 
 
-def decision(summary: pd.DataFrame, numbering: list, ref_cmp: dict | None, backend_id: str) -> dict:
-    cohorts = set(summary.age_group)
+def decision(summary: pd.DataFrame, numbering: list, ref_cmp: dict | None, backend_id: str,
+             failures: list | None = None, attempted: int = 0) -> dict:
+    """The reviewer's summary. Robust to an empty or partial summary; failures are surfaced, and a run that measured
+    nothing says so (status 'no_data') instead of looking like an empty result."""
+    failures = failures or []
+    has = lambda c: summary is not None and c in summary.columns and len(summary)        # noqa: E731
+    cohorts = set(summary["age_group"].dropna()) if has("age_group") else set()
+    clips_done = int(pd.to_numeric(summary["clips"], errors="coerce").fillna(0).sum()) if has("clips") else 0
+    rej = int(pd.to_numeric(summary["rejected"], errors="coerce").fillna(0).sum()) if has("rejected") else 0
+    measured = clips_done - rej
     notes = []
-    if "child" not in cohorts:
-        notes.append("No child recordings: the adult vs child comparison is still open (do not generalise).")
+    if failures:
+        first = "; ".join(f"{f['recording_id']}: {f['error']}" for f in failures[:3])
+        notes.append(f"{len(failures)} of {attempted} clips FAILED (fetch / decode / alignment), e.g. {first}. "
+                     "See failures in decision.json / bench_clips.csv.")
     if numbering:
         notes.append(f"{len(numbering)} clips fail the Kufan/Madani numbering check: fix or drop them first.")
-    rej = int(summary["rejected"].sum())
     if rej:
         notes.append(f"{rej} clips too fast to align (alignment_guard): reported, never scored.")
+    if measured == 0:
+        notes.append("NO CLIP WAS MEASURED: no result to judge. Fix the failures above before reading anything.")
+    elif "child" not in cohorts:
+        notes.append("No child recordings: the adult vs child comparison is still open (do not generalise).")
     ref_note = ("Phoneme-head results (frames, alignment, boundaries, madd durations) do not depend on model_ref_fn; "
                 "only the sifa heads (ghonna, qalqla) do.")
     if ref_cmp is not None:
@@ -202,8 +227,12 @@ def decision(summary: pd.DataFrame, numbering: list, ref_cmp: dict | None, backe
                      f"{ref_cmp['mean_abs_delta_ghonna']:.4f} over {ref_cmp['clips']} clips. Near zero: the sifa "
                      "heads ignore the reference and any strategy will do; clearly above zero: keep sifa-head "
                      "features out of Warsh v1 until a Warsh reference exists.")
-    return {"backend_id": backend_id, "cohorts": sorted(cohorts), "notes": notes, "model_ref_fn": ref_note,
-            "decision": "for the reviewer: go / no-go on the numbers per cohort below (no automatic threshold)"}
+    status = "no_data" if measured == 0 else ("partial" if failures or numbering else "ok")
+    return {"backend_id": backend_id, "status": status, "attempted": attempted, "measured": measured,
+            "rejected": rej, "failed": len(failures), "failures": failures, "cohorts": sorted(cohorts),
+            "notes": notes, "model_ref_fn": ref_note,
+            "decision": ("no decision possible: nothing was measured" if status == "no_data" else
+                         "for the reviewer: go / no-go on the numbers per cohort below (no automatic threshold)")}
 
 
 def _md_table(df: pd.DataFrame) -> str:
@@ -305,11 +334,14 @@ def run(args) -> dict:
                                   "alignment_rejected": False, "tempo_tier": np.nan})
         clips = pd.DataFrame(clip_rows)
         madd = pd.DataFrame(madd_rows)
-        ok = clips[clips.get("error", pd.Series("", index=clips.index)).fillna("") == ""] if "error" in clips else clips
+        err = clips["error"].fillna("").astype(str) if "error" in clips else pd.Series("", index=clips.index)
+        ok = clips[err == ""]
+        failures = [{"recording_id": r, "error": e} for r, e in zip(clips.get("recording_id", []), err) if e]
         summary = summarise(ok, madd)
         ref_cmp = ({"strategies": [args.ref_strategy, "control"], "mean_abs_delta_ghonna": float(np.mean(deltas)),
                     "clips": len(deltas)} if deltas else None)
-        dec = decision(summary, numbering, ref_cmp, backend_id)
+        dec = decision(summary, numbering, ref_cmp, backend_id, failures=failures,
+                       attempted=len(man) - len(bad))
         clips.to_csv(folder / "bench_clips.csv", index=False)
         madd.to_csv(folder / "bench_madd.csv", index=False)
         summary.to_csv(folder / "bench_summary.csv", index=False)
@@ -318,9 +350,13 @@ def run(args) -> dict:
         (folder / "decision.json").write_text(json.dumps(dec, ensure_ascii=False, indent=1, default=str),
                                               encoding="utf-8")
         (folder / "decision.md").write_text(
-            "# Warsh alignment benchmark\n\n" + _md_table(summary) + "\n\n"
+            f"# Warsh alignment benchmark\n\n**Status**: {dec['status']} ({dec['measured']} measured, "
+            f"{dec['rejected']} rejected, {dec['failed']} failed of {dec['attempted']} attempted)\n\n"
+            + (_md_table(summary) if len(summary) else "_No clip was measured._") + "\n\n"
             + "\n".join(f"- {n}" for n in dec["notes"]) + f"\n\n**model_ref_fn**: {dec['model_ref_fn']}\n\n"
-            + f"**Decision**: {dec['decision']}\n", encoding="utf-8")
+            + f"**Decision**: {dec['decision']}\n"
+            + ("\n## Failures\n\n" + _md_table(pd.DataFrame(failures)) + "\n" if failures else ""),
+            encoding="utf-8")
     return {"clips": clips, "madd": madd, "summary": summary, "decision": dec, "numbering": numbering,
             "folder": out}
 
@@ -339,12 +375,18 @@ def main(argv=None):
         ap.error("--manifest is required (or --synthetic)")
     res = run(a)
     sys.stdout.reconfigure(encoding="utf-8")
-    print(res["summary"].to_string(index=False))
-    for n in res["decision"]["notes"]:
+    d = res["decision"]
+    print(f"status: {d['status']} ({d['measured']} measured, {d['rejected']} rejected, {d['failed']} failed of "
+          f"{d['attempted']})")
+    if len(res["summary"]):
+        print(res["summary"].to_string(index=False))
+    for n in d["notes"]:
         print("-", n)
+    for f in d["failures"][:10]:
+        print(f"  FAILED {f['recording_id']}: {f['error']}")
     print("run folder:", res["folder"])
     return res
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(2 if main()["decision"]["status"] == "no_data" else 0)   # a run that measured nothing fails the cell
