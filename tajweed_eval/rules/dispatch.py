@@ -22,6 +22,8 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Callable
 
+from .context import ChunkContext   # re-exported: plug-ins navigate a chunk exactly as the core taggers do
+
 TaggerFn = Callable[..., list]          # (ref, first_word, last_word, stop, profile) -> list[Slot]
 BUILT_IN = "hafs"
 
@@ -90,5 +92,5 @@ def tag_extended_core(ref, first_word: int, last_word: int | None, stop: bool, p
     return _tag_extended_core(ref, first_word, last_word, stop, profile)
 
 
-__all__ = ["BUILT_IN", "TaggerEntry", "get_tagger", "register_tagger", "registered", "tag_core",
+__all__ = ["BUILT_IN", "ChunkContext", "TaggerEntry", "get_tagger", "register_tagger", "registered", "tag_core",
            "tag_extended_core", "unregister_tagger"]

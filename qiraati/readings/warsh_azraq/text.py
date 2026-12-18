@@ -81,6 +81,31 @@ def build_warsh_reference(sura: int, aya: int, pause_after: tuple[int, ...] = ()
                            phonetize=False if phonetizer is None else True, phonetizer=phonetizer)
 
 
+def naql_hints(sura: int, aya: int) -> dict[int, str]:
+    """Word index -> "naql_badal" for this ayah, from the derived sites table (dabt R10d)."""
+    from .tagger import sites
+    return {s["w"]: "naql_badal" for s in sites().get(f"{sura}:{aya}", []) if s["kind"] == "naql_badal"}
+
+
+def build_warsh_drill_reference(sura: int, aya: int, pause_after: tuple[int, ...] = ()) -> Reference:
+    """EXPLICIT WARSH DRILL MODE: the ayah's KFGQPC text mapped by dabt.py (hints from the sites table), as a
+    Reference(riwayah="warsh") the registered Warsh tagger accepts. Uthmani layer only (no Warsh phonetizer yet), so
+    slots are tagged but never scored. While dabt.SIGNED is False every slot is drill-only; nothing here touches
+    Hafs. The mapped text keeps a character map back to the verbatim text (`normalised(sura, aya).src`)."""
+    from . import dabt, tagger
+    tagger.register()
+    norm = normalised(sura, aya)
+    ref = build_reference(sura, aya, uthmani=norm.text, riwayah="warsh", pause_after=pause_after, phonetize=False)
+    tagger.remember(ref, norm)
+    return ref
+
+
+@lru_cache(maxsize=None)
+def normalised(sura: int, aya: int):
+    from . import dabt
+    return dabt.normalise(aya_text(sura, aya), naql_hints(sura, aya))
+
+
 def drill_ayat() -> dict:
     """The drill list (drills/drill_ayat.json). Every item is reviewer-pending until signed."""
     doc = json.loads((Path(__file__).resolve().parent / "drills" / "drill_ayat.json").read_text(encoding="utf-8"))

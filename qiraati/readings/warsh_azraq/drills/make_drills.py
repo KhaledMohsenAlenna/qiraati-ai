@@ -46,7 +46,7 @@ D = [  # warsh ref, hafs ref, skeleton of focus, features (rule ids), note
  ((20, 1), "20:1", "طه", ["imalah"], "imala kubra of ha (Madani count: طه is not its own ayah)"),
  ((20, 85), "20:86", "افطال", ["warsh.lam_taghliz"], "lam taghliz with an alif between: both readings"),
  ((23, 1), "23:1", "قد افلح", ["warsh.naql"], "naql across words: قَدَ اَفْلَحَ"),
- ((53, 49), "53:50", "عادا", ["warsh.naql", "madd_badal"], "عاداً الأولى: naql + idgham + badal exception"),
+ ((53, 49), "53:50", "عادا الاولي", ["warsh.naql", "madd_badal"], "عاداً الأولى: naql + idgham + badal exception"),
  ((91, 1), "91:1", "وضحيها", ["warsh.taqlil"], "verse-end in sura 91: no taqlil mark in the KFGQPC dabt (reviewer: allowed set)"),
  ((91, 2), "91:2", "تليها", ["warsh.taqlil"], "verse-end in sura 91 (reviewer: allowed set)"),
  ((97, 5), "97:5", "مطلع", ["warsh.lam_taghliz"], "lam after ta: taghliz"),
