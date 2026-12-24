@@ -4,16 +4,25 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tajweed-eval"
-version = "1.0.0"
+version = "1.2.0"
 description = "Qiraati (قراءاتي): multi-riwayah Quran recitation assessment"
 requires-python = ">=3.10"
 dependencies = ["numpy", "scipy", "pandas"]
 
 [project.scripts]
 qiraati = "qiraati.cli:main"
+qiraati-web = "qiraati.web.app:main"
 
 [project.optional-dependencies]
 phonetic = ["quran-transcript>=0.7"]
+# the acoustic model (quran-muaalem). Install quran-muaalem itself with --no-deps: its metadata pins
+# nemo-toolkit[asr] (training only) and quran-transcript>=0.7.4, while inference needs only the packages below
+# and this pipeline is pinned to quran-transcript 0.7.2 (tajweed_eval/pins.py). See the Dockerfile.
+model = ["torch>=2.1", "transformers>=4.45", "quran-transcript==0.7.2", "diff-match-patch", "rich", "soundfile",
+         "librosa>=0.10"]
+web = ["fastapi>=0.110", "uvicorn>=0.29", "python-multipart>=0.0.9", "soundfile", "segno>=1.5"]
+# self-signed https so phones on the LAN may use the microphone (QIRAATI_HTTPS_PORT)
+lan = ["cryptography>=41"]
 test = ["pytest"]
 
 [tool.setuptools.packages.find]
@@ -21,6 +30,11 @@ include = ["tajweed_eval*", "qiraati*"]
 
 [tool.setuptools.package-data]
 "qiraati.readings.warsh_azraq" = ["data/*", "drills/*.json", "sites/*.json", "DABT.md", "WARSH_RULES.md", "CALIBRATION.md", "RUNBOOK.md"]
+"qiraati.readings.shuba_shatibiyya" = ["SHUBA_RULES.md"]
+"qiraati.web" = ["static/*"]
+"tajweed_eval.text" = ["data/*"]
+# read at runtime by tajweed_eval.text.reference (the golden ayat), not only by the tests
+"tajweed_eval.eval" = ["golden/*.json", "baselines/hafs_v1/*.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tajweed_eval/eval"]

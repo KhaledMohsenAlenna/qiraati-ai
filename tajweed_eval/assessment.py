@@ -74,11 +74,14 @@ def _wave(audio) -> np.ndarray:
 
 def assess(audio, passage, profile: Profile = HAFS_SHATIBIYYA, *, judge: Judge | str | Path | None = None,
            age: float | None = None, runner=None, posteriors=None, cache_dir: str | Path | None = None,
-           clip_id: str = "clip", mode: str | None = None) -> Assessment:
+           clip_id: str = "clip", mode: str | None = None, model_ref_fn=None) -> Assessment:
     """audio: 16 kHz samples, a file path, or a datasets audio dict. passage: (sura, aya), (sura, aya, first, last)
     or a Benchmark. judge: a fitted Judge or the path of an exported judge.json. age: the reader's age if known
     (children get the shift-robust thresholds; unknown age is judged with adult thresholds and noted).
-    posteriors: a Posteriors object or a callable(wave) -> Posteriors, to skip the model (tests, offline replays)."""
+    posteriors: a Posteriors object or a callable(wave) -> Posteriors, to skip the model (tests, offline replays).
+    model_ref_fn: layer -> the quran_transcript output fed to the model's sifa input. Default: the Hafs phonetizer
+    on the layer's text, which is only valid for a Hafs reference; another reading must pass its own (the phoneme
+    head ignores it, the sifa heads do not)."""
     import time
     t0 = time.perf_counter()
     bench, wave = _bench(passage), _wave(audio)
@@ -98,10 +101,17 @@ def assess(audio, passage, profile: Profile = HAFS_SHATIBIYYA, *, judge: Judge |
             if runner is None:
                 from .acoustic import ModelRunner
                 runner = ModelRunner(Path(cache_dir) / "model" if cache_dir else "stage2_cache")
-            from quran_transcript import quran_phonetizer  # type: ignore
-            from .text.reference import default_moshaf
-            widest = layers[min(layers)][1]
-            post = runner.run(wave, quran_phonetizer(widest.text, default_moshaf(), remove_spaces=True))
+            widest_ref, widest = layers[min(layers)]
+            if model_ref_fn is None:
+                if widest_ref.riwayah != "hafs":
+                    raise ValueError(f"{widest_ref.riwayah} reference: pass model_ref_fn (the Hafs phonetizer cannot "
+                                     "read another riwayah's text)")
+                from quran_transcript import quran_phonetizer  # type: ignore
+                from .text.reference import default_moshaf
+                ref_out = quran_phonetizer(widest.text, default_moshaf(), remove_spaces=True)
+            else:
+                ref_out = model_ref_fn(widest)
+            post = runner.run(wave, ref_out)
         rows, clip = process_clip(clip_id, post, layers, bench, profile)
         if path:
             path.parent.mkdir(parents=True, exist_ok=True); path.write_bytes(pickle.dumps((rows, clip)))

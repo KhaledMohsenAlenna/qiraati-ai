@@ -199,3 +199,22 @@ python
 # local outputs of Stage 2 and of the Warsh calibration CLI (the frozen notebooks/stage3_out/ stays tracked)
 stage2_out/
 stage3_warsh_out/
+
+# Qiraati: external datasets (Hugging Face / Kaggle downloads), converted audio, timestamps and weights never enter Git
+/data/
+/datasets/
+/hf_cache/
+*.opus
+*.ogg
+*.m4a
+*.aac
+*.parquet
+*.arrow
+*.pb
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.tar
+*.tgz

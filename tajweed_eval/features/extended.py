@@ -147,6 +147,9 @@ def _head(post, level, frames, pos_label=0) -> float:
         return np.nan
     p = np.exp(lp[max(0, frames[0]):frames[1]])
     a, b = p[:, ids[0]].sum(), p[:, ids[1]].sum()
+    low = post.vocab.sifa.get("tafkheem_low") if level == "tafkheem_or_taqeeq" else None
+    if low is not None and low[0] < p.shape[1]:          # lowest-degree heaviness is heaviness, not lightness
+        a = a + p[:, low[0]].sum()
     return float(a / (a + b)) if a + b > 0 else np.nan
 
 

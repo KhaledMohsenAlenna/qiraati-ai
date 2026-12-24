@@ -1,0 +1,75 @@
+# Qiraati: one command
+#   docker compose up --build                 -> http://localhost:8000   (CPU)
+#   docker compose --profile gpu up --build qiraati-gpu   -> http://localhost:8000   (NVIDIA GPU + container toolkit)
+#   QIRAATI_BACKEND=synthetic docker compose up --build   -> UI demo without the 2.4 GB model (never listens to audio)
+#
+# Model weights download once into the hf-cache volume. To reuse a Hugging Face cache you already have, point
+# QIRAATI_HF_CACHE at it, e.g. QIRAATI_HF_CACHE=~/.cache/huggingface docker compose up
+#
+# Phones on the same Wi-Fi: set QIRAATI_LAN_HOST to this computer's LAN IP (ipconfig / ip addr) so the app can show
+# the link and QR code; https://<LAN-IP>:8443 (self-signed certificate, accept the warning once) enables the mic.
+# Calibration-gate artifacts (runs/cal_<riwayah>.json) are mounted read-only from ./runs (QIRAATI_CAL_HOST_DIR).
+services:
+  qiraati:
+    build:
+      context: .
+      args:
+        TORCH_INDEX: https://download.pytorch.org/whl/cpu
+    image: qiraati:cpu
+    ports:
+      - "${QIRAATI_PORT:-8000}:8000"
+      - "${QIRAATI_HTTPS_PUBLISH:-8443}:8443"
+    environment:
+      QIRAATI_BACKEND: ${QIRAATI_BACKEND:-muaalem}
+      QIRAATI_HTTPS_PORT: "8443"
+      QIRAATI_PUBLIC_PORT: ${QIRAATI_PORT:-8000}
+      QIRAATI_PUBLIC_HTTPS_PORT: ${QIRAATI_HTTPS_PUBLISH:-8443}
+      QIRAATI_LAN_HOST: ${QIRAATI_LAN_HOST:-}
+      # a recalibrated Hafs judge: put it in ./runs/judges/ and set QIRAATI_HAFS_JUDGE=/data/cal/judges/judge.json
+      QIRAATI_HAFS_JUDGE: ${QIRAATI_HAFS_JUDGE:-/app/judges/hafs_shatibiyya.json}
+      QIRAATI_DEVICE: cpu
+      QIRAATI_WORKERS: ${QIRAATI_WORKERS:-1}
+      QIRAATI_MAX_SECONDS: ${QIRAATI_MAX_SECONDS:-120}
+      OMP_NUM_THREADS: ${OMP_NUM_THREADS:-4}
+    volumes:
+      - ${QIRAATI_HF_CACHE:-hf-cache}:/data/hf
+      - qiraati-cache:/data/cache
+      - ${QIRAATI_CAL_HOST_DIR:-./runs}:/data/cal:ro
+    restart: unless-stopped
+
+  qiraati-gpu:
+    profiles: ["gpu"]
+    build:
+      context: .
+      args:
+        TORCH_INDEX: https://download.pytorch.org/whl/cu124
+    image: qiraati:gpu
+    ports:
+      - "${QIRAATI_PORT:-8000}:8000"
+      - "${QIRAATI_HTTPS_PUBLISH:-8443}:8443"
+    environment:
+      QIRAATI_BACKEND: ${QIRAATI_BACKEND:-muaalem}
+      QIRAATI_HTTPS_PORT: "8443"
+      QIRAATI_PUBLIC_PORT: ${QIRAATI_PORT:-8000}
+      QIRAATI_PUBLIC_HTTPS_PORT: ${QIRAATI_HTTPS_PUBLISH:-8443}
+      QIRAATI_LAN_HOST: ${QIRAATI_LAN_HOST:-}
+      # a recalibrated Hafs judge: put it in ./runs/judges/ and set QIRAATI_HAFS_JUDGE=/data/cal/judges/judge.json
+      QIRAATI_HAFS_JUDGE: ${QIRAATI_HAFS_JUDGE:-/app/judges/hafs_shatibiyya.json}
+      QIRAATI_DEVICE: cuda
+      QIRAATI_WORKERS: ${QIRAATI_WORKERS:-2}
+    volumes:
+      - ${QIRAATI_HF_CACHE:-hf-cache}:/data/hf
+      - qiraati-cache:/data/cache
+      - ${QIRAATI_CAL_HOST_DIR:-./runs}:/data/cal:ro
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: unless-stopped
+
+volumes:
+  hf-cache:
+  qiraati-cache:

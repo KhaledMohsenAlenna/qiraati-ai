@@ -1,133 +1,425 @@
 # Qiraati (قراءاتي): multi-riwayah Quran recitation assessment
 
-Rule-by-rule tajweed assessment of recorded recitation. Every verdict has a calibrated error bound or none at all.
-A frozen, calibrated **Hafs** baseline sits beside the full **Warsh 'an Nafi' (al-Azraq)** rule set, which is
-tagged but not yet calibrated, on one shared engine.
+Qiraati assesses a recorded recitation rule by rule, with qira'ah detection, for **Hafs**, **Warsh (al-Azraq)**
+and **Shu'bah**. It comes with a bilingual (Arabic RTL / English LTR) web app.
+
+Calibrated Hafs rules return verdicts with a conformal error bound. Red (strict) errors are shown only for a
+reading whose calibration artifact passes every threshold and is signed off by a reviewer (the
+[calibration gate](#feedback-modes-and-the-calibration-gate)). Everything else is a practice hint and is never
+shown as red. A frozen, calibrated **Hafs** baseline shares one engine with the **Warsh** and
+**Shu'bah** rule sets. Those two are tagged and fully assessable, but not yet calibrated.
 
 ![Python](https://img.shields.io/badge/python-%E2%89%A53.10-3776AB?logo=python&logoColor=white)
-![Fast tier](https://img.shields.io/badge/pytest%20fast-432%20passed-2ea44f)
-![Slow tier](https://img.shields.io/badge/pytest%20slow-438%20passed%20%2B%201%20fixed-2ea44f)
+![Fast tier](https://img.shields.io/badge/pytest%20fast-543%20passed-2ea44f)
 ![Hafs v1](https://img.shields.io/badge/Hafs%20v1-frozen%20%26%20calibrated-1f6feb)
 ![Warsh Azraq](https://img.shields.io/badge/Warsh%20Azraq-drill--only%20(uncalibrated)-d29922)
+![Shu'bah](https://img.shields.io/badge/Shu'bah-drill--only%20(uncalibrated)-d29922)
 
-> Test badges show local runs (no CI yet). Last full slow run (1 h 04 min): 438 passed, 1 import-boundary failure,
-> since fixed and re-verified on its own.
-
-**Contents:** [Architecture](#architecture) · [Hafs vs Warsh](#hafs-vs-warsh) · [Quick start](#quick-start) ·
-[Roadmap & sign-off](#roadmap--reviewer-sign-off) · [Key documents](#key-documents) ·
+**Contents:** [Run it](#run-it-one-command) · [The app](#the-app) · [Architecture](#architecture) ·
+[Readings](#readings) · [Supported Ahkam](#supported-ahkam) · [How results are computed](#how-results-are-computed) ·
+[Feedback modes & calibration gate](#feedback-modes-and-the-calibration-gate) · [Evaluation](#evaluation-on-real-reciters) ·
+[Phones](#phones-on-the-same-wi-fi) · [Share the image](#share-the-image) · [Local development](#local-development) ·
+[API](#http-api) · [1.2.0](#120-calibration-gate-reciter-replay-evaluation-phones) ·
 [Technical reference](#technical-reference-the-tajweed_eval-engine)
+
+## Run it (one command)
+
+```bash
+docker compose up --build          # then open http://localhost:8000
+```
+
+The image is CPU-only (slim, multi-stage, non-root, with a health check).
+
+- **First start:** the model (`obadx/muaalem-model-v3_2`, ~2.4 GB) downloads into the `hf-cache` volume and
+  loads in about a minute. The header pill switches from *Loading model…* to *Model ready*.
+- **Reuse a cache you already have:**
+  `QIRAATI_HF_CACHE=~/.cache/huggingface docker compose up --build`.
+- **NVIDIA GPU:** `docker compose --profile gpu up --build qiraati-gpu`. This builds with CUDA torch and needs the
+  NVIDIA container toolkit.
+- **UI demo without the model:** `QIRAATI_BACKEND=synthetic docker compose up --build`. A banner says the results
+  are synthesised; the audio is not listened to.
+- **Phones:** `QIRAATI_LAN_HOST=<LAN-IP> docker compose up -d`, then use the phone button in the header (QR code).
+  The microphone needs `https://<LAN-IP>:8443` (self-signed); uploads work over http. See
+  [Phones](#phones-on-the-same-wi-fi).
+- **Stop:** `docker compose down` (the model and caches stay in their volumes).
+
+Without Docker (Python ≥ 3.10):
+
+```bash
+pip install -e ".[web,model,test]"
+pip install --no-deps quran-muaalem==0.4.2   # its metadata pins nemo-toolkit (training only); inference needs none
+qiraati-web                                   # http://127.0.0.1:8000  (HOST / PORT to change)
+```
+
+On CPU (8 threads), one ayah of 5–20 s takes about 5–30 s. The first request after start also waits for the
+model to load. Requests are cached by audio and reference, so the same recording assessed again comes back in
+seconds.
+
+## The app
+
+1. **Choose the ayah.**
+   - Pick the qira'ah: Hafs, Warsh, Shu'bah or **Auto-detect**.
+   - Pick the surah and ayah. Warsh uses the Madani count, and the app shows the matching ayah in the other count
+     (for example, Warsh 2:3 = Hafs 2:4).
+   - Choose the **feedback** mode: *Practice* (hints only) or *Strict* (red only for a reading with a signed-off
+     calibration; otherwise the app says so and shows hints). Optionally set the sensitivity, and the reciter's age
+     and voice. Each reading shows its gate badge: *Calibrated & signed off*, *Calibrating* or *Unverified*.
+2. **Record** with the microphone, or **upload / drop** an audio file (MP3, WAV, OGG, M4A, WebM).
+   - Audio is decoded and resampled in the browser to 16 kHz mono WAV, the model's input.
+   - The waveform is shown, and clicking it plays from that point.
+3. **Analyze.** Progress shows the stage, the elapsed time and an estimate learned from your own past sessions.
+   **Directly under the ayah**, every word that needs attention gets a card: its error % (100 − GoP), expected vs
+   heard for each rule, **▶ You** (your own word) and **▶ Reciter** (the same word sliced from a real expert
+   recording of the selected reading: al-Husary for Hafs, al-Dosary for Warsh; for Shu'bah, Hafs is offered as a
+   labelled fallback only on words both readings pronounce identically). Never synthesised speech. Below that:
+   - **Dashboard:** Overall accuracy, Qira'ah match confidence, Tajweed compliance and GoP. Each is defined in
+     its tooltip and in the API's `metrics.definitions`.
+   - **Qira'ah detection:** the posterior of each reading. It also lists the *variation points* that decided it,
+     each with its log-likelihood margin (for example, عَلَيْهُ ↔ عَلَيْهِ +15.8 for Hafs).
+   - **The ayah, highlighted:** letters coloured by state (red needs correction, amber practice hint, green
+     correct). A letter error (lahn jali) shows as a wavy underline. Click a word to hear it.
+   - **Findings table:** rule name (Arabic + English), family, expected vs heard, the time with ▶ replay of that
+     exact snippet, status (calibrated verdict vs uncalibrated hint), and how to fix it. Filter by *Needs
+     attention* or *All rules*.
+   - **Ahkam reference tab:** every rule with its description and tip, and the madd lengths per reading.
+   - **Dashboard tab:** sessions, average accuracy and tajweed, median analysis time, accuracy per reading, the
+     calibration-gate state of each reading (with its measured precision and false-red bound), and recent
+     sessions. History stays in the browser (localStorage).
+   - Light and dark themes, Arabic and English, loading and error states, and banners. Banners cover re-record
+     (noise, clipping, cut-off), *the recording doesn't match this ayah*, and *practice mode* for uncalibrated
+     readings.
+
+The app helps you study. It does not make rulings, and the footer says so in both languages.
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-    subgraph T["Text layer"]
-        H["Tanzil Hafs text"]
-        W["KFGQPC Warsh text<br/>(verbatim, SHA-256 pinned)"] --> D["dabt.py<br/>Maghribi dabt → core conventions<br/>R1–R12 + site table"]
+    subgraph UI["qiraati.web"]
+        B["Browser SPA<br/>record / upload, 16 kHz WAV,<br/>waveform, highlights, replay"] -->|"POST /api/assess"| F["FastAPI<br/>limits, errors, threadpool"]
     end
-    subgraph R["Rules layer"]
-        S["Shared Hafs v1 rules<br/>noon/meem sakinah, ghunna, qalqala,<br/>shared madd, idgham, lam, wasl"]
-        X["Warsh ReadingRule layer<br/>naql, badal, taqlil, Azraq ra,<br/>lam taghliz, hamza, silah, leen"]
+    subgraph E["qiraati.engine"]
+        F --> C["condition + preflight<br/>(SNR, clipping, truncation)"]
+        C --> M["quran-muaalem<br/>one shared model, cached"]
+        M --> D["qira'ah detection<br/>CTC log-likelihood of each<br/>reading's phoneme string"]
+        D --> A["tajweed_eval.assess<br/>Stage 1 rules → Stage 2 features<br/>→ Stage 3 conformal judge"]
+        A --> X["explain: ahkam names AR/EN,<br/>expected vs heard, tips,<br/>times, GoP, letter ranges"]
     end
-    subgraph O["Output"]
-        J["Hafs: conformal judge<br/>calibrated verdicts (schema v1)"]
-        Q["Warsh: drill-only slots<br/>no colour, no grade, never red"]
+    subgraph RD["readings (plugins)"]
+        H["Hafs: Tanzil text,<br/>frozen judge"]
+        W["Warsh: KFGQPC text,<br/>dabt map, 9 rules"]
+        S["Shu'bah: Hafs text + farsh,<br/>idraj, imala, 3 rules"]
     end
-    H --> S --> J
-    D --> S
-    D --> X --> Q
-    S -. "same core rules,<br/>34,763 / 34,763 words" .-> Q
+    RD --> D
+    RD --> A
 ```
 
-The core engine (`tajweed_eval`) never imports the reading layer (`qiraati`). Readings plug in through a tagger
-lookup table, a `Phonetizer` interface and `ReadingRule`, and an import-boundary test enforces this. Hafs has its own
-frozen judge (`judge.json`); a reading other than Hafs can never be served from it.
+- **`tajweed_eval`** is the engine. It turns text into rules (Stage 1), audio into features (Stage 2) and
+  features into calibrated verdicts (Stage 3). It never imports the product layer, and an import-boundary test
+  enforces that.
+- **`qiraati`** is the product layer:
+  - The reading registry, and one plugin per reading. Each plugin provides a phonetizer, a tagger,
+    `ReadingRule`s and hypotheses.
+  - `engine.py` handles detection, assessment and explanations.
+  - `ahkam.py` is the bilingual catalog of rules.
+  - `web/` is the API and the frontend.
+- **Adding a reading** means writing a plugin with its text, phonetizer, tagger and rules, then adding a
+  registry entry. The engine and UI need no change. Shu'bah was added this way.
 
-## Hafs vs Warsh
+## Readings
 
-| | **Hafs 'an 'Asim (Shatibiyya): v1 baseline** | **Warsh 'an Nafi' (al-Azraq): full rule set** |
-|---|---|---|
-| Status | Frozen & calibrated (`baselines/hafs_v1`, SHA-256 pinned) | Uncalibrated, **drill-only**, pending reviewer sign-off |
-| Text | Tanzil Uthmani | KFGQPC Warsh v0.10, 6,214 ayat (Madani count), verbatim + provenance |
-| Rules | 44 (25 core + 19 extended) | Shared core rules, plus 9 Warsh `ReadingRule`s and Warsh madd lengths |
-| Shared-rule agreement | n/a | **34,763 / 34,763** identical-context words tagged exactly as Hafs |
-| Dabt mapping | n/a | 19 named rules; spelling agreement with Hafs 54.5% → 79.4% |
-| Benchmark | qdat_bench 5:109: 159 speakers, 1,431 slots; AUC **0.970**, macro F1 **0.953**, FR **0.006**, FA **0.074**, coverage **0.767** | none yet (no Warsh phonetic layer, no labelled data) |
-| Verdicts | `correct` / `needs_correction` with conformal bounds; children never red | tagged slots only: never scored, never red |
+| | **Hafs 'an 'Asim** | **Warsh 'an Nafi' (al-Azraq)** | **Shu'bah 'an 'Asim** |
+|---|---|---|---|
+| Status | partial: core rules calibrated (frozen `judge.json`) | drill-only (uncalibrated) | drill-only (uncalibrated) |
+| Text / count | Tanzil Uthmani, Kufan | KFGQPC Warsh v0.10, Madani (6,214) | Hafs text + farsh edits, Kufan |
+| Reading rules | 44 shared rules | + naql, badal 2/4/6, taqlil, Azraq ra, lam taghliz, ibdal, two hamzas, silah of mim al-jam', leen mahmuz, idgham farshi | + farsh (عَلَيْهِ ٱللَّهَ, أَنسَىٰنِيهِ, فِيهِ مُهَانًا, يُؤَدِّهْ, مُجْرَىٰهَا, ءَأَعْجَمِىٌّ), idraj in place of Hafs's four saktat, imala of the opening letters |
+| Verdicts | `correct` / `needs_correction` with conformal bounds; the rest are hints | hints only, never red | hints only, never red |
+| Docs | [technical reference](#technical-reference-the-tajweed_eval-engine) | [WARSH_RULES.md](qiraati/readings/warsh_azraq/WARSH_RULES.md) | [SHUBA_RULES.md](qiraati/readings/shuba_shatibiyya/SHUBA_RULES.md) |
 
-Warsh slots over the whole text (each ayah read whole, stopping at its end):
+**Why Shu'bah was the third reading.** It integrates most cleanly with the acoustic model and text tooling.
+- Shu'bah shares 'Asim's text, Kufan count and usul with Hafs. quran-transcript (Hafs-only) therefore
+  phonetizes it exactly once the word-level farsh and the idraj attributes are applied.
+- Every difference falls inside the model's phoneme set: imala ۪ / ـ, tasheel ٲ, sakt ۜ.
+- Qalun would need a new text source, a new count, and phonemes the reference phonetizer cannot produce
+  (sila of mim al-jam' optionality, tasheel patterns).
 
-| Warsh rule | Slots | Allowed values (default) |
-|---|---:|---|
-| `warsh.naql` (vowel transfer, hamza dropped) | 3,482 | naql; tahqiq at ibtida |
-| `madd_badal` | 1,750 | 2/4/6, one length per recitation (1,631); qasr exceptions (119) |
-| `madd_muttasil` / `madd_monfasel` | 2,260 / 2,530 | 6 |
-| `warsh.silat_mim_jam` | 877 | 6 |
-| `warsh.leen_mahmuz` | 227 | 4/6 |
-| `warsh.ra` (Azraq tarqiq / tafkhim) | 12,402 | by context and exception lists |
-| `warsh.lam_taghliz` | 277 | taghliz; both where a reading allows |
-| `warsh.taqlil` (taqlil / imala) | 1,956 | by class: dhawat al-ya, dhawat al-ra, ru'us al-ay, طه |
-| `warsh.ibdal` (single hamza) | 962 | ibdal |
-| `warsh.hamzatain` (two hamzas) | 77 | tashil / ibdal |
-| `warsh.idgham_farshi` | 20 | idgham |
+## Supported Ahkam
 
-Tests: **432 fast** on Windows (~2 min); slow tier ~1 h. The Warsh layer alone has 60+ golden tests
-(`test_warsh_*.py`).
+Every finding carries the rule name in Arabic and English, its family, the expected form (counts for madd), what
+was heard, its time span in the recording, the word and letters it covers, and a corrective tip.
 
-## Quick start
+| Family | Rules |
+|---|---|
+| Noon sakinah & tanween | izhar, idgham with / without ghunnah, iqlab, ikhfa |
+| Meem sakinah | ikhfa shafawi, idgham mithlayn, izhar shafawi |
+| Ghunnah | noon / meem mushaddad |
+| Madd | tabi'i, muttasil, munfasil, lazim kalimi / harfi (muthaqqal / mukhaffaf), harfi tabi'i, 'arid lil-sukun, leen, leen harfi, badal, 'iwad, silah sughra / kubra; lengths per reading (see the *Ahkam reference* tab) |
+| Qalqalah | sughra, kubra, akbar |
+| Heavy & light | tafkheem / tarqeeq: isti'la letters, ra, the lam of the Name; Warsh: Azraq ra, lam taghliz |
+| Idgham & lam | mutamathilain, mutajanisain, mutaqaribain, lam shamsiyya / qamariyya, tashdeed |
+| Hamz & joining | hamzat al-wasl, iltiqa' al-sakinayn; Hafs: tasheel (ءَا۬عْجَمِىٌّ), ibdal; Warsh: naql, ibdal, two hamzas (tasheel / ibdal) |
+| Imalah & taqlil | Hafs: imalah (مَجْر۪ىٰهَا), ishmam (تَأْمَ۫نَّا); Warsh: taqlil; Shu'bah: imala of the opening letters |
+| Waqf & sakt | stop forms, Hafs's saktat, Shu'bah's idraj |
+| Farsh | Shu'bah's word-level variants |
+
+## How results are computed
+
+- **Qira'ah detection.**
+  - Each candidate reading's whole-ayah phoneme string is scored against the model's CTC phoneme posteriors.
+  - The log-likelihoods go through a softmax at 3 nats (`DETECT_TEMPERATURE`, verify on labelled readings).
+  - Readings pronounced identically on an ayah share one group, and the app says that nothing in the audio
+    separates them.
+  - The *variation points* swap each differing stretch into the best reading and report the change in
+    likelihood.
+- **Cross-riwayah safety.** A word read in another reading's form is reported through that reading's own rule
+  as a practice hint ("Heard: Hafs's form"). It is never called a letter error.
+- **GoP.** Posterior-ratio Goodness of Pronunciation adapted to CTC (blank excluded). For each word it is
+  100 · exp(mean GoP). It is descriptive and uncalibrated.
+- **Metrics.**
+  - *Overall accuracy:* words with GoP ≥ 50 and no letter error.
+  - *Tajweed compliance:* findings that are correct or likely correct, over findings with a determination.
+  - *Qira'ah match:* the posterior of the reading used.
+  - *GoP:* the mean word GoP.
+- **Practice hints, not verdicts.**
+  - Uncalibrated madds are hinted from the measured length: ≥ 1.5 counts short, or ≥ 2.5 counts past the longest
+    allowed length.
+  - Heavy / light hints need both of their cues (the model's sifa head and vowel F2) to agree.
+  - Hints are never red.
+
+## Feedback modes and the calibration gate
+
+| Mode | What can be red |
+|---|---|
+| **Practice** (default) | nothing: every finding is a hint to practise |
+| **Strict** | findings of a reading whose gate is **verified**; for any other reading the response says *Calibrating / Unverified* and shows hints |
+
+A reading is **verified** only when `runs/cal_<riwayah>.json` (mounted at `/data/cal` in Docker):
+
+1. holds speaker-grouped, out-of-fold evidence that passes every threshold in `qiraati/gate.py`: at least 30
+   speakers and 300 judged slots, red precision ≥ 0.90, false-red upper 95% bound ≤ 0.02, AUC ≥ 0.90, clip
+   false-alarm upper bound ≤ 0.10;
+2. names the judge that is loaded (sha256) and was fitted under the rules that are running;
+3. carries a named reviewer's sign-off, and has not been edited since (content hash).
 
 ```bash
-git clone https://github.com/KhaledMohsenAlenna/qiraati-ai.git && cd qiraati-ai
-pip install -e ".[test]"                 # Python >= 3.10
-pip install "quran-transcript>=0.7"      # optional: Hafs phonetic layer + Hafs cross-checks
-
-pytest -q                                # fast tier (default locally, ~2 min)
-pytest -q --tier slow                    # + cross-validated calibration, whole-Quran sweeps (~1 h on Windows)
-pytest -q --tier all                     # + GPU / model tests (the default on Colab)
-python scripts/freeze_hafs.py --check    # Hafs v1 baseline still byte-identical?
-
-qiraati --version
-qiraati riwayahs                         # profiles and their judge artifacts
+qiraati cal status                                               # state and reasons per reading
+qiraati cal build --reading hafs_shatibiyya --judge … --report …/stage3_report.csv --summary …/stage3_summary.txt
+qiraati cal sign --reading hafs_shatibiyya --by "<name>" --role "<qualification>" --statement "<what was checked>"
 ```
 
-Warsh in the explicit drill mode:
+Today, Hafs passes every numeric threshold (150 adult speakers, red precision 0.963, false-red bound 0.014, clip
+false-alarm bound 0.080), but stays **calibrating**: its judge was fitted under rules that no commit reproduces,
+and nobody has signed it. Warsh and Shu'bah are **unverified** (no labelled learner data yet). Recalibration runs
+on Colab: [notebooks/colab_calibration.ipynb](notebooks/colab_calibration.ipynb) /
+`scripts/colab_calibrate.py hafs|warsh|shuba`. Details are in [docs/TEAM_HANDOFF.md](docs/TEAM_HANDOFF.md).
+
+## Evaluation on real reciters
+
+```bash
+qiraati eval build --out runs/eval        # EveryAyah clips + edited faults -> runs/eval/manifest.json
+qiraati eval run --manifest runs/eval/manifest.json    # -> eval_summary.json, eval_cases.jsonl
+```
+
+The manifest uses real expert recordings only (`internal_research_only`, cached locally, never committed):
+
+- **clean:** nothing should be flagged;
+- **auto-detect:** the reciter's reading must be found;
+- **wrong ayah:** must be reported as a mismatch;
+- **cross-reading:** Hafs audio graded as Shu'bah at 48:10 / 18:63, and Warsh audio graded as Hafs;
+- **edited faults:** a word cut, a word swapped, a long madd cut to one count, a natural madd held to six, and a
+  silence inside a word.
+
+Faults an edit cannot produce honestly are listed as `needs_recording` coverage gaps, with what to record: خِ read
+as قِ, a light lam of the Name, a dropped ghunnah, a missing qalqalah. Warsh ayat with no single Kufan-grid file
+(e.g. 55:63) are skipped with a reason.
+
+The summary gives, per reading:
+- case accuracy;
+- word-level precision, recall and F1;
+- false-flag rate on clean words;
+- latency p50 / p95;
+- a concurrency and cache check.
+
+Results for this release: [docs/READINESS.md](docs/READINESS.md).
+
+## Phones on the same Wi-Fi
+
+1. Start the app with `QIRAATI_LAN_HOST=<LAN-IP>` set to this computer's address (`ipconfig` / `ip addr`).
+2. Press the phone button in the header and scan the QR code.
+3. Phones allow the microphone only over **https**. The app also listens on `https://<LAN-IP>:8443` with a
+   self-signed certificate, generated once into the cache volume. Accept the warning once. Upload works over http.
+4. Outside Docker: `QIRAATI_HTTPS_PORT=8443 HOST=0.0.0.0 qiraati-web` (needs `pip install -e ".[lan]"`).
+5. Allow ports 8000 and 8443 on private networks in the firewall.
+
+## Share the image
+
+```bash
+docker compose build && mkdir -p dist
+docker save qiraati:cpu -o dist/qiraati-cpu.tar             # receiver: docker load -i qiraati-cpu.tar
+docker tag qiraati:cpu ghcr.io/<org>/qiraati:1.2.0 && docker push ghcr.io/<org>/qiraati:1.2.0   # or a registry
+```
+
+The image does not contain:
+- the model weights;
+- reciter audio;
+- calibration artifacts.
+
+[docs/TEAM_HANDOFF.md](docs/TEAM_HANDOFF.md) shows how to ship the model cache with the image for offline use.
+
+## Local development
+
+```bash
+pip install -e ".[web,model,test]" && pip install --no-deps quran-muaalem==0.4.2
+pytest -q                                # fast tier (~4 min on Windows)
+pytest -q --tier slow                    # + cross-validated calibration, whole-Quran sweeps (~1 h)
+QIRAATI_BACKEND=synthetic qiraati-web    # UI work without the model
+python scripts/freeze_hafs.py --check    # Hafs v1 baseline still byte-identical?
+```
 
 ```python
-from qiraati.readings.warsh_azraq.text import build_warsh_drill_reference
-from tajweed_eval.rules import WARSH_AZRAQ
-from tajweed_eval.rules.extended import tag_all
-
-ref = build_warsh_drill_reference(23, 1)           # Warsh (Madani) numbering: قَدَ اَفْلَحَ اَ۬لْمُومِنُونَ
-for s in tag_all(ref, profile=WARSH_AZRAQ):
-    print(s.rule.value, ref.words[s.word], sorted(map(str, s.allowed)))
+from qiraati.engine import Engine
+import soundfile as sf
+wave, sr = sf.read("recitation.wav")                       # 16 kHz mono
+r = Engine().assess(wave, 48, 10, "auto")                  # or hafs / warsh / shuba
+print(r["detection"]["detected"], r["metrics"])
+for it in r["items"]:
+    if it["state"] in ("needs_correction", "likely_needs_correction"):
+        print(it["word"], it["rule_name_en"], it["expected_en"], "|", it["recited_en"], it["t_start"], it["tip_en"])
 ```
 
-Heavy runs (Stage 2 audio, Stage 3 calibration, Warsh calibration) go to `runs/<profile>/<UTC>-<commit>/` with a
-`MANIFEST.json`, locally or on Colab (`QIRAATI_RUNS_ROOT`): `python scripts/run_stage3_colab.py --synthetic`.
-The notebook runner is `notebooks/tajweed_pipeline.ipynb`.
+Configuration is through environment variables:
+
+| Variable | Default | Meaning |
+|---|---|---|
+| `QIRAATI_BACKEND` | `muaalem` | `synthetic`: UI demo; never listens |
+| `QIRAATI_DEVICE` | auto | `cpu` or `cuda` |
+| `QIRAATI_CACHE` | `qiraati_cache` | posterior cache |
+| `QIRAATI_HAFS_JUDGE` | `notebooks/stage3_out/judge.json` | calibrated Hafs judge |
+| `QIRAATI_CAL_DIR` | `runs/` (`/data/cal` in Docker) | calibration-gate artifacts `cal_<riwayah>.json`; non-Hafs judges in `judges/` |
+| `QIRAATI_JUDGE_DIR` | `<cal dir>/judges` | Warsh / Shu'bah judges (registry file names) |
+| `QIRAATI_REFERENCE_AUDIO` | `on` | `off`: no reciter clips (no downloads) |
+| `QIRAATI_HTTPS_PORT` | unset (`8443` in Docker) | also serve https with a self-signed certificate (phone microphones) |
+| `QIRAATI_LAN_HOST` | auto | the LAN address shown in the phone dialog / QR (required in Docker) |
+| `QIRAATI_PRELOAD` | `1` | load the model at startup |
+| `QIRAATI_WORKERS` | `1` | concurrent assessments |
+| `QIRAATI_MAX_SECONDS` | `120` | maximum recording length |
+| `QIRAATI_MAX_UPLOAD_MB` | `25` | maximum upload size |
+| `HF_HOME` | `~/.cache/huggingface` | model weights |
+
+## HTTP API
+
+Interactive docs are at `/api/docs`.
+
+| Endpoint | |
+|---|---|
+| `GET /api/health` | model state (`idle` / `loading` / `ready` / `error` / `synthetic`), device, limits |
+| `GET /api/readings` | the assessable readings, with maturity and numbering |
+| `GET /api/surahs` | 114 surahs: Arabic and English names, Kufan and Madani ayah counts |
+| `GET /api/ayah?sura&aya&reading` | the words of an ayah in a reading, and its ayah in the other count |
+| `GET /api/rules?reading` | the Ahkam catalog (AR / EN names, descriptions, tips) and madd lengths per reading |
+| `POST /api/assess` | multipart `audio`, `sura`, `aya`, `reading` (`auto` / `hafs` / `warsh` / `shuba`), optional `age`, `gender`, `mode` (`gentle` / `standard` / `strict` sensitivity), `policy` (`practice` / `strict`); the response carries `gate` |
+| `GET /api/gate` | calibration-gate state, reasons and metrics per reading |
+| `GET /api/reference?sura&aya&reading` | the expert reciter clip for an ayah, per-word times, and a notice (fallback / unavailable) |
+| `GET /api/reference/audio?sura&aya&reading` | the cached reciter MP3 |
+| `GET /api/lan` | LAN URLs and QR codes for phones |
+
+Errors are returned as JSON: 413 too large or too long, 415 unreadable audio, 422 bad request (with a reason),
+503 model unavailable.
+
+## 1.2.0: calibration gate, reciter replay, evaluation, phones
+
+- **Calibration gate** (`qiraati/gate.py`, `qiraati cal …`):
+  - strict red only with a signed-off, threshold-passing, tamper-evident artifact;
+  - a *Calibrating / Unverified* banner and badges everywhere else.
+- **Practice / Strict** feedback modes in the API and the UI.
+- **Expert reciter replay** (`qiraati/reference.py`):
+  - real EveryAyah recordings, aligned word by word by the same engine;
+  - a Shu'bah fallback limited to identical words;
+  - Warsh numbering handled; no clip for 55:63.
+- **Evaluation kit** (`qiraati/evalkit.py`, `qiraati eval …`):
+  - 129 real-audio cases;
+  - per-reading accuracy, P/R/F1, latency p50/p95;
+  - a concurrency and cache check.
+- **Recalibration pipeline** for all three readings (`qiraati/recal.py`, `scripts/colab_calibrate.py`, Colab
+  notebook). Warsh and Shu'bah judges load from the calibration folder.
+- **UI:**
+  - the ayah stage with word-by-word correction cards;
+  - a dashboard tab;
+  - a phone dialog with QR codes;
+  - https for phone microphones;
+  - a phone-width layout;
+  - elapsed / ETA progress;
+  - an AI-model disclosure (QML-1.0).
+- **Speed:** a warm-up forward pass at startup, on top of silence trimming, the atomic posterior cache and bounded
+  workers.
+- **Fixes:**
+  - `rules_version` now orders files as Linux does: Windows sorted them case-insensitively, so the hash differed
+    across platforms;
+  - the Warsh EveryAyah URLs in `examples/warsh_calibration` pointed at 404s (the folders live under
+    `data/warsh/`).
+- **Decision memo** (models, datasets, licences): [docs/DECISION_MEMO.md](docs/DECISION_MEMO.md).
+
+## 1.1.0: the Qiraati app
+
+The release adds the app, the Shu'bah plugin and the reading-aware engine, and fixes issues found in an audit
+with real recitations (Husary, Hafs; Dosary, Warsh):
+
+- **`rules_version` was CRLF-sensitive.** A Windows checkout hashed differently from Linux and Colab, so every
+  assessment said *recalibrate*. Line endings are now normalised and `__pycache__` is ignored.
+- **The model hook raced.** A forward hook on the shared model could capture another request's output. Forwards
+  are now serialised under `inference_mode`.
+- **The posterior cache leaked file handles** (the npz was never closed), wrote non-atomically, and crashed on a
+  corrupt file. It now closes the file, writes atomically (`os.replace`), and treats a corrupt file as a cache
+  miss.
+- **`load_wave` crashed on Windows** (NamedTemporaryFile) and with a path but no bytes. It now also rejects
+  empty audio.
+- **`assess()` always fed Hafs text to the model's sifa heads**, whatever the reading. It now takes the reading's
+  reference (`model_ref_fn`) and refuses to assess another reading without one.
+- **Tafkheem false positives.** The tafkheem head's third class, *lowest-degree heaviness* (خِ, قِ), was
+  dropped, so correct isti'la letters with kasra read as *light*. It is now counted as heavy.
+- **Uncalibrated heavy / light hints** backed by a single cue are now withdrawn. The head alone misread the lam
+  of the Name on expert recitations.
+- **Boundary bleed.** Greedy decoding caught the neighbour's sound at a word edge (وَمَآ heard as «وَمَااااء»
+  before أُنزِلَ), and expert recitations were reported as lahn jali. Neighbour sounds are now dropped, but only
+  when they match the neighbour.
+- **Missed stops.** A pause whose word end the aligner had stretched into the silence (a silah dropped at a stop)
+  was ignored. It is now a stop.
+- **Packaging.** Data files read at runtime (golden ayat, hamzat al-wasl, Warsh texts, web assets) were
+  missing from non-editable installs.
+- **Dependencies.** quran-muaalem pins nemo-toolkit and quran-transcript ≥ 0.7.4. It is installed `--no-deps`
+  against the pinned quran-transcript 0.7.2.
+- **Timestamps** are reported in the caller's audio (input trimming is undone), and the Shu'bah reference keeps
+  sakt in the model vocabulary.
+
+Already in place before this release and verified in the audit:
+- **Class imbalance and overfitting:** per-rule conformal pools, speaker-grouped cross-validation, and
+  L2-regularised logistic scores.
+- **Noisy audio:** the pre-flight gate checks SNR, clipping, truncation and speech fraction.
+- **Resampling:** to 16 kHz mono with `resample_poly`; the browser resamples to the same format.
 
 ## Roadmap & reviewer sign-off
 
 | Item | State |
 |---|---|
 | Hafs v1 freeze, guardrails, test tiers, run manifests | ✅ done |
-| Reading layer: dispatch, `Phonetizer`, `ReadingRule`, registry (Hafs, Warsh, 18 planned riwayat of the Ten) | ✅ done |
-| Warsh text, provenance, licence note, drill ayat (37 items / 34 ayat) | ✅ done · drill ayat **pending review** |
-| Warsh dabt mapping R1–R12 + derived site table | ✅ implemented · **pending sign-off** ([DABT.md](qiraati/readings/warsh_azraq/DABT.md)) |
-| Warsh rule set (shared + 9 Warsh rules) | ✅ tagged · `(verify)` items in [rules_registry.py](qiraati/readings/warsh_azraq/rules_registry.py) **pending review** |
-| Warsh phonetic layer (hypotheses for Warsh rules) | ⏳ next |
-| Warsh alignment benchmark, labelled data, `judge_warsh_v1.json` calibration | ⏳ planned: until then Warsh stays drill-only |
-| Further riwayat (Qalun first) via the same plug-in pattern | ⏳ planned |
+| Reading layer: dispatch, `Phonetizer`, `ReadingRule`, registry (Hafs, Warsh, Shu'bah, 17 planned) | ✅ done |
+| Warsh text, dabt mapping, rule set, phonetic layer, alignment benchmark | ✅ implemented · `(verify)` items **pending review** |
+| Shu'bah plugin (farsh, idraj, imala) | ✅ implemented · **pending review** ([SHUBA_RULES.md](qiraati/readings/shuba_shatibiyya/SHUBA_RULES.md)) |
+| Web app, Docker, qira'ah detection, GoP | ✅ done |
+| Calibration gate, strict / practice modes, reciter replay, evaluation kit, phone access | ✅ done (1.2.0) |
+| Recalibrate the Hafs judge on the current rules (its rules hash matches no commit), then reviewer sign-off | ⏳ `scripts/colab_calibrate.py hafs` on Colab |
+| Labelled Warsh / Shu'bah data → `judge_warsh_v1.json`, `judge_shuba_v1.json` | ⏳ planned: until then both stay drill-only |
+| Detection temperature and madd hint margins tuned on labelled readings | ⏳ planned |
 
-The Warsh text is used for internal research and academic evaluation; check with KFGQPC before any public
+The Warsh text is used for internal research and academic evaluation. Check with KFGQPC before any public
 redistribution ([source.json](qiraati/readings/warsh_azraq/data/source.json)).
 
 ## Key documents
 
-- [WARSH_RULES.md](qiraati/readings/warsh_azraq/WARSH_RULES.md): every Warsh rule, how it is tagged, and its judging status
+- [WARSH_RULES.md](qiraati/readings/warsh_azraq/WARSH_RULES.md) and [SHUBA_RULES.md](qiraati/readings/shuba_shatibiyya/SHUBA_RULES.md): every reading rule, how it is tagged, and its status
 - [DABT.md](qiraati/readings/warsh_azraq/DABT.md): the KFGQPC dabt mapping, checks, and sign-off table
 - [rules_registry.py](qiraati/readings/warsh_azraq/rules_registry.py): Warsh allowed values and exception lists
-- [drill_ayat.json](qiraati/readings/warsh_azraq/drills/drill_ayat.json): reviewer drill set
+- [docs/DECISION_MEMO.md](docs/DECISION_MEMO.md): models, datasets and licences · [docs/READINESS.md](docs/READINESS.md): per-reading readiness and verification · [docs/TEAM_HANDOFF.md](docs/TEAM_HANDOFF.md): run, phones, image export, recalibration, commits · [docs/DATASETS.md](docs/DATASETS.md): Warsh / Shu'bah dataset selection matrix, intake (`qiraati data …`) and the staged plan · [docs/ANNOTATION_GUIDELINES.md](docs/ANNOTATION_GUIDELINES.md): blind labelling of Warsh / Shu'bah learner recordings
 - [docs/](docs/README.md): documentation index · [AUDIT.md](AUDIT.md): engine audit notes
 - Hafs freeze: [baselines/hafs_v1](tajweed_eval/eval/baselines/hafs_v1/MANIFEST.json)
 

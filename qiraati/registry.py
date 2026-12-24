@@ -17,6 +17,7 @@ from types import MappingProxyType
 from tajweed_eval.rules import HAFS_SHATIBIYYA, HAFS_TAYYIBA, HAFS_TAYYIBA_QASR, PROFILES, WARSH_AZRAQ, Profile
 from tajweed_eval.rules.catalog import CALIBRATED, tier_ceiling
 
+from .readings.shuba_shatibiyya.rules import SHUBA_SHATIBIYYA
 from .schema import STATUSES
 
 HAFS_JUDGE = "judge.json"
@@ -73,7 +74,6 @@ _PLANNED = (  # (name, riwayah, tariq, qari, rawi): the Ten via ash-Shatibiyya (
     ("susi_shatibiyya", "susi", "shatibiyya", "أبو عمرو", "السوسي"),
     ("hisham_shatibiyya", "hisham", "shatibiyya", "ابن عامر", "هشام"),
     ("ibn_dhakwan_shatibiyya", "ibn_dhakwan", "shatibiyya", "ابن عامر", "ابن ذكوان"),
-    ("shuba_shatibiyya", "shuba", "shatibiyya", "عاصم", "شعبة"),
     ("khalaf_an_hamza_shatibiyya", "khalaf_an_hamza", "shatibiyya", "حمزة", "خلف"),
     ("khallad_shatibiyya", "khallad", "shatibiyya", "حمزة", "خلاد"),
     ("abu_al_harith_shatibiyya", "abu_al_harith", "shatibiyya", "الكسائي", "أبو الحارث"),
@@ -96,6 +96,10 @@ _SPECS = (
     ReadingSpec("warsh_azraq", "warsh", "azraq", "نافع", "ورش", "uncalibrated_drill_only", WARSH_AZRAQ,
                 "judge_warsh_v1.json", default_status="uncalibrated_drill_only", plugin="qiraati.readings.warsh_azraq",
                 notes="profile values marked (verify) await reviewer sign-off; no Warsh judge calibrated yet"),
+    ReadingSpec("shuba_shatibiyya", "shuba", "shatibiyya", "عاصم", "شعبة", "uncalibrated_drill_only",
+                SHUBA_SHATIBIYYA, judge_filename("shuba", "shatibiyya"), aliases=("shubah", "shuba"),
+                default_status="uncalibrated_drill_only", plugin="qiraati.readings.shuba_shatibiyya",
+                notes="Hafs text + farsh table (verify) + idraj; no Shu'bah judge calibrated yet"),
     *(ReadingSpec(n, r, t, q, w, "planned") for n, r, t, q, w in _PLANNED),
 )
 

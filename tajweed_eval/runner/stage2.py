@@ -73,17 +73,44 @@ QDAT_5_109 = Benchmark(
 # ---------------------------------------------------------------- audio and passages
 
 def load_wave(a: dict) -> np.ndarray:
-    """A datasets Audio(decode=False) dict -> mono float32 at 16 kHz."""
+    """A datasets Audio(decode=False) dict ({"bytes": ..., "path": ...}) -> mono float32 at 16 kHz.
+
+    soundfile first (from memory, then from a temporary file named with the upload's extension, which libsndfile
+    needs for an MP3 that starts with padding); librosa (audioread / ffmpeg) last. The fallback used to write
+    `bytes` into a NamedTemporaryFile and reopen it by name while still open, which fails on Windows (the file is
+    locked), and crashed with a TypeError when only a path was given (bytes None)."""
     from scipy.signal import resample_poly
-    b = a.get("bytes")
+    b, path = a.get("bytes"), a.get("path")
+    if b is None and not path:
+        raise ValueError("audio dict has neither bytes nor path")
+    import soundfile as sf
+
+    def _from_file(read):
+        if b is None:
+            return read(path)
+        fd, tmp = tempfile.mkstemp(suffix=os.path.splitext(path or "x.wav")[1] or ".wav")
+        try:
+            with os.fdopen(fd, "wb") as f:
+                f.write(b)
+            return read(tmp)
+        finally:
+            try:
+                os.unlink(tmp)
+            except OSError:
+                pass
+
     try:
-        import soundfile as sf
-        w, sr = sf.read(io.BytesIO(b) if b is not None else a["path"], dtype="float32", always_2d=False)
+        w, sr = sf.read(io.BytesIO(b) if b is not None else path, dtype="float32", always_2d=False)
     except Exception:
-        import librosa
-        with tempfile.NamedTemporaryFile(suffix=os.path.splitext(a.get("path") or "x.wav")[1]) as f:
-            f.write(b); f.flush(); w, sr = librosa.load(f.name, sr=None, mono=True)
+        try:      # from a file, libsndfile can use the extension: an MP3 with leading padding has no sniffable header
+            w, sr = _from_file(lambda p: sf.read(p, dtype="float32", always_2d=False))
+        except Exception:
+            import librosa
+            w, sr = _from_file(lambda p: librosa.load(p, sr=None, mono=True))
+    w = np.asarray(w, np.float32)
     w = w.mean(1) if w.ndim > 1 else w
+    if not len(w):
+        raise ValueError("audio has no samples")
     return (resample_poly(w, SR, sr) if sr != SR else w).astype(np.float32)
 
 
@@ -198,12 +225,16 @@ def process_clip(cid: str, post: Posteriors, layers: dict, bench: Benchmark,
         if len(chunks) != len(cuts) - 1:
             raise RuntimeError(f"{len(chunks)} chunks for {len(cuts) - 1} audio parts")
         parts = [(v, slice_posteriors(post, cuts[i], cuts[i + 1])) for i, v in enumerate(chunks)]
+        frame0 = cuts[:-1]
     else:
         parts = [(next(v for v in ref.pause_variants if v.first_word == first and v.last_word == last), post)]
+        frame0 = [0]
     prior = clip_tempo if clip_tempo.tier < 3 else None
     rows, flags = [], set()
     lahn, integ_err = [], []
-    for v, p in parts:
+    words = []
+    for (v, p), f0 in zip(parts, frame0):
+        part_start = len(rows)
         lay = _layer(ref, v.first_word, v.last_word)
         slots = tag(ref, v.first_word, v.last_word, v.stop, profile)
         groups = group_overlaps(ref, slots)
@@ -248,10 +279,48 @@ def process_clip(cid: str, post: Posteriors, layers: dict, bench: Benchmark,
                          **{k: v for k, v in r.values.items() if not isinstance(v, (list, dict, tuple))}})
         if EXTENDED:
             rows += _extended_rows(cid, ref, v, lay, p, ctx, profile, integ, core_by_unit, letters)
+        _add_times(rows[part_start:], ref, lay, ctx.alignment, f0, post)
+        try:                                         # word timing + GoP: descriptive, never blocks a clip
+            from ..acoustic.gop import word_report
+            rep = word_report(ref, lay, ctx.alignment, p.phonemes, p.vocab, f0, post.fps, post.offset_s,
+                              span_in_layer)
+            for wr in rep:
+                wi = integ.get(wr["word"])
+                wr.update(integrity=wi.status if wi is not None else "",
+                          letter_conf=_round(letters.get(wr["word"], np.nan)), chunk=f"{v.first_word}-{v.last_word}")
+            words += rep
+        except Exception as ex:                      # pragma: no cover - recorded, not raised
+            integ_err.append(f"gop {type(ex).__name__}: {ex}"[:200])
     clip.update({"n_chunks": len(parts), "clip_flags": ",".join(sorted(flags)),
                  "lahn_jali": json.dumps(lahn, ensure_ascii=False), "n_lahn_jali_words": len(lahn),
-                 "integrity_error": ";".join(integ_err)})
+                 "integrity_error": ";".join(integ_err),
+                 "words": json.dumps(words, ensure_ascii=False),
+                 "audio_duration_s": round(float(post.orig_dur_s), 3)})
     return rows, clip
+
+
+def _round(x, n: int = 4):
+    try:
+        x = float(x)
+    except (TypeError, ValueError):
+        return None
+    return round(x, n) if np.isfinite(x) else None
+
+
+def _add_times(rows: list[dict], ref: Reference, lay, al: Alignment, frame0: int, post: Posteriors) -> None:
+    """t_start / t_end (seconds of the original recording) for each slot row of one chunk, from its own phoneme span
+    in the chunk's forced alignment. NaN when the slot has no phoneme span (a fully deleted or unmapped unit)."""
+    from ..acoustic.gop import span_times
+    for r in rows:
+        t = None
+        try:
+            sp = span_in_layer(ref, lay, (int(r["unit0"]), int(r["unit1"])))
+            if sp and sp[1] > sp[0]:
+                t = span_times(al, sp[0], sp[1] - 1, frame0, post.fps, post.offset_s)
+        except Exception:                            # timing is metadata: a slot without it is still scored
+            t = None
+        r["t_start"] = round(t[0], 3) if t else np.nan
+        r["t_end"] = round(t[1], 3) if t else np.nan
 
 
 def _extended_rows(cid, ref, v, lay, p, ctx, profile, integ, core_by_unit, letters) -> list[dict]:

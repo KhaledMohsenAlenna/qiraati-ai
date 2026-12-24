@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qiraati · قراءتي</title>
+  <meta name="description" content="Qur'an recitation, qira'at and tajweed feedback">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f766e'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='white' font-family='serif'%3Eق%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">ق</div>
+    <div>
+      <div class="brand-name" data-i18n="app_name">Qiraati</div>
+      <div class="brand-sub" data-i18n="app_tagline">Recitation & tajweed feedback</div>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" class="tab active" data-view="practice" aria-selected="true" data-i18n="tab_practice">Practice</button>
+    <button role="tab" class="tab" data-view="dashboard" aria-selected="false" data-i18n="tab_dashboard">Dashboard</button>
+    <button role="tab" class="tab" data-view="rules" aria-selected="false" data-i18n="tab_rules">Ahkam reference</button>
+  </nav>
+  <div class="top-actions">
+    <span id="modelPill" class="pill" title=""><span class="dot"></span><span id="modelText">…</span></span>
+    <button id="phoneBtn" class="icon-btn" aria-label="Open on a phone" title="Open on a phone">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm0 3v13h10V5H7zm5 14.2a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg>
+    </button>
+    <button id="langBtn" class="icon-btn" aria-label="Language">EN</button>
+    <button id="themeBtn" class="icon-btn" aria-label="Theme">
+      <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ======================= practice ======================= -->
+  <section id="view-practice" class="view">
+    <div id="demoBanner" class="banner warn" hidden data-i18n="demo_banner">Demo mode: the speech model is not loaded; results are synthesised from the expected text and do not reflect your audio.</div>
+
+    <div class="grid-top">
+      <div class="card" id="selectCard">
+        <h2 class="card-title" data-i18n="choose">Choose the ayah</h2>
+        <div class="form-grid">
+          <label class="field span2">
+            <span data-i18n="reading">Qira'ah (reading)</span>
+            <select id="readingSel"></select>
+          </label>
+          <label class="field span2">
+            <span data-i18n="surah">Surah</span>
+            <select id="surahSel"></select>
+          </label>
+          <label class="field">
+            <span data-i18n="ayah">Ayah</span>
+            <select id="ayahSel"></select>
+          </label>
+          <label class="field span2">
+            <span data-i18n="policy">Feedback</span>
+            <select id="policySel">
+              <option value="practice" selected data-i18n="policy_practice">Practice: hints only</option>
+              <option value="strict" data-i18n="policy_strict">Strict: verified errors in red</option>
+            </select>
+          </label>
+          <label class="field">
+            <span data-i18n="mode">Sensitivity</span>
+            <select id="modeSel">
+              <option value="gentle" data-i18n="mode_gentle">Gentle</option>
+              <option value="standard" selected data-i18n="mode_standard">Standard</option>
+              <option value="strict" data-i18n="mode_strict">Strict</option>
+            </select>
+          </label>
+          <details class="span2 more">
+            <summary data-i18n="reciter">About the reciter (optional)</summary>
+            <div class="form-grid inner">
+              <label class="field">
+                <span data-i18n="age">Age</span>
+                <input id="ageInp" type="number" min="3" max="120" inputmode="numeric" placeholder="—">
+              </label>
+              <label class="field">
+                <span data-i18n="voice">Voice</span>
+                <select id="genderSel">
+                  <option value="m" data-i18n="male">Male</option>
+                  <option value="f" data-i18n="female">Female</option>
+                </select>
+              </label>
+            </div>
+          </details>
+        </div>
+        <p id="readingNote" class="muted small"></p>
+        <div id="gateNote" class="gate-note"></div>
+      </div>
+
+      <div class="card ayah-card">
+        <div class="ayah-head">
+          <h2 class="card-title" id="ayahTitle"></h2>
+          <span id="ayahEquiv" class="muted small"></span>
+        </div>
+        <div id="ayahText" class="quran" lang="ar" dir="rtl" aria-live="polite"></div>
+        <div class="legend" id="legend" hidden>
+          <span class="lg s-needs_correction" data-i18n="st_needs_correction">Needs correction</span>
+          <span class="lg s-likely_needs_correction" data-i18n="st_likely_needs_correction">Practice hint</span>
+          <span class="lg s-uncertain" data-i18n="st_uncertain">Not sure</span>
+          <span class="lg s-correct" data-i18n="st_correct">Correct</span>
+          <span class="lg s-lahn" data-i18n="st_lahn">Letter error</span>
+        </div>
+        <div id="gateStrip" class="banner warn gate-strip" hidden></div>
+        <div id="inlineFix" class="inline-fix" hidden aria-live="polite">
+          <div class="fix-head">
+            <h3 class="card-title" data-i18n="fix_title">Corrections, word by word</h3>
+            <span id="refStatus" class="muted small"></span>
+          </div>
+          <div id="fixList" class="fix-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card audio-card">
+      <div class="audio-row">
+        <button id="recBtn" class="btn rec">
+          <span class="rec-dot"></span><span id="recLabel" data-i18n="record">Record</span>
+          <span id="recTime" class="rec-time" hidden>0:00</span>
+        </button>
+        <label class="btn ghost" id="uploadLbl">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M5 20h14v-2H5v2zm7-18-5.5 5.5 1.4 1.4L11 5.8V16h2V5.8l3.1 3.1 1.4-1.4L12 2z"/></svg>
+          <span data-i18n="upload">Upload MP3 / WAV</span>
+          <input id="fileInp" type="file" accept="audio/*,.wav,.mp3,.flac,.ogg,.m4a,.webm" hidden>
+        </label>
+        <button id="playBtn" class="btn ghost" disabled>
+          <svg class="i-play" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+          <svg class="i-stop" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M6 6h12v12H6z"/></svg>
+          <span data-i18n="play">Play</span>
+        </button>
+        <span id="audioInfo" class="muted small"></span>
+        <span class="grow"></span>
+        <button id="analyzeBtn" class="btn primary" disabled>
+          <span data-i18n="analyze">Analyze recitation</span>
+        </button>
+      </div>
+      <div id="dropZone" class="wave-wrap" tabindex="0" aria-label="waveform">
+        <canvas id="wave"></canvas>
+        <div id="waveEmpty" class="wave-empty" data-i18n="wave_empty">Record or drop an audio file here</div>
+      </div>
+      <div id="micHelp" class="banner info" hidden></div>
+      <div id="progress" class="progress" hidden>
+        <div class="spinner"></div>
+        <div>
+          <div class="progress-line"><span id="progressText" class="progress-text"></span><span id="progressTime" class="progress-time"></span></div>
+          <div class="bar"><div id="progressBar"></div></div>
+        </div>
+      </div>
+      <div id="errorBox" class="banner error" hidden role="alert"></div>
+    </div>
+
+    <!-- ======================= results ======================= -->
+    <section id="results" hidden aria-live="polite">
+      <div id="resultBanners"></div>
+
+      <div class="metrics">
+        <div class="metric" id="m-accuracy">
+          <div class="ring"><svg viewBox="0 0 36 36"><circle class="trk" cx="18" cy="18" r="15.9"/><circle class="val" cx="18" cy="18" r="15.9"/></svg><span class="num"></span></div>
+          <div><div class="m-label" data-i18n="m_accuracy">Overall accuracy</div><div class="m-sub" data-i18n="m_accuracy_sub">words read as written</div></div>
+        </div>
+        <div class="metric" id="m-match">
+          <div class="ring"><svg viewBox="0 0 36 36"><circle class="trk" cx="18" cy="18" r="15.9"/><circle class="val" cx="18" cy="18" r="15.9"/></svg><span class="num"></span></div>
+          <div><div class="m-label" data-i18n="m_match">Qira'ah match</div><div class="m-sub" id="m-match-sub"></div></div>
+        </div>
+        <div class="metric" id="m-tajweed">
+          <div class="ring"><svg viewBox="0 0 36 36"><circle class="trk" cx="18" cy="18" r="15.9"/><circle class="val" cx="18" cy="18" r="15.9"/></svg><span class="num"></span></div>
+          <div><div class="m-label" data-i18n="m_tajweed">Tajweed compliance</div><div class="m-sub" data-i18n="m_tajweed_sub">of the rules we could judge</div></div>
+        </div>
+        <div class="metric" id="m-gop">
+          <div class="ring"><svg viewBox="0 0 36 36"><circle class="trk" cx="18" cy="18" r="15.9"/><circle class="val" cx="18" cy="18" r="15.9"/></svg><span class="num"></span></div>
+          <div><div class="m-label" data-i18n="m_gop">Pronunciation (GoP)</div><div class="m-sub" data-i18n="m_gop_sub">goodness of pronunciation</div></div>
+        </div>
+      </div>
+
+      <div class="grid-res">
+        <div class="card">
+          <h3 class="card-title" data-i18n="detect_title">Qira'ah detection</h3>
+          <div id="detectBody"></div>
+        </div>
+        <div class="card">
+          <h3 class="card-title" data-i18n="summary_title">Summary</h3>
+          <div id="summaryBody" class="summary"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="table-head">
+          <h3 class="card-title" data-i18n="violations">Findings</h3>
+          <div class="segctl" role="radiogroup">
+            <button class="seg-btn active" data-filter="issues" data-i18n="f_issues">Needs attention</button>
+            <button class="seg-btn" data-filter="all" data-i18n="f_all">All rules</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="vt">
+            <thead><tr>
+              <th data-i18n="c_word">Word</th>
+              <th data-i18n="c_rule">Rule</th>
+              <th data-i18n="c_expected">Expected</th>
+              <th data-i18n="c_recited">Heard</th>
+              <th data-i18n="c_time">Time</th>
+              <th data-i18n="c_reciter">Reciter</th>
+              <th data-i18n="c_status">Status</th>
+              <th data-i18n="c_tip">How to fix</th>
+            </tr></thead>
+            <tbody id="vtBody"></tbody>
+          </table>
+        </div>
+        <p id="vtEmpty" class="empty" hidden></p>
+      </div>
+
+      <details class="card notes-card">
+        <summary data-i18n="tech">Technical details</summary>
+        <div id="techBody" class="tech"></div>
+      </details>
+    </section>
+  </section>
+
+  <!-- ======================= dashboard ======================= -->
+  <section id="view-dashboard" class="view" hidden>
+    <div class="kpis">
+      <div class="kpi"><div class="kpi-label" data-i18n="k_sessions">Sessions</div><div class="kpi-val" id="kSessions">—</div><div class="kpi-sub" id="kSessionsSub"></div></div>
+      <div class="kpi"><div class="kpi-label" data-i18n="k_accuracy">Average accuracy</div><div class="kpi-val" id="kAccuracy">—</div><div class="kpi-sub" data-i18n="k_accuracy_sub">words read as written</div></div>
+      <div class="kpi"><div class="kpi-label" data-i18n="k_tajweed">Average tajweed</div><div class="kpi-val" id="kTajweed">—</div><div class="kpi-sub" data-i18n="k_tajweed_sub">rules judged correct</div></div>
+      <div class="kpi"><div class="kpi-label" data-i18n="k_latency">Analysis time (median)</div><div class="kpi-val" id="kLatency">—</div><div class="kpi-sub" id="kLatencySub"></div></div>
+    </div>
+    <div class="grid-res">
+      <div class="card">
+        <h2 class="card-title" data-i18n="d_breakdown">By reading: average accuracy</h2>
+        <div id="breakdown" class="breakdown"></div>
+      </div>
+      <div class="card">
+        <h2 class="card-title" data-i18n="d_gate">Calibration gate</h2>
+        <p class="muted small" data-i18n="d_gate_intro">Red (strict) errors appear only for a reading whose calibration is measured and signed off by a reviewer.</p>
+        <div id="gateList" class="gate-list"></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="table-head">
+        <h2 class="card-title" data-i18n="d_recent">Recent sessions</h2>
+        <button id="clearHist" class="btn ghost small-btn" data-i18n="d_clear">Clear history</button>
+      </div>
+      <p class="muted small" data-i18n="d_local">Kept only in this browser.</p>
+      <div class="table-wrap">
+        <table class="vt">
+          <thead><tr>
+            <th data-i18n="c_when">When</th><th data-i18n="c_ayah">Ayah</th><th data-i18n="c_reading">Reading</th>
+            <th data-i18n="m_accuracy">Accuracy</th><th data-i18n="m_tajweed">Tajweed</th><th data-i18n="c_issues">To review</th>
+            <th data-i18n="c_mode">Feedback</th><th data-i18n="t_timing">Analysis time</th>
+          </tr></thead>
+          <tbody id="histBody"></tbody>
+        </table>
+      </div>
+      <p id="histEmpty" class="empty" data-i18n="d_empty">No sessions yet: analyse a recitation and it will appear here.</p>
+    </div>
+  </section>
+
+  <!-- ======================= ahkam reference ======================= -->
+  <section id="view-rules" class="view" hidden>
+    <div class="card">
+      <div class="table-head">
+        <h2 class="card-title" data-i18n="rules_title">Ahkam covered</h2>
+        <label class="field inline">
+          <span data-i18n="reading">Qira'ah</span>
+          <select id="rulesReadingSel"></select>
+        </label>
+      </div>
+      <p class="muted" data-i18n="rules_intro">Every rule the app can check, grouped as a teacher would teach them, with what each reading expects.</p>
+      <div id="rulesBody"></div>
+    </div>
+    <div class="card">
+      <h2 class="card-title" data-i18n="madd_title">Madd lengths by reading (counts)</h2>
+      <div class="table-wrap"><table class="vt" id="maddTable"></table></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span data-i18n="footer">Feedback is a study aid, not a ruling: always learn with a qualified teacher.</span>
+</footer>
+
+<div id="toast" class="toast" role="status" hidden></div>
+<dialog id="phoneDlg" class="dlg">
+  <div class="dlg-head"><h2 class="card-title" data-i18n="phone_title">Open on a phone</h2>
+    <button class="icon-btn" id="phoneClose" aria-label="Close">✕</button></div>
+  <div id="phoneBody"></div>
+</dialog>
+<script src="/static/app.js" defer></script>
+</body>
+</html>

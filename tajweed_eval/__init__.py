@@ -1,6 +1,6 @@
 """tajweed_eval: recitation assessment on top of quran-muaalem.
 Layers: text -> rules -> acoustic -> features -> judge -> eval; assess() runs them end to end."""
-__version__ = "1.0.0"
+__version__ = "1.2.0"          # kept equal to pyproject.toml (test_version_sync)
 
 
 def assess(*args, **kwargs):

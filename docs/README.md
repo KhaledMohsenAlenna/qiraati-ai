@@ -11,3 +11,9 @@
 | [../tajweed_eval/eval/baselines/hafs_v1/MANIFEST.json](../tajweed_eval/eval/baselines/hafs_v1/MANIFEST.json) | Hafs v1 freeze: hashes and headline metrics |
 | [../AUDIT.md](../AUDIT.md) | Engine audit notes |
 | [stage1_rule_counts.csv](stage1_rule_counts.csv), [stage1_overlap_clusters.csv](stage1_overlap_clusters.csv) | Stage 1 Hafs rule statistics |
+| [DECISION_MEMO.md](DECISION_MEMO.md) | Models, datasets and licences behind release 1.2 |
+| [READINESS.md](READINESS.md) | Per-reading readiness, real-reciter evaluation, latency, verification, Warsh / Shu'bah evidence requirements |
+| [DATASETS.md](DATASETS.md) | Hugging Face / Kaggle dataset audit: selection matrix, intake (`qiraati data`) and the staged Warsh / Shu'bah plan |
+| [ANNOTATION_GUIDELINES.md](ANNOTATION_GUIDELINES.md) | Blind labelling of Warsh and Shu'bah learner recordings |
+| [TEAM_HANDOFF.md](TEAM_HANDOFF.md) | Run, phones, image export, Colab recalibration, commits |
+| [../examples/datasets/README.md](../examples/datasets/README.md) | Intake manifest and labels templates |

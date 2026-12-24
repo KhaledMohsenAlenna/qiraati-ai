@@ -27,6 +27,7 @@ from ..acoustic.vocab import FATHA_MOMALA, HAMZA_MOSAHALA, MADD_TOKENS, MEEM_MOK
 LJ_MARGIN = 4.0          # nats: the heard word must explain the frames this much better than the written word
 INS_MIN_FRAMES = 4       # garbage frames before a word that count as an inserted / repeated sound
 CONTEXT = 1              # reference tokens of context on each side of the word window
+BLEED_PAD_FRAMES = (2, 4)  # frames a word's window is widened by when its edge sound fell just outside (verify on M2)
 OK, LAHN_JALI, NOT_ASSESSED = "ok", "lahn_jali", "not_assessed"
 _TAJWEED_ONLY = {QALQALA: "", SAKT: "", NOON_MOKHFAH: "ن", MEEM_MOKHFAH: "م", FATHA_MOMALA: "َ", "ـ": "ا",
                  HAMZA_MOSAHALA: "ء", "ۥ": "و", "ۦ": "ي"}
@@ -118,6 +119,25 @@ def _confirm(post, al, phon: str, a: int, b: int, heard: str) -> float:
     return float(ll_alt - ll_ref)
 
 
+def strip_bleed(heard: str, exp: str, prev_tail: str, next_head: str, most: int = 2) -> str | None:
+    """Greedy decoding over a word's frames can catch the neighbouring word's adjacent sound (a CTC spike that falls
+    just past the Viterbi boundary: وَمَآ heard as «وَمَااااء» before أُنزِلَ). When dropping at most `most` tokens at
+    either edge, each matching the neighbour's adjacent phonemes, leaves the written word, return what remains;
+    else None (a real substitution / insertion stays for the likelihood test)."""
+    for pre in range(most + 1):
+        for suf in range(most + 1):
+            if not pre and not suf or pre + suf >= len(heard):
+                continue
+            if pre and not prev_tail.endswith(heard[:pre]):
+                continue
+            if suf and not next_head.startswith(heard[len(heard) - suf:]):
+                continue
+            h = heard[pre:len(heard) - suf]
+            if same_word(exp, h):
+                return h
+    return None
+
+
 def _move_stutters(out: dict, words: list) -> None:
     """Extra sounds heard at the end of word k that repeat the start of word k+1 belong to k+1 (a stutter)."""
     for i, w in enumerate(words[:-1]):
@@ -175,6 +195,17 @@ def word_integrity(ref, layer, post, al, word_spans: dict | None = None, margin:
         ins = inserted.get(w, 0)
         if same_word(exp, heard) and ins < INS_MIN_FRAMES:
             out[w] = WordIntegrity(w, OK, heard, exp, 0.0, ins); continue
+        if ins < INS_MIN_FRAMES:
+            # boundary bleed both ways: a neighbour's sound inside the window, or the word's own edge sound just
+            # outside it (the same spike shift): widen by a few frames, drop neighbour sounds, compare again
+            kept = None
+            for pad in (0,) + BLEED_PAD_FRAMES:
+                h = heard if not pad else greedy_span(post, max(0, f0 - pad), min(post.n_frames, f1 + pad))
+                kept = h if pad and same_word(exp, h) else strip_bleed(h, exp, phon[max(0, a - 2):a], phon[b:b + 2])
+                if kept is not None:
+                    break
+            if kept is not None:
+                out[w] = WordIntegrity(w, OK, kept, exp, 0.0, ins); continue
         if ins >= INS_MIN_FRAMES:                         # a repetition sits just before the word: hear it too
             heard = greedy_span(post, max(0, f0 - ins - 1), f0) + heard
         if not same_word(exp, heard):

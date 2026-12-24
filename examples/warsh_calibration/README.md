@@ -36,5 +36,5 @@ refuses them unless `allow_placeholders=True` (used only to check the templates 
 
 Public references (EveryAyah's 3 Warsh reciters, mp3quran) are for internal research and the alignment benchmark.
 They must not be redistributed until the rights holders agree. The EveryAyah URLs follow the site's
-`data/<folder>/SSSAAA.mp3` pattern on the Hafs grid. Confirm by ear that each file holds its Warsh ayah before trusting
+`data/warsh/<folder>/SSSAAA.mp3` pattern (the Warsh folders sit under `data/warsh/`) on the Hafs grid. Confirm by ear that each file holds its Warsh ayah before trusting
 a benchmark number.

@@ -1,0 +1,5 @@
+recording_id,slot_id,rule,label,error_type,heard,annotator,blind
+EXAMPLE_lrn_w001,warsh:23:1:w0:u1:warsh.naql,warsh.naql,correct,,naql,EXAMPLE_annotator_A,true
+EXAMPLE_lrn_w001,warsh:23:1:w2:u9:warsh.ibdal,warsh.ibdal,error,hafs_interference,hamza (tahqiq as in Hafs),EXAMPLE_annotator_A,true
+EXAMPLE_lrn_s001,shuba:48:10:w20:u82:shuba.farsh,shuba.farsh,error,hafs_interference,عَلَيْهُ (Hafs form),EXAMPLE_annotator_B,true
+EXAMPLE_lrn_s001,shuba:48:10:w18:u77:madd_tabii,madd_tabii,correct,,2,EXAMPLE_annotator_B,true

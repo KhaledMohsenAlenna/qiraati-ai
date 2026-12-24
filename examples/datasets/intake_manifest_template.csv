@@ -1,0 +1,7 @@
+recording_id,speaker_id,reading,ayah_key,audio_path,source_type,dataset_id,license,label_status,age_group,consent_id,kufan_file_key,wajh_badal,notes
+EXAMPLE_ref_w001,abdulbasit_warsh,warsh_azraq,2:3,EXAMPLE_datasets/zaibihsn_recitation/warsh_002004.wav,reference,zaibihsn/Quranic-Recitation-Data,apache-2.0,unlabelled,adult,,2:4,,EXAMPLE reference row: Apache-2.0 Warsh reciter; file numbered on the Hafs grid so kufan_file_key is required
+EXAMPLE_ref_w002,dosary_warsh,warsh_azraq,2:3,EXAMPLE_datasets/everyayah/warsh_ibrahim_aldosary/002004.wav,reference,everyayah,not stated,unlabelled,adult,,2:4,,EXAMPLE research-only reference (fetched at runtime; never redistributed)
+EXAMPLE_lrn_w001,EXAMPLE_spk01,warsh_azraq,23:1,EXAMPLE_audio/lrn_w001.wav,learner,own_recording,consented,labelled,adult,EXAMPLE_consent_01,,4,EXAMPLE learner row: consented own recording; wajh_badal declared for the sitting
+EXAMPLE_lrn_s001,EXAMPLE_spk02,shuba_shatibiyya,48:10,EXAMPLE_audio/lrn_s001.wav,learner,own_recording,consented,labelled,adult,EXAMPLE_consent_02,,,EXAMPLE learner row: Shu'bah farsh point (عَلَيْهِ ٱللَّهَ)
+EXAMPLE_lrn_s002,EXAMPLE_spk03,shuba_shatibiyya,36:52,EXAMPLE_audio/lrn_s002.wav,learner,own_recording,consented,unlabelled,child,EXAMPLE_consent_03,,,EXAMPLE learner row not yet labelled (label_status defaults to unlabelled)
+EXAMPLE_syn_001,synthetic_tone,shuba_shatibiyya,112:1,EXAMPLE_fixtures/tone.wav,synthetic,synthetic_fixture,repository licence,unlabelled,,,,,EXAMPLE plumbing fixture: never a metric

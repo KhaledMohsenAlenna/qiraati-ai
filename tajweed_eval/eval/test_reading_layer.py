@@ -188,8 +188,8 @@ def test_apply_profile_reading_resolves_reading_rules_and_raises_on_unknown(naql
 def test_registry_is_consistent_and_covers_the_ten():
     from qiraati import registry as reg
     assert reg.check_registry() == []
-    assert len(reg.planned()) == 18 and {s.name for s in reg.assessable()} == {
-        "hafs_shatibiyya", "hafs_tayyiba", "hafs_tayyiba_qasr", "warsh_azraq"}
+    assert len(reg.planned()) == 17 and {s.name for s in reg.assessable()} == {
+        "hafs_shatibiyya", "hafs_tayyiba", "hafs_tayyiba_qasr", "warsh_azraq", "shuba_shatibiyya"}
     assert {s.riwayah for s in reg.READINGS.values()} >= {"hafs", "warsh", "qalun", "shuba", "idris"}
     assert all(s.judge_artifact is None and s.profile is None for s in reg.planned())
 

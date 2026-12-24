@@ -55,10 +55,16 @@ def assign_pauses(pauses: list[tuple[float, float]], word_ends: dict[int, float]
     """Map each pause to the word whose aligned end is closest to the pause's start (within tol). The result is
     `pause_after` for build_reference, which rebuilds the chunks with stop and start rules applied."""
     out = set()
-    for t0, _ in pauses:
+    for t0, t1 in pauses:
         if not word_ends:
             break
         w, te = min(word_ends.items(), key=lambda kv: abs(kv[1] - t0))
         if abs(te - t0) <= tol_s:
             out.add(w)
+            continue
+        # aligned against the joined (wasl) reading, a word's wasl-only tail (silah, tanween) is stretched across the
+        # silence of a stop, so its end lands inside the pause, not at its start: that is still a stop after it
+        inside = [(te, w) for w, te in word_ends.items() if t0 < te <= t1 + tol_s]
+        if inside:
+            out.add(min(inside)[1])
     return tuple(sorted(out))
